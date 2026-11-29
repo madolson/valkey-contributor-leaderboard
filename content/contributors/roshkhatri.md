@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 486,
+  "score": 487,
   "commit_count": 176,
-  "review_count": 310,
+  "review_count": 311,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1431,6 +1431,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a70408edf3",
+      "message": "Validate cluster module message lengths before allocation (#5269)",
+      "date": "2026-11-28",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5269",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a70408edf309cb27303fe91d7995cdbbdca7245e"
+    },
     {
       "sha": "916f2dd9bd",
       "message": "Run test failure detector at 06:00 UTC (#172)",

@@ -2,8 +2,8 @@
   "title": "KarthikSubbarao",
   "login": "KarthikSubbarao",
   "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
-  "score": 354,
-  "commit_count": 143,
+  "score": 355,
+  "commit_count": 144,
   "review_count": 211,
   "repos": [
     "valkey",
@@ -18,6 +18,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "c94ef79394",
+      "message": "Add blog post: Introducing the Valkey Large Object Module (#783)",
+      "date": "2026-11-29",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/783",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/c94ef793944edf358bdd7cbaf6e449867f4e5068"
+    },
     {
       "sha": "53c3b77867",
       "message": "Add a retry hint to the disk staging exhaustion error (#212)",

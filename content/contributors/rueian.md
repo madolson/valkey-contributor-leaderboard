@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 80,
+  "score": 81,
   "commit_count": 9,
-  "review_count": 71,
+  "review_count": 72,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -94,6 +94,14 @@
       "repo": "valkey-go",
       "pr_url": "https://github.com/valkey-io/valkey-go/pull/223",
       "commit_url": "https://github.com/valkey-io/valkey-go/commit/30c92f1ea6a35e8e11440435c0bd0eeb6a3ea678"
+    },
+    {
+      "sha": "f06b7e13b5",
+      "message": "feat(valkeygcp): back off redials to an address that just failed (#224)",
+      "date": "2026-11-28",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/224",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/f06b7e13b5524f20e507d7d2fbe5448528a7b766"
     },
     {
       "sha": "1306457520",

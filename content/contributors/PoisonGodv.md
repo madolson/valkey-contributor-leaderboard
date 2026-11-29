@@ -2,13 +2,21 @@
   "title": "PoisonGodv",
   "login": "PoisonGodv",
   "avatar_url": "https://avatars.githubusercontent.com/u/85426738?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "40cb4a8a4f",
+      "message": "Assert defrag ran during AOF loading instead of an absolute hit count (#5427)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5427",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/40cb4a8a4ff6b9332b7252184e3166c396a5a999"
+    },
     {
       "sha": "6f6ec61c23",
       "message": "Hold replica load open in dual-channel compression tests (#5076)",

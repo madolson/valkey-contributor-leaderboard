@@ -2,8 +2,8 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 250,
-  "commit_count": 87,
+  "score": 251,
+  "commit_count": 88,
   "review_count": 163,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "5e8b4ba938",
+      "message": "test(e2e): give each single-node scale-up spec its own cluster name (#718)",
+      "date": "2026-11-28",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/718",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5e8b4ba938b45b5881e1426a777b13871dcbc3e1"
+    },
     {
       "sha": "2c6a3357bb",
       "message": "fix: wait for the destination to see the source's slots before migrating them (#716)",

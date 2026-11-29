@@ -2,13 +2,21 @@
   "title": "gunreddyg-debug",
   "login": "gunreddyg-debug",
   "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "f06b7e13b5",
+      "message": "feat(valkeygcp): back off redials to an address that just failed (#224)",
+      "date": "2026-11-28",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/224",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/f06b7e13b5524f20e507d7d2fbe5448528a7b766"
+    },
     {
       "sha": "da4bbc1b82",
       "message": "fix(valkeygcp): keep the discovery endpoint refresh when other cluster settings are set (#222)",

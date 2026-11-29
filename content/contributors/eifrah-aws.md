@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 221,
-  "commit_count": 96,
+  "score": 222,
+  "commit_count": 97,
   "review_count": 125,
   "repos": [
     "valkey",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "5b4a77b88f",
+      "message": "Avoid an O(N) re-scan per element in ZPOPMAX on listpack sorted sets (#5474)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5474",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5b4a77b88fa51f959b09f37af014e451e86bda12"
+    },
     {
       "sha": "0608ff7472",
       "message": "Fix flaky temp file check in cluster-config-save-behavior test (#5254)",

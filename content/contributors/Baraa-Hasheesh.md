@@ -2,15 +2,31 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 101,
-  "commit_count": 44,
-  "review_count": 57,
+  "score": 106,
+  "commit_count": 46,
+  "review_count": 60,
   "repos": [
     "valkey",
     "valkey-container",
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "1eaf118fdf",
+      "message": "Fix RDB checker infinite loop on an RDB truncated inside a module value (#5476)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5476",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1eaf118fdfe2ff9f33a3c0b467f456a237756009"
+    },
+    {
+      "sha": "3f81172dc1",
+      "message": "Fix two flaky tests that fail when a CI runner stalls (scripting save points, slot-ownership) (#5455)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5455",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3f81172dc1afb00a171bf74421726ecefcceec21"
+    },
     {
       "sha": "334dd6cc8c",
       "message": "Extend offset-sync wait after mid-stream abort in dual-channel test (#5558)",
@@ -365,6 +381,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7905f4443b",
+      "message": "Fix valkey-check-rdb --stats crash on keys before SELECTDB and huge DB IDs (#5471)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5471",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7905f4443be9bb15100ed213f9fb8f79d67d55ea"
+    },
+    {
+      "sha": "5b4a77b88f",
+      "message": "Avoid an O(N) re-scan per element in ZPOPMAX on listpack sorted sets (#5474)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5474",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5b4a77b88fa51f959b09f37af014e451e86bda12"
+    },
+    {
+      "sha": "40cb4a8a4f",
+      "message": "Assert defrag ran during AOF loading instead of an absolute hit count (#5427)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5427",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/40cb4a8a4ff6b9332b7252184e3166c396a5a999"
+    },
     {
       "sha": "ac4130d401",
       "message": "Keep an IFEQ/IFNE value spelled GET when propagating SET GET (#5090)",

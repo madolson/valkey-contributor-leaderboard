@@ -222609,6 +222609,222 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey-operator/pull/671"
+    },
+    {
+      "sha": "cab2e74f60ffa030d5b4b58d465e1ded48c98c39",
+      "author_login": "Marti2203",
+      "author_id": 7456946,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7456946?v=4",
+      "message": "Keep HELLO AUTH without protover out of valkey-cli history (#5463)",
+      "date": "2026-11-29T01:39:57Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:41:43Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5463"
+    },
+    {
+      "sha": "7905f4443be9bb15100ed213f9fb8f79d67d55ea",
+      "author_login": "Marti2203",
+      "author_id": 7456946,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7456946?v=4",
+      "message": "Fix valkey-check-rdb --stats crash on keys before SELECTDB and huge DB IDs (#5471)",
+      "date": "2026-11-29T01:03:04Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-11-20T18:57:31Z"
+        },
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-24T22:39:19Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:26:34Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5471"
+    },
+    {
+      "sha": "28a074dd515b496e78f32cd787b57b42168c6e1c",
+      "author_login": "yxshee",
+      "author_id": 84263676,
+      "avatar_url": "https://avatars.githubusercontent.com/u/84263676?v=4",
+      "message": "Prevent size_t underflow in used_memory_dataset calculation (#5644)",
+      "date": "2026-11-29T00:38:35Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "madolson",
+          "date": "2026-11-28T23:19:48Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5644"
+    },
+    {
+      "sha": "5b4a77b88fa51f959b09f37af014e451e86bda12",
+      "author_login": "eifrah-aws",
+      "author_id": 170855270,
+      "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
+      "message": "Avoid an O(N) re-scan per element in ZPOPMAX on listpack sorted sets (#5474)",
+      "date": "2026-11-29T00:28:49Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-11-19T11:41:17Z"
+        },
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-24T22:26:05Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:26:37Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5474"
+    },
+    {
+      "sha": "40cb4a8a4ff6b9332b7252184e3166c396a5a999",
+      "author_login": "PoisonGodv",
+      "author_id": 85426738,
+      "avatar_url": "https://avatars.githubusercontent.com/u/85426738?v=4",
+      "message": "Assert defrag ran during AOF loading instead of an absolute hit count (#5427)",
+      "date": "2026-11-29T00:28:43Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-11-17T14:50:18Z"
+        },
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-18T06:01:49Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:26:31Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5427"
+    },
+    {
+      "sha": "1eaf118fdfe2ff9f33a3c0b467f456a237756009",
+      "author_login": "Baraa-Hasheesh",
+      "author_id": 202973079,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
+      "message": "Fix RDB checker infinite loop on an RDB truncated inside a module value (#5476)",
+      "date": "2026-11-29T00:16:22Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-18T19:50:41Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:15:26Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5476"
+    },
+    {
+      "sha": "3f81172dc1afb00a171bf74421726ecefcceec21",
+      "author_login": "Baraa-Hasheesh",
+      "author_id": 202973079,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
+      "message": "Fix two flaky tests that fail when a CI runner stalls (scripting save points, slot-ownership) (#5455)",
+      "date": "2026-11-29T00:04:27Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-18T04:30:20Z"
+        },
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-24T22:51:34Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-29T00:03:49Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5455"
+    },
+    {
+      "sha": "a70408edf309cb27303fe91d7995cdbbdca7245e",
+      "author_login": "shuvajyotikar13",
+      "author_id": 33064034,
+      "avatar_url": "https://avatars.githubusercontent.com/u/33064034?v=4",
+      "message": "Validate cluster module message lengths before allocation (#5269)",
+      "date": "2026-11-28T18:53:43Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "roshkhatri",
+          "date": "2026-11-17T06:27:48Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-11-28T18:51:55Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5269"
+    },
+    {
+      "sha": "f06b7e13b5524f20e507d7d2fbe5448528a7b766",
+      "author_login": "gunreddyg-debug",
+      "author_id": 308844601,
+      "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
+      "message": "feat(valkeygcp): back off redials to an address that just failed (#224)",
+      "date": "2026-11-28T18:26:08Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-11-28T18:25:57Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/224"
+    },
+    {
+      "sha": "c94ef793944edf358bdd7cbaf6e449867f4e5068",
+      "author_login": "KarthikSubbarao",
+      "author_id": 104098378,
+      "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
+      "message": "Add blog post: Introducing the Valkey Large Object Module (#783)",
+      "date": "2026-11-29T00:23:08Z",
+      "repo": "valkey-io.github.io",
+      "reviewed": [
+        {
+          "login": "makubo-aws",
+          "date": "2026-11-27T19:15:42Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/783"
+    },
+    {
+      "sha": "5e8b4ba938b45b5881e1426a777b13871dcbc3e1",
+      "author_login": "jdheyburn",
+      "author_id": 34041368,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
+      "message": "test(e2e): give each single-node scale-up spec its own cluster name (#718)",
+      "date": "2026-11-28T18:00:25Z",
+      "repo": "valkey-operator",
+      "reviewed": [
+        {
+          "login": "bjosv",
+          "date": "2026-11-27T23:41:21Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/718"
     }
   ]
 }

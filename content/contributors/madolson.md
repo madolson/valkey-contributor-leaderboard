@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1133,
+  "score": 1141,
   "commit_count": 318,
-  "review_count": 815,
+  "review_count": 823,
   "repos": [
     ".github",
     "assets",
@@ -2569,6 +2569,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cab2e74f60",
+      "message": "Keep HELLO AUTH without protover out of valkey-cli history (#5463)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5463",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cab2e74f60ffa030d5b4b58d465e1ded48c98c39"
+    },
+    {
+      "sha": "7905f4443b",
+      "message": "Fix valkey-check-rdb --stats crash on keys before SELECTDB and huge DB IDs (#5471)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5471",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7905f4443be9bb15100ed213f9fb8f79d67d55ea"
+    },
+    {
+      "sha": "28a074dd51",
+      "message": "Prevent size_t underflow in used_memory_dataset calculation (#5644)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5644",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/28a074dd515b496e78f32cd787b57b42168c6e1c"
+    },
+    {
+      "sha": "5b4a77b88f",
+      "message": "Avoid an O(N) re-scan per element in ZPOPMAX on listpack sorted sets (#5474)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5474",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5b4a77b88fa51f959b09f37af014e451e86bda12"
+    },
+    {
+      "sha": "40cb4a8a4f",
+      "message": "Assert defrag ran during AOF loading instead of an absolute hit count (#5427)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5427",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/40cb4a8a4ff6b9332b7252184e3166c396a5a999"
+    },
+    {
+      "sha": "1eaf118fdf",
+      "message": "Fix RDB checker infinite loop on an RDB truncated inside a module value (#5476)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5476",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1eaf118fdfe2ff9f33a3c0b467f456a237756009"
+    },
+    {
+      "sha": "3f81172dc1",
+      "message": "Fix two flaky tests that fail when a CI runner stalls (scripting save points, slot-ownership) (#5455)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5455",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3f81172dc1afb00a171bf74421726ecefcceec21"
+    },
+    {
+      "sha": "a70408edf3",
+      "message": "Validate cluster module message lengths before allocation (#5269)",
+      "date": "2026-11-28",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5269",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a70408edf309cb27303fe91d7995cdbbdca7245e"
+    },
     {
       "sha": "bc2f143820",
       "message": "Added kotlin-valkey client reference (#726)",
