@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1048,
-  "commit_count": 400,
+  "score": 1049,
+  "commit_count": 401,
   "review_count": 648,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "bb94c2ebd4",
+      "message": "Count delete misses and expired-key deletes in hotkey tracking (#5079)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5079",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/bb94c2ebd4ec7514414702b53f2dd76be0f24dac"
+    },
     {
       "sha": "0804ed65f4",
       "message": "Document maxmemory-scripts and SCRIPT LOAD DENYOOM (#546)",

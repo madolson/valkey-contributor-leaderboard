@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 346,
+  "score": 347,
   "commit_count": 97,
-  "review_count": 249,
+  "review_count": 250,
   "repos": [
     "valkey",
     "valkey-container",
@@ -795,6 +795,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "bb94c2ebd4",
+      "message": "Count delete misses and expired-key deletes in hotkey tracking (#5079)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5079",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/bb94c2ebd4ec7514414702b53f2dd76be0f24dac"
+    },
     {
       "sha": "48aaf97596",
       "message": "Merge pull request #40 from valkey-io/reviewer/valkey-admin",

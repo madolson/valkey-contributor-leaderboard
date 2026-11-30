@@ -2,8 +2,8 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 26,
-  "commit_count": 15,
+  "score": 27,
+  "commit_count": 16,
   "review_count": 11,
   "repos": [
     "valkey-developer-resources",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "4ff8d1eeef",
+      "message": "fix(core): add search_coordinator option to route cluster FT.SEARCH, FT.AGGREGATE and FT.PROFILE to a random shard (#7877)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
     {
       "sha": "74524ac6f8",
       "message": "feat(ruby): valkey-search 1.3 support and RediSearch parity (#412)",

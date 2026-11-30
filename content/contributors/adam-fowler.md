@@ -2,8 +2,8 @@
   "title": "adam-fowler",
   "login": "adam-fowler",
   "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
-  "score": 184,
-  "commit_count": 141,
+  "score": 186,
+  "commit_count": 143,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,22 @@
     "valkey-swift"
   ],
   "commit_list": [
+    {
+      "sha": "45febc0c1a",
+      "message": "Cache sentinel that successfully returned nodes first (#413)",
+      "date": "2026-11-29",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/413",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/45febc0c1a330fcc23ecc79769e6de6e004f8e0a"
+    },
+    {
+      "sha": "57138eb022",
+      "message": "Updates for valkey 9.2.0 (#419)",
+      "date": "2026-11-29",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/419",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/57138eb022cbf821a2bdaf6610fe606fa26cb778"
+    },
     {
       "sha": "6478a928ac",
       "message": "Use ValkeySentinelClient to provide sentinel support to ValkeyClient (#412)",

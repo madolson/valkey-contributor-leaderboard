@@ -2,9 +2,9 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 321,
+  "score": 323,
   "commit_count": 103,
-  "review_count": 218,
+  "review_count": 220,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -840,6 +840,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4ff8d1eeef",
+      "message": "fix(core): add search_coordinator option to route cluster FT.SEARCH, FT.AGGREGATE and FT.PROFILE to a random shard (#7877)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
+    {
+      "sha": "4ff8d1eeef",
+      "message": "fix(core): add search_coordinator option to route cluster FT.SEARCH, FT.AGGREGATE and FT.PROFILE to a random shard (#7877)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
     {
       "sha": "ea0f1c980a",
       "message": "fix(core): send multi-node cluster requests while another request is pending (#7855)",

@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 987,
+  "score": 989,
   "commit_count": 45,
-  "review_count": 942,
+  "review_count": 944,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0682f238f8",
+      "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe"
+    },
+    {
+      "sha": "d47160d1c7",
+      "message": "perf(redis): split small reply frames off the read buffer; exact-capacity command send (#7531)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7531",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d47160d1c7e44aa27d2f063754dd087991566e0c"
+    },
     {
       "sha": "256bf295da",
       "message": "fix(ci): add retry with backoff for PyPI package installation in test-release (#7374)",

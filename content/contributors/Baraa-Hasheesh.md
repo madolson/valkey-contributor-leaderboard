@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 106,
+  "score": 107,
   "commit_count": 46,
-  "review_count": 60,
+  "review_count": 61,
   "repos": [
     "valkey",
     "valkey-container",
@@ -404,6 +404,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5427",
       "commit_url": "https://github.com/valkey-io/valkey/commit/40cb4a8a4ff6b9332b7252184e3166c396a5a999"
+    },
+    {
+      "sha": "bb94c2ebd4",
+      "message": "Count delete misses and expired-key deletes in hotkey tracking (#5079)",
+      "date": "2026-11-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5079",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/bb94c2ebd4ec7514414702b53f2dd76be0f24dac"
     },
     {
       "sha": "ac4130d401",

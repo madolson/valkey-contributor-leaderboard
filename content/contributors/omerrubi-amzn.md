@@ -2,8 +2,8 @@
   "title": "omerrubi-amzn",
   "login": "omerrubi-amzn",
   "avatar_url": "https://avatars.githubusercontent.com/u/169974275?v=4",
-  "score": 13,
-  "commit_count": 13,
+  "score": 15,
+  "commit_count": 15,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "0682f238f8",
+      "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe"
+    },
+    {
+      "sha": "d47160d1c7",
+      "message": "perf(redis): split small reply frames off the read buffer; exact-capacity command send (#7531)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7531",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d47160d1c7e44aa27d2f063754dd087991566e0c"
+    },
     {
       "sha": "c4f4a185c2",
       "message": "fix(core): send ASKING in the same write as the redirected command (#7778)",

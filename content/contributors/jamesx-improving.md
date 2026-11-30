@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 453,
+  "score": 456,
   "commit_count": 88,
-  "review_count": 365,
+  "review_count": 368,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0682f238f8",
+      "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe"
+    },
+    {
+      "sha": "d47160d1c7",
+      "message": "perf(redis): split small reply frames off the read buffer; exact-capacity command send (#7531)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7531",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d47160d1c7e44aa27d2f063754dd087991566e0c"
+    },
+    {
+      "sha": "4ff8d1eeef",
+      "message": "fix(core): add search_coordinator option to route cluster FT.SEARCH, FT.AGGREGATE and FT.PROFILE to a random shard (#7877)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
     {
       "sha": "85344265f1",
       "message": "docs: update pipeline read-only behavior (#391)",

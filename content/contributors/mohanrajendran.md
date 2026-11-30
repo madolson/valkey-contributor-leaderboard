@@ -2,9 +2,9 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 36,
+  "score": 37,
   "commit_count": 15,
-  "review_count": 21,
+  "review_count": 22,
   "repos": [
     "valkey-json",
     "valkey-search"
@@ -132,6 +132,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c33d8c3edb",
+      "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1770",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c33d8c3edbca8a1594cd30871a07383ee0898476"
+    },
     {
       "sha": "ca892ce7c7",
       "message": "ci: speed up CI with right-sized ccache, cache pruning, and macOS caching (#1759)",

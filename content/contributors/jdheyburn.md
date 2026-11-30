@@ -2,8 +2,8 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 251,
-  "commit_count": 88,
+  "score": 252,
+  "commit_count": 89,
   "review_count": 163,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "f604ac8da1",
+      "message": "fix: let stored values that break the new CEL rules pass status writes on Kubernetes 1.31 and 1.32 (#724)",
+      "date": "2026-11-29",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/724",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f604ac8da1de0338f0687e06b483dc3274e7af66"
+    },
     {
       "sha": "5e8b4ba938",
       "message": "test(e2e): give each single-node scale-up spec its own cluster name (#718)",

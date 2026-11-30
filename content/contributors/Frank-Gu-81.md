@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 98,
+  "score": 99,
   "commit_count": 37,
-  "review_count": 61,
+  "review_count": 62,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -311,6 +311,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e8b80ea828",
+      "message": "FT.CURSOR: check cursors only against the index they were created from (#1772)",
+      "date": "2026-11-29",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1772",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/e8b80ea828a95bbb2e6532d4465e0f0d81968ea6"
+    },
     {
       "sha": "a386f70600",
       "message": "Embed ThreadMonitor in ThreadPool::Thread to avoid allocation on worker startup (#1763)",

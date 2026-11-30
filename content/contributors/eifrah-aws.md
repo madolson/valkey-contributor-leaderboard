@@ -2,9 +2,9 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 222,
+  "score": 223,
   "commit_count": 97,
-  "review_count": 125,
+  "review_count": 126,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -793,6 +793,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c33d8c3edb",
+      "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1770",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c33d8c3edbca8a1594cd30871a07383ee0898476"
+    },
     {
       "sha": "e283addef5",
       "message": "Hold no descriptor on nodes.conf when rename() publishes it (#4489)",

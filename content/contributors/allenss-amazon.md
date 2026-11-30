@@ -2,8 +2,8 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 378,
-  "commit_count": 107,
+  "score": 380,
+  "commit_count": 109,
   "review_count": 271,
   "repos": [
     "valkey",
@@ -13,6 +13,22 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "c33d8c3edb",
+      "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1770",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c33d8c3edbca8a1594cd30871a07383ee0898476"
+    },
+    {
+      "sha": "e8b80ea828",
+      "message": "FT.CURSOR: check cursors only against the index they were created from (#1772)",
+      "date": "2026-11-29",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1772",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/e8b80ea828a95bbb2e6532d4465e0f0d81968ea6"
+    },
     {
       "sha": "a386f70600",
       "message": "Embed ThreadMonitor in ThreadPool::Thread to avoid allocation on worker startup (#1763)",
