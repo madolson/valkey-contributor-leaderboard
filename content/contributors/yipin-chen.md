@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 989,
+  "score": 992,
   "commit_count": 45,
-  "review_count": 944,
+  "review_count": 947,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -392,6 +392,30 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7531",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d47160d1c7e44aa27d2f063754dd087991566e0c"
+    },
+    {
+      "sha": "5ed3fdadb7",
+      "message": "fix(core): keep ParseError kind in per-node partial results (#7897)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7897",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5ed3fdadb715f60a3fe70c6d49a37f0c2b44a80d"
+    },
+    {
+      "sha": "fb0cae2d0a",
+      "message": "feat(node): allowPartialResults option for cluster info() (#7753)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7753",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb0cae2d0a50b96d68814b736c4512869731398d"
+    },
+    {
+      "sha": "431b023cad",
+      "message": "fix(core): bind pooled-client handles to their borrow (#7863)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7863",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/431b023cadbf94dcb8b5d53f72cb15442c2e03bd"
     },
     {
       "sha": "256bf295da",

@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 252,
-  "commit_count": 89,
-  "review_count": 163,
+  "score": 261,
+  "commit_count": 92,
+  "review_count": 169,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,30 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "0c154b3fdc",
+      "message": "Release valkey-resources 0.7.0 (#357)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/357",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/0c154b3fdcde829ff136db120e8307dc9b1934c6"
+    },
+    {
+      "sha": "9688b692e5",
+      "message": "Release valkey-operator 0.10.0 (#356)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/356",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/9688b692e57702eea1e9c09c948f123b0c3490f0"
+    },
+    {
+      "sha": "cb58ab0269",
+      "message": "perf: compute the failed-by-majority set once per ClusterState (#713)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/713",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/cb58ab02697a063d1f690fc4b5f1857a8b5a7d98"
+    },
     {
       "sha": "f604ac8da1",
       "message": "fix: let stored values that break the new CEL rules pass status writes on Kubernetes 1.31 and 1.32 (#724)",
@@ -727,6 +751,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5fb82f9ca9",
+      "message": "feat(valkey-operator): add opt-in namespace-scoped manager RBAC (#308)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/308",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/5fb82f9ca9ae691dddb6dc92ce92930f366d7879"
+    },
+    {
+      "sha": "edc4185daf",
+      "message": "perf(controller): reuse the built TLS config for 10 s per Secret (#728)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/728",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/edc4185daf8ce2c6d9783f397e9c4ebff42f3fcc"
+    },
+    {
+      "sha": "186f878e18",
+      "message": "feat(api): adopt kube-api-linter with initial low-risk rules (#710)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/710",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/186f878e18a5ac8b3b5884996f7199f9647cfc3a"
+    },
+    {
+      "sha": "e3c5cbbb8c",
+      "message": "fix(api): reject aliases of operator-owned keys in spec.config (#726)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/726",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/e3c5cbbb8ca9357bd58e7248d33c651958695f2b"
+    },
+    {
+      "sha": "b1afc34226",
+      "message": "feat: fail each shard back to its node-index 0 member (#617)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/617",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b1afc34226599f3d3e33ff242c0bad6beedf9da4"
+    },
+    {
+      "sha": "b38585b6df",
+      "message": "fix: set a live config key back to its default when it leaves spec.config (#539)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/539",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b38585b6df27d63f74bdb77992de266b77cc04aa"
+    },
     {
       "sha": "10d9b7c03c",
       "message": "fix: keep a deleted primary's slots while a replica still follows it (#705)",

@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1049,
+  "score": 1050,
   "commit_count": 401,
-  "review_count": 648,
+  "review_count": 649,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -3224,6 +3224,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5804dbfa49",
+      "message": "Fix slot export accepting a slot claim from a node other than the target (#5534)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5534",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5804dbfa497feede7378d69d6e549774d30d185c"
+    },
     {
       "sha": "5b16df2e55",
       "message": "Refuse to load a replicaof cycle from nodes.conf (#5556)",

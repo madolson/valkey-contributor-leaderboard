@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 59,
-  "commit_count": 14,
-  "review_count": 45,
+  "score": 62,
+  "commit_count": 16,
+  "review_count": 46,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "5c7be264d1",
+      "message": "feat(rust): add NX/XX key existence check to HSETEX (#7874)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7874",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5c7be264d1a92fd96478926ec972337fed04142a"
+    },
+    {
+      "sha": "f3bd4b1520",
+      "message": "feat(hash): Align hsetex with redis-rb and add HSETEX conditions and expiry options (#447)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/447",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3bd4b15202e51276e847923c264f8cddb95b427"
+    },
     {
       "sha": "678622091f",
       "message": "feat(hash): Add PhpRedis-compatible hSetEx with NX/XX support; deprecate legacy hSetEx/hPSetEx (#400)",
@@ -127,6 +143,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "369b1249c3",
+      "message": "feat(php): valkey-search 1.3 support and RediSearch parity (#423)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/423",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/369b1249c3b71322b7ca28e95ce8476b37e73d99"
+    },
     {
       "sha": "d4e726a2ca",
       "message": "docs: PHP SCAN commands are refused in multi() and pipeline() (#387)",

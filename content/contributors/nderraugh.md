@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 135,
+  "score": 136,
   "commit_count": 44,
-  "review_count": 91,
+  "review_count": 92,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -367,6 +367,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "431b023cad",
+      "message": "fix(core): bind pooled-client handles to their borrow (#7863)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7863",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/431b023cadbf94dcb8b5d53f72cb15442c2e03bd"
+    },
     {
       "sha": "7deb23af96",
       "message": "feat(python): register CUDA memory for RDMA in glide-sync (#7812)",

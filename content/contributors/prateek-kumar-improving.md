@@ -2,9 +2,9 @@
   "title": "prateek-kumar-improving",
   "login": "prateek-kumar-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
-  "score": 517,
+  "score": 519,
   "commit_count": 170,
-  "review_count": 347,
+  "review_count": 349,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -1375,6 +1375,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5c7be264d1",
+      "message": "feat(rust): add NX/XX key existence check to HSETEX (#7874)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7874",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5c7be264d1a92fd96478926ec972337fed04142a"
+    },
+    {
+      "sha": "f3bd4b1520",
+      "message": "feat(hash): Align hsetex with redis-rb and add HSETEX conditions and expiry options (#447)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/447",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3bd4b15202e51276e847923c264f8cddb95b427"
+    },
     {
       "sha": "d4e726a2ca",
       "message": "docs: PHP SCAN commands are refused in multi() and pipeline() (#387)",

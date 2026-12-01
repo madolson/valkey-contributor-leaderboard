@@ -2,14 +2,38 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 10,
+  "commit_count": 10,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "5fb82f9ca9",
+      "message": "feat(valkey-operator): add opt-in namespace-scoped manager RBAC (#308)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/308",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/5fb82f9ca9ae691dddb6dc92ce92930f366d7879"
+    },
+    {
+      "sha": "edc4185daf",
+      "message": "perf(controller): reuse the built TLS config for 10 s per Secret (#728)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/728",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/edc4185daf8ce2c6d9783f397e9c4ebff42f3fcc"
+    },
+    {
+      "sha": "e3c5cbbb8c",
+      "message": "fix(api): reject aliases of operator-owned keys in spec.config (#726)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/726",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/e3c5cbbb8ca9357bd58e7248d33c651958695f2b"
+    },
     {
       "sha": "5ffc9cfc8e",
       "message": "fix(controller): keep the workload when a container probe has no handler or more than one (#702)",

@@ -2,9 +2,9 @@
   "title": "somaz94",
   "login": "somaz94",
   "avatar_url": "https://avatars.githubusercontent.com/u/112675579?v=4",
-  "score": 6,
+  "score": 7,
   "commit_count": 4,
-  "review_count": 2,
+  "review_count": 3,
   "repos": [
     "valkey-helm"
   ],
@@ -43,6 +43,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5fb82f9ca9",
+      "message": "feat(valkey-operator): add opt-in namespace-scoped manager RBAC (#308)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/308",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/5fb82f9ca9ae691dddb6dc92ce92930f366d7879"
+    },
     {
       "sha": "b18ca5b2b2",
       "message": "feat(valkey): enable the readiness probe by default (#293)",

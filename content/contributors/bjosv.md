@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 340,
+  "score": 343,
   "commit_count": 147,
-  "review_count": 193,
+  "review_count": 196,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1191,6 +1191,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0c154b3fdc",
+      "message": "Release valkey-resources 0.7.0 (#357)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/357",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/0c154b3fdcde829ff136db120e8307dc9b1934c6"
+    },
+    {
+      "sha": "9688b692e5",
+      "message": "Release valkey-operator 0.10.0 (#356)",
+      "date": "2026-11-30",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/356",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/9688b692e57702eea1e9c09c948f123b0c3490f0"
+    },
+    {
+      "sha": "cb58ab0269",
+      "message": "perf: compute the failed-by-majority set once per ClusterState (#713)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/713",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/cb58ab02697a063d1f690fc4b5f1857a8b5a7d98"
+    },
     {
       "sha": "f604ac8da1",
       "message": "fix: let stored values that break the new CEL rules pass status writes on Kubernetes 1.31 and 1.32 (#724)",

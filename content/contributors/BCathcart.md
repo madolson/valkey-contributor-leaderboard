@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 173,
+  "score": 175,
   "commit_count": 47,
-  "review_count": 126,
+  "review_count": 128,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -390,6 +390,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2c9dc04824",
+      "message": "Defer vector unshares of busy keys instead of dropping them (#1782)",
+      "date": "2026-12-01",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1782",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/2c9dc04824e7c9fd24f42e168fbcdf7f24801a70"
+    },
+    {
+      "sha": "5492bc75cc",
+      "message": "Reduce main-thread cost of FT.SEARCH replies (#1669)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1669",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/5492bc75ccbb219d3cbbf59c45ad92304ffd96fe"
+    },
     {
       "sha": "a386f70600",
       "message": "Embed ThreadMonitor in ThreadPool::Thread to avoid allocation on worker startup (#1763)",

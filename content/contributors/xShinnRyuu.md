@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 568,
-  "commit_count": 171,
-  "review_count": 397,
+  "score": 571,
+  "commit_count": 173,
+  "review_count": 398,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "5ed3fdadb7",
+      "message": "fix(core): keep ParseError kind in per-node partial results (#7897)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7897",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5ed3fdadb715f60a3fe70c6d49a37f0c2b44a80d"
+    },
+    {
+      "sha": "fb0cae2d0a",
+      "message": "feat(node): allowPartialResults option for cluster info() (#7753)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7753",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb0cae2d0a50b96d68814b736c4512869731398d"
+    },
     {
       "sha": "2bb23b5d0e",
       "message": "feat(core): opt-in per-node results for multi-node commands (#7751)",
@@ -1385,6 +1401,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1f72edb4b3",
+      "message": "build(deps): bump the patch-updates group across 8 directories with 21 updates (#7903)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7903",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f72edb4b36d70a08a3399cda8cbc8a858fd7471"
+    },
+    {
+      "sha": "6cafa1667c",
+      "message": "docs: replace redirecting links with their final URLs (#687)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/687",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6cafa1667c6f536bcf4b335c105c60b726a914a3"
+    },
+    {
+      "sha": "4826cf72a4",
+      "message": "chore(deps): bump valkey-glide from `cd7c5c9` to `2bb23b5` (#683)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/683",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/4826cf72a45dcef0c180aef7196426fd99cbce2f"
+    },
+    {
+      "sha": "7ba4076326",
+      "message": "Bump the patch-updates group with 2 updates (#682)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/682",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7ba4076326ee8c594b4eef307b9cab575308bf19"
+    },
+    {
+      "sha": "cc4a8e46a7",
+      "message": "chore(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the minor-updates group (#681)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/681",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cc4a8e46a7ba3b610f84f08d86ad02e17999c9dd"
+    },
+    {
+      "sha": "6c4626180d",
+      "message": "chore(deps): bump the patch-updates group with 3 updates (#680)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/680",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6c4626180d65caf8b3757ee968c0df4e16d660ce"
+    },
     {
       "sha": "c95082b4d9",
       "message": "fix(node): validate cursor instance in GlideClusterClient.scan (#7610)",

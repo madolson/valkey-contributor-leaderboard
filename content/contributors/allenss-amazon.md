@@ -2,8 +2,8 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 380,
-  "commit_count": 109,
+  "score": 382,
+  "commit_count": 111,
   "review_count": 271,
   "repos": [
     "valkey",
@@ -14,12 +14,28 @@
   ],
   "commit_list": [
     {
+      "sha": "2c9dc04824",
+      "message": "Defer vector unshares of busy keys instead of dropping them (#1782)",
+      "date": "2026-12-01",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1782",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/2c9dc04824e7c9fd24f42e168fbcdf7f24801a70"
+    },
+    {
       "sha": "c33d8c3edb",
       "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",
       "date": "2026-11-30",
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1770",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/c33d8c3edbca8a1594cd30871a07383ee0898476"
+    },
+    {
+      "sha": "ad069e16d9",
+      "message": "Restrict FT._DEBUG to admin users and fix three FT._DEBUG crashes (#1769)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1769",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ad069e16d9c61d01cae2a70b0464ba4fa93c3e2c"
     },
     {
       "sha": "e8b80ea828",

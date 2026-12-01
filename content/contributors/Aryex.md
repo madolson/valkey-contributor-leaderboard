@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 396,
+  "score": 400,
   "commit_count": 158,
-  "review_count": 238,
+  "review_count": 242,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1282,6 +1282,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8d96c30b49",
+      "message": "docs: move unreleased changelog entries to Pending 2.7 and add a 2.6.1 section for the shipped patch (#7878)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7878",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8d96c30b49e36c86c912d110fa856c47a307dc7b"
+    },
+    {
+      "sha": "5c7be264d1",
+      "message": "feat(rust): add NX/XX key existence check to HSETEX (#7874)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7874",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5c7be264d1a92fd96478926ec972337fed04142a"
+    },
+    {
+      "sha": "6cafa1667c",
+      "message": "docs: replace redirecting links with their final URLs (#687)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/687",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6cafa1667c6f536bcf4b335c105c60b726a914a3"
+    },
+    {
+      "sha": "f3bd4b1520",
+      "message": "feat(hash): Align hsetex with redis-rb and add HSETEX conditions and expiry options (#447)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/447",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3bd4b15202e51276e847923c264f8cddb95b427"
+    },
     {
       "sha": "74524ac6f8",
       "message": "feat(ruby): valkey-search 1.3 support and RediSearch parity (#412)",

@@ -2,9 +2,9 @@
   "title": "daanvinken",
   "login": "daanvinken",
   "avatar_url": "https://avatars.githubusercontent.com/u/47114744?v=4",
-  "score": 57,
+  "score": 58,
   "commit_count": 28,
-  "review_count": 29,
+  "review_count": 30,
   "repos": [
     "valkey-helm",
     "valkey-operator"
@@ -236,6 +236,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b38585b6df",
+      "message": "fix: set a live config key back to its default when it leaves spec.config (#539)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/539",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b38585b6df27d63f74bdb77992de266b77cc04aa"
+    },
     {
       "sha": "41647ff3d5",
       "message": "fix(controller): surface asynchronous slot-migration failures instead of silently re-issuing them (#517)",

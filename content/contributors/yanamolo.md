@@ -2,8 +2,8 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 18,
-  "commit_count": 18,
+  "score": 19,
+  "commit_count": 19,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "42985b7b1f",
+      "message": "Limit the Lua debugger to the client that runs the session (#5596)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5596",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/42985b7b1ffb1713b0cfb23ce844c154e530595b"
+    },
     {
       "sha": "9400984d11",
       "message": "fix(connection): Reset the retry count after a standalone reconnect (#598)",

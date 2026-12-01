@@ -2,13 +2,21 @@
   "title": "highpon",
   "login": "highpon",
   "avatar_url": "https://avatars.githubusercontent.com/u/54130718?v=4",
-  "score": 1,
-  "commit_count": 1,
+  "score": 2,
+  "commit_count": 2,
   "review_count": 0,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "186f878e18",
+      "message": "feat(api): adopt kube-api-linter with initial low-risk rules (#710)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/710",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/186f878e18a5ac8b3b5884996f7199f9647cfc3a"
+    },
     {
       "sha": "0cf4be3e7b",
       "message": "test: cover ValkeyClusterSpec persistence CEL rules in envtest (#475)",

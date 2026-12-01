@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 26,
-  "commit_count": 25,
+  "score": 28,
+  "commit_count": 27,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,22 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "b1afc34226",
+      "message": "feat: fail each shard back to its node-index 0 member (#617)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/617",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b1afc34226599f3d3e33ff242c0bad6beedf9da4"
+    },
+    {
+      "sha": "b38585b6df",
+      "message": "fix: set a live config key back to its default when it leaves spec.config (#539)",
+      "date": "2026-11-30",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/539",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b38585b6df27d63f74bdb77992de266b77cc04aa"
+    },
     {
       "sha": "009e06b416",
       "message": "fix: handle empty ACL passwords (#643)",

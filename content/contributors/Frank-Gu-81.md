@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 99,
+  "score": 100,
   "commit_count": 37,
-  "review_count": 62,
+  "review_count": 63,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -311,6 +311,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ad069e16d9",
+      "message": "Restrict FT._DEBUG to admin users and fix three FT._DEBUG crashes (#1769)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1769",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ad069e16d9c61d01cae2a70b0464ba4fa93c3e2c"
+    },
     {
       "sha": "e8b80ea828",
       "message": "FT.CURSOR: check cursors only against the index they were created from (#1772)",

@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 107,
+  "score": 109,
   "commit_count": 46,
-  "review_count": 61,
+  "review_count": 63,
   "repos": [
     "valkey",
     "valkey-container",
@@ -381,6 +381,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ebfdf0af25",
+      "message": "Keep slot imports loaded during a swapdb full sync (#5143)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5143",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ebfdf0af258047c6ac022a60e548b6c4fbd952a4"
+    },
+    {
+      "sha": "42985b7b1f",
+      "message": "Limit the Lua debugger to the client that runs the session (#5596)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5596",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/42985b7b1ffb1713b0cfb23ce844c154e530595b"
+    },
     {
       "sha": "7905f4443b",
       "message": "Fix valkey-check-rdb --stats crash on keys before SELECTDB and huge DB IDs (#5471)",

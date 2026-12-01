@@ -2,8 +2,8 @@
   "title": "avifenesh",
   "login": "avifenesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/55848801?v=4",
-  "score": 269,
-  "commit_count": 102,
+  "score": 273,
+  "commit_count": 106,
   "review_count": 167,
   "repos": [
     "valkey",
@@ -15,6 +15,38 @@
     "valkey-skills"
   ],
   "commit_list": [
+    {
+      "sha": "d16b6989df",
+      "message": "Merge pull request #73 from valkey-io/feat/resolve-fixed-threads",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/72",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/d16b6989df1f47e7f9f2ec4de46efdb9d6a86982"
+    },
+    {
+      "sha": "01f8fabdb7",
+      "message": "Merge pull request #84 from valkey-io/fable-5-2-default",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/84",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/01f8fabdb7c569a088a517ea9a7f70aeee74960d"
+    },
+    {
+      "sha": "81d71e76ff",
+      "message": "Merge pull request #106 from valkey-io/reviewer/self-review-no-build",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/106",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/81d71e76fffb8b422955bc82b49087ac5ebe8c71"
+    },
+    {
+      "sha": "99805f438f",
+      "message": "Merge pull request #33 from valkey-io/fix/webhook-authorizer",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/33",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/99805f438fe07aa5a8002d18a16009ece4774781"
+    },
     {
       "sha": "48aaf97596",
       "message": "Merge pull request #40 from valkey-io/reviewer/valkey-admin",

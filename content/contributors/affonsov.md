@@ -2,9 +2,9 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 323,
+  "score": 325,
   "commit_count": 103,
-  "review_count": 220,
+  "review_count": 222,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -855,6 +855,22 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
+    {
+      "sha": "8d96c30b49",
+      "message": "docs: move unreleased changelog entries to Pending 2.7 and add a 2.6.1 section for the shipped patch (#7878)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7878",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8d96c30b49e36c86c912d110fa856c47a307dc7b"
+    },
+    {
+      "sha": "369b1249c3",
+      "message": "feat(php): valkey-search 1.3 support and RediSearch parity (#423)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/423",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/369b1249c3b71322b7ca28e95ce8476b37e73d99"
     },
     {
       "sha": "ea0f1c980a",

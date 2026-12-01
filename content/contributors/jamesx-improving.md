@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 456,
+  "score": 457,
   "commit_count": 88,
-  "review_count": 368,
+  "review_count": 369,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -742,6 +742,14 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7877",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ff8d1eeef4b9831b8be418a1cabead06bd7b905"
+    },
+    {
+      "sha": "fb0cae2d0a",
+      "message": "feat(node): allowPartialResults option for cluster info() (#7753)",
+      "date": "2026-11-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7753",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb0cae2d0a50b96d68814b736c4512869731398d"
     },
     {
       "sha": "85344265f1",

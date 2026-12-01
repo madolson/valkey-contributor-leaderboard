@@ -359,6 +359,14 @@
   ],
   "review_list": [
     {
+      "sha": "d2d2bf95a1",
+      "message": "Bump deps/luajit from `96f7b29` to `3bfb8fa`",
+      "date": "2026-11-30",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/92",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/d2d2bf95a119207b877fe9660c0071a91b0488d5"
+    },
+    {
       "sha": "6b7e8f74f9",
       "message": "Bump github/codeql-action from 4.39.4 to 4.39.5",
       "date": "2026-11-27",

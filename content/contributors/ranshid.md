@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 347,
+  "score": 353,
   "commit_count": 97,
-  "review_count": 250,
+  "review_count": 256,
   "repos": [
     "valkey",
     "valkey-container",
@@ -795,6 +795,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "42985b7b1f",
+      "message": "Limit the Lua debugger to the client that runs the session (#5596)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5596",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/42985b7b1ffb1713b0cfb23ce844c154e530595b"
+    },
+    {
+      "sha": "42985b7b1f",
+      "message": "Limit the Lua debugger to the client that runs the session (#5596)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5596",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/42985b7b1ffb1713b0cfb23ce844c154e530595b"
+    },
+    {
+      "sha": "d16b6989df",
+      "message": "Merge pull request #73 from valkey-io/feat/resolve-fixed-threads",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/72",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/d16b6989df1f47e7f9f2ec4de46efdb9d6a86982"
+    },
+    {
+      "sha": "01f8fabdb7",
+      "message": "Merge pull request #84 from valkey-io/fable-5-2-default",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/84",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/01f8fabdb7c569a088a517ea9a7f70aeee74960d"
+    },
+    {
+      "sha": "81d71e76ff",
+      "message": "Merge pull request #106 from valkey-io/reviewer/self-review-no-build",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/106",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/81d71e76fffb8b422955bc82b49087ac5ebe8c71"
+    },
+    {
+      "sha": "99805f438f",
+      "message": "Merge pull request #33 from valkey-io/fix/webhook-authorizer",
+      "date": "2026-11-30",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/33",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/99805f438fe07aa5a8002d18a16009ece4774781"
+    },
     {
       "sha": "bb94c2ebd4",
       "message": "Count delete misses and expired-key deletes in hotkey tracking (#5079)",

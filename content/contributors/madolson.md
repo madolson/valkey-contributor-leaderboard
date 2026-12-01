@@ -2,8 +2,8 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1141,
-  "commit_count": 318,
+  "score": 1142,
+  "commit_count": 319,
   "review_count": 823,
   "repos": [
     ".github",
@@ -23,6 +23,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "ebfdf0af25",
+      "message": "Keep slot imports loaded during a swapdb full sync (#5143)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5143",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ebfdf0af258047c6ac022a60e548b6c4fbd952a4"
+    },
     {
       "sha": "722068efae",
       "message": "Redesign /blog/ as a featured lead post and list, and put posts in /community/ cards (#749)",

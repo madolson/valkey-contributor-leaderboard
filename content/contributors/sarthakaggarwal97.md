@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 491,
-  "commit_count": 141,
-  "review_count": 350,
+  "score": 493,
+  "commit_count": 142,
+  "review_count": 351,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -19,6 +19,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "5804dbfa49",
+      "message": "Fix slot export accepting a slot claim from a node other than the target (#5534)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5534",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5804dbfa497feede7378d69d6e549774d30d185c"
+    },
     {
       "sha": "6357e3dc43",
       "message": "Fix double mutex unlock when shrinking IO threads (#5366)",
@@ -1149,6 +1157,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ebfdf0af25",
+      "message": "Keep slot imports loaded during a swapdb full sync (#5143)",
+      "date": "2026-11-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5143",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ebfdf0af258047c6ac022a60e548b6c4fbd952a4"
+    },
     {
       "sha": "68e3c56e97",
       "message": "Update versions.json and Dockerfiles for version 9.2.1 (#186)",

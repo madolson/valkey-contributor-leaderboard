@@ -2,9 +2,9 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 37,
+  "score": 38,
   "commit_count": 15,
-  "review_count": 22,
+  "review_count": 23,
   "repos": [
     "valkey-json",
     "valkey-search"
@@ -139,6 +139,14 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1770",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/c33d8c3edbca8a1594cd30871a07383ee0898476"
+    },
+    {
+      "sha": "5492bc75cc",
+      "message": "Reduce main-thread cost of FT.SEARCH replies (#1669)",
+      "date": "2026-11-30",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1669",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/5492bc75ccbb219d3cbbf59c45ad92304ffd96fe"
     },
     {
       "sha": "ca892ce7c7",
