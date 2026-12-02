@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 493,
-  "commit_count": 142,
-  "review_count": 351,
+  "score": 495,
+  "commit_count": 143,
+  "review_count": 352,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -19,6 +19,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "a70089582f",
+      "message": "Sign off every commit the agent makes as valkeyrie-ops (#180)",
+      "date": "2026-12-01",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/180",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/a70089582f3bfcb04f5ddb5129567058b58149ce"
+    },
     {
       "sha": "5804dbfa49",
       "message": "Fix slot export accepting a slot claim from a node other than the target (#5534)",
@@ -1157,6 +1165,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5e4d163312",
+      "message": "Wait for the fork child before killing it in rdbloadsave test (#5440)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5440",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5e4d16331244b17f184217b656eae7345da16865"
+    },
+    {
+      "sha": "ea8f21a73e",
+      "message": "Disable the flaky empty-shard failover tests in slot-migration.tcl (#5688)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5688",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ea8f21a73eb0d5aa905c5122e2e11cd64ceefda6"
+    },
     {
       "sha": "ebfdf0af25",
       "message": "Keep slot imports loaded during a swapdb full sync (#5143)",

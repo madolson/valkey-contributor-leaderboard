@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 25,
+  "score": 32,
   "commit_count": 8,
-  "review_count": 17,
+  "review_count": 24,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -78,6 +78,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0110a68368",
+      "message": "Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE (#4941)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4941",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0110a68368c06507581d1d3262c597270de98b94"
+    },
+    {
+      "sha": "55eebf210f",
+      "message": "Propagate BITFIELD when OVERFLOW FAIL only creates or grows the key (#5611)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5611",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/55eebf210f8b0712d83e76fd6ea20f19260284b8"
+    },
+    {
+      "sha": "d5c4b28033",
+      "message": "Parse numkeys strictly in genericGetKeys (#5360)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5360",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d5c4b28033e8d798bf67bd4032aa303f19f10315"
+    },
+    {
+      "sha": "3eb5754f84",
+      "message": "Reject invalid epochs in Sentinel hello messages and config (#5492)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5492",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3eb5754f84782f7984b7517165f9a66941b121f7"
+    },
+    {
+      "sha": "3eb5754f84",
+      "message": "Reject invalid epochs in Sentinel hello messages and config (#5492)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5492",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3eb5754f84782f7984b7517165f9a66941b121f7"
+    },
+    {
+      "sha": "386650d045",
+      "message": "Free a stream node when XTRIM leaves it with no live entries (#5398)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5398",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/386650d045f5bf516619f96000e365f3fabeef5b"
+    },
+    {
+      "sha": "4d36002a1a",
+      "message": "Sanitize FUNCTION LIST error replies (#5369)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5369",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4d36002a1a8738aeef7a7b5a090054893f008f08"
+    },
+    {
+      "sha": "5e4d163312",
+      "message": "Wait for the fork child before killing it in rdbloadsave test (#5440)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5440",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5e4d16331244b17f184217b656eae7345da16865"
+    },
+    {
+      "sha": "1c6c8818e2",
+      "message": "Close the link on every dropped packet in the config epoch failover test (#5443)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5443",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1c6c8818e2741f0367425299197942045424c2be"
+    },
+    {
+      "sha": "6b8bf330fd",
+      "message": "Skip replication pings in hashexpire monitor tests (#5437)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5437",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6b8bf330fde1ac475ea1df4cf234c2194efe51d2"
+    },
     {
       "sha": "7905f4443b",
       "message": "Fix valkey-check-rdb --stats crash on keys before SELECTDB and huge DB IDs (#5471)",

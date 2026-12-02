@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 100,
+  "score": 101,
   "commit_count": 37,
-  "review_count": 63,
+  "review_count": 64,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -311,6 +311,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "264e85397d",
+      "message": "Avoid TAG copies for case-sensitive updates (#1786)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1786",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/264e85397d7d85c3caa49e61c8f77160d6bc2e4f"
+    },
     {
       "sha": "ad069e16d9",
       "message": "Restrict FT._DEBUG to admin users and fix three FT._DEBUG crashes (#1769)",

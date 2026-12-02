@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 261,
-  "commit_count": 92,
-  "review_count": 169,
+  "score": 263,
+  "commit_count": 93,
+  "review_count": 170,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "395b8885a0",
+      "message": "test(e2e): retry the cert-manager manifest apply (#752)",
+      "date": "2026-12-01",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/752",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/395b8885a08624405596015d6d64727414de124e"
+    },
     {
       "sha": "0c154b3fdc",
       "message": "Release valkey-resources 0.7.0 (#357)",
@@ -751,6 +759,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "14a05d2df9",
+      "message": "perf: share a scrape's peer strings through a per-scrape table (#722)",
+      "date": "2026-12-01",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/14a05d2df9092bb45c471fda88ee449e3e637bd0"
+    },
     {
       "sha": "5fb82f9ca9",
       "message": "feat(valkey-operator): add opt-in namespace-scoped manager RBAC (#308)",

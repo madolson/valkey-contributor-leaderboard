@@ -2,8 +2,8 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 19,
-  "commit_count": 19,
+  "score": 20,
+  "commit_count": 20,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "16533f723c",
+      "message": "Fix wrong maxlen value in the script debugger on 32-bit builds (#5684)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5684",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/16533f723c621392988db1037df6ccfb9e0a55a1"
+    },
     {
       "sha": "42985b7b1f",
       "message": "Limit the Lua debugger to the client that runs the session (#5596)",

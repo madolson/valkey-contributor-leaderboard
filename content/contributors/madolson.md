@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1142,
+  "score": 1147,
   "commit_count": 319,
-  "review_count": 823,
+  "review_count": 828,
   "repos": [
     ".github",
     "assets",
@@ -2577,6 +2577,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d5c4b28033",
+      "message": "Parse numkeys strictly in genericGetKeys (#5360)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5360",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d5c4b28033e8d798bf67bd4032aa303f19f10315"
+    },
+    {
+      "sha": "3eb5754f84",
+      "message": "Reject invalid epochs in Sentinel hello messages and config (#5492)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5492",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3eb5754f84782f7984b7517165f9a66941b121f7"
+    },
+    {
+      "sha": "386650d045",
+      "message": "Free a stream node when XTRIM leaves it with no live entries (#5398)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5398",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/386650d045f5bf516619f96000e365f3fabeef5b"
+    },
+    {
+      "sha": "4d36002a1a",
+      "message": "Sanitize FUNCTION LIST error replies (#5369)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5369",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4d36002a1a8738aeef7a7b5a090054893f008f08"
+    },
+    {
+      "sha": "1c6c8818e2",
+      "message": "Close the link on every dropped packet in the config epoch failover test (#5443)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5443",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1c6c8818e2741f0367425299197942045424c2be"
+    },
+    {
+      "sha": "6b8bf330fd",
+      "message": "Skip replication pings in hashexpire monitor tests (#5437)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5437",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6b8bf330fde1ac475ea1df4cf234c2194efe51d2"
+    },
+    {
+      "sha": "393f0fe06b",
+      "message": "Document cluster bus byte counters in CLUSTER INFO (#551)",
+      "date": "2026-12-01",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/551",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/393f0fe06b6131773768b9176e97d7c35bddbeed"
+    },
     {
       "sha": "cab2e74f60",
       "message": "Keep HELLO AUTH without protover out of valkey-cli history (#5463)",

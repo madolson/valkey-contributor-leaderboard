@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1340,
+  "score": 1344,
   "commit_count": 161,
-  "review_count": 1179,
+  "review_count": 1183,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1310,6 +1310,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "25c212e053",
+      "message": "Fuse bulk string replies into a single append (#5580)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5580",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/25c212e05319cbb459449a6507543e542ee43ccc"
+    },
+    {
+      "sha": "25c212e053",
+      "message": "Fuse bulk string replies into a single append (#5580)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5580",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/25c212e05319cbb459449a6507543e542ee43ccc"
+    },
+    {
+      "sha": "3b11b8fad5",
+      "message": "Don't require node-id to be null terminated in VM_GetClusterNodeInfo (#2933)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/2933",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3b11b8fad5366277ec14adbe6a768f64298e1758"
+    },
+    {
+      "sha": "fc5ff1fc89",
+      "message": "Skip the expires-table lookup in setKey for keys without a TTL (#5388)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5388",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fc5ff1fc89b8a5d277cae8646db556e2832b3031"
+    },
     {
       "sha": "1c9b6a3815",
       "message": "Optimize bulk integer replies by building them in a single buffer (#4828)",

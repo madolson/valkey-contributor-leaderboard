@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 136,
+  "score": 140,
   "commit_count": 44,
-  "review_count": 92,
+  "review_count": 96,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -367,6 +367,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "edf27264e7",
+      "message": "perf(java): build batch commands once from the JNI arrays (#7866)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7866",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/edf27264e7b6ea8bcf245f368db94133f177ef96"
+    },
+    {
+      "sha": "92ea3c0e51",
+      "message": "feat(java): add DELEX command to Jedis compatibility layer (#7940)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7940",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/92ea3c0e5114e394d3f6b37b682ac7d9fe90ae35"
+    },
+    {
+      "sha": "55246558bc",
+      "message": "fix(java): compile out jni-rs trace and debug logging in release builds (#7865)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7865",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/55246558bc82bf4af13f3020f732aa4dd0ab1b5d"
+    },
+    {
+      "sha": "55246558bc",
+      "message": "fix(java): compile out jni-rs trace and debug logging in release builds (#7865)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7865",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/55246558bc82bf4af13f3020f732aa4dd0ab1b5d"
+    },
     {
       "sha": "431b023cad",
       "message": "fix(core): bind pooled-client handles to their borrow (#7863)",

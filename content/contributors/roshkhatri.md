@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 487,
+  "score": 488,
   "commit_count": 176,
-  "review_count": 311,
+  "review_count": 312,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1431,6 +1431,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a70089582f",
+      "message": "Sign off every commit the agent makes as valkeyrie-ops (#180)",
+      "date": "2026-12-01",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/180",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/a70089582f3bfcb04f5ddb5129567058b58149ce"
+    },
     {
       "sha": "a70408edf3",
       "message": "Validate cluster module message lengths before allocation (#5269)",

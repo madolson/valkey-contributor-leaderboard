@@ -2,13 +2,21 @@
   "title": "eliblight",
   "login": "eliblight",
   "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "8eeb4b3866",
+      "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5682",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8eeb4b38666266cf26c306916b79c9fae721d7c7"
+    },
     {
       "sha": "6dfb8203cc",
       "message": "Add debug-context config (#874)",

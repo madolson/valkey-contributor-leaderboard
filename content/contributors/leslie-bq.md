@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 62,
-  "commit_count": 16,
-  "review_count": 46,
+  "score": 68,
+  "commit_count": 19,
+  "review_count": 49,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "92ea3c0e51",
+      "message": "feat(java): add DELEX command to Jedis compatibility layer (#7940)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7940",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/92ea3c0e5114e394d3f6b37b682ac7d9fe90ae35"
+    },
+    {
+      "sha": "e8df3040a3",
+      "message": "feat(java): add NX/XX support to HSETEX to Jedis compatibility layer (#7923)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7923",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e8df3040a3081c4ad04344e3297750b074fbd2f3"
+    },
+    {
+      "sha": "45c155f84f",
+      "message": "feat(command): add DELEX command (#501)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/501",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/45c155f84f1f826b1996727806c3fe42cbeea628"
+    },
     {
       "sha": "5c7be264d1",
       "message": "feat(rust): add NX/XX key existence check to HSETEX (#7874)",
@@ -143,6 +167,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3008d84ee5",
+      "message": "docs: PHP cluster PHPRedis-style auth and timeout (#399)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/399",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/3008d84ee53005ae37ce3cb18adc71acd3eedea0"
+    },
+    {
+      "sha": "0e7b9cd68c",
+      "message": "docs: DELEX support across clients and compression incompatibility (#392)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "08c1b05d8c",
+      "message": "feat(ruby): add DELEX command support (#451)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/451",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/08c1b05d8c13bba661c421bb5bec2986eb1b3240"
+    },
     {
       "sha": "369b1249c3",
       "message": "feat(php): valkey-search 1.3 support and RediSearch parity (#423)",

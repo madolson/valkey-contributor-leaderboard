@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 364,
-  "commit_count": 111,
-  "review_count": 253,
+  "score": 372,
+  "commit_count": 113,
+  "review_count": 259,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -14,6 +14,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "639bf7783f",
+      "message": "docs: update pool and scope limitations for 2.7 (#405)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/405",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/639bf7783f42960f2d452a13d8b04ee6580f7f34"
+    },
+    {
+      "sha": "4594651123",
+      "message": "docs: list Node.js as supported on Windows (#406)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/406",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/459465112389fdd0f9b1e1449c5273e76c384e29"
+    },
     {
       "sha": "431b023cad",
       "message": "fix(core): bind pooled-client handles to their borrow (#7863)",
@@ -904,6 +920,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
+    {
+      "sha": "aa18eece79",
+      "message": "fix(core): count every request timeout in glide.timeout_errors (#7845)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7845",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aa18eece79f45ec163fc99ade57bd9c987e16330"
+    },
+    {
+      "sha": "a032e1098f",
+      "message": "feat(python): allow_partial_results option for cluster info() (#7757)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7757",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a032e1098f40978924015f7a786560051180a415"
+    },
+    {
+      "sha": "c18ef409b7",
+      "message": "test(node): pin single-node route and lost-primary timeout for partial info results (#7910)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7910",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c18ef409b7a0f6f89eec3bb0c71a60a614204253"
+    },
+    {
+      "sha": "ca3de6cbf5",
+      "message": "feat(java): infoWithPartialResults for the cluster client (#7754)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7754",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ca3de6cbf5e2e62cfa697f3e6afa03051325b7bc"
+    },
+    {
+      "sha": "5021a0c88e",
+      "message": "feat(ffi, go): InfoWithPartialResults for the cluster client (#7756)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7756",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5021a0c88eb2249c8e4d0a3c310a2b1a02c89399"
+    },
     {
       "sha": "5ed3fdadb7",
       "message": "fix(core): keep ParseError kind in per-node partial results (#7897)",

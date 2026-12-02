@@ -2,8 +2,8 @@
   "title": "KarthikSubbarao",
   "login": "KarthikSubbarao",
   "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
-  "score": 355,
-  "commit_count": 144,
+  "score": 356,
+  "commit_count": 145,
   "review_count": 211,
   "repos": [
     "valkey",
@@ -18,6 +18,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "b46349f90e",
+      "message": "Update blog author for vlo blog (#811)",
+      "date": "2026-12-01",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/811",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/b46349f90eba8ecf946202488c88b099ea071298"
+    },
     {
       "sha": "c94ef79394",
       "message": "Add blog post: Introducing the Valkey Large Object Module (#783)",

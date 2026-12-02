@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 571,
-  "commit_count": 173,
-  "review_count": 398,
+  "score": 581,
+  "commit_count": 180,
+  "review_count": 401,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,62 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "b850c9979c",
+      "message": "test(java): fix flaky IamTokenCallbackTest deadlines (#7733)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7733",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b850c9979c40dd8412e40bd7a15fa8fc6790415b"
+    },
+    {
+      "sha": "b5f4a2be2a",
+      "message": "fix(python): stop test_response_failure_preserves_later_frames flaking on StopIteration (#7590)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7590",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b5f4a2be2a9688a9f04ddd6da9a0b83a319ebd76"
+    },
+    {
+      "sha": "a032e1098f",
+      "message": "feat(python): allow_partial_results option for cluster info() (#7757)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7757",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a032e1098f40978924015f7a786560051180a415"
+    },
+    {
+      "sha": "c18ef409b7",
+      "message": "test(node): pin single-node route and lost-primary timeout for partial info results (#7910)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7910",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c18ef409b7a0f6f89eec3bb0c71a60a614204253"
+    },
+    {
+      "sha": "c3c1e97699",
+      "message": "test(node): reduce cluster size in Dns.test.ts to fix startup timeout flake (#7854)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7854",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3c1e976990e8181a892c1895121050aa9a72add"
+    },
+    {
+      "sha": "ca3de6cbf5",
+      "message": "feat(java): infoWithPartialResults for the cluster client (#7754)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7754",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ca3de6cbf5e2e62cfa697f3e6afa03051325b7bc"
+    },
+    {
+      "sha": "5021a0c88e",
+      "message": "feat(ffi, go): InfoWithPartialResults for the cluster client (#7756)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7756",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5021a0c88eb2249c8e4d0a3c310a2b1a02c89399"
+    },
     {
       "sha": "5ed3fdadb7",
       "message": "fix(core): keep ParseError kind in per-node partial results (#7897)",
@@ -1401,6 +1457,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a436d2d0e6",
+      "message": "fix(go): initialize pubsub handlers before client registration (#7822)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7822",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a436d2d0e62b5347a840f5c9f549d3401179af3a"
+    },
+    {
+      "sha": "0d7e846727",
+      "message": "fix(core): reject empty commands to avoid shifted replies (#7892)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7892",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7e846727bd82f952d84e1fa09a48308068012b"
+    },
+    {
+      "sha": "aa18eece79",
+      "message": "fix(core): count every request timeout in glide.timeout_errors (#7845)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7845",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aa18eece79f45ec163fc99ade57bd9c987e16330"
+    },
+    {
+      "sha": "125e6350c6",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from 8d5d1355dfd433edb6058e477fa5d15840712ad8 to 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe (#453)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/453",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/125e6350c648f7c8c5ea21e331f994da9d173787"
+    },
+    {
+      "sha": "eb89d223f7",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/git-secrets-scan.yml from 8d5d1355dfd433edb6058e477fa5d15840712ad8 to 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe (#454)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/454",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/eb89d223f749aaf6bad714517e057776312b8a99"
+    },
     {
       "sha": "1f72edb4b3",
       "message": "build(deps): bump the patch-updates group across 8 directories with 21 updates (#7903)",

@@ -2,9 +2,9 @@
   "title": "naglera",
   "login": "naglera",
   "avatar_url": "https://avatars.githubusercontent.com/u/58042354?v=4",
-  "score": 44,
+  "score": 45,
   "commit_count": 23,
-  "review_count": 21,
+  "review_count": 22,
   "repos": [
     "valkey",
     "valkey-doc"
@@ -196,6 +196,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8eeb4b3866",
+      "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5682",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8eeb4b38666266cf26c306916b79c9fae721d7c7"
+    },
     {
       "sha": "16debeacec",
       "message": "Abort dual-channel sync if the primary link breaks while streaming (#5417)",

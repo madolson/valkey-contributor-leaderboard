@@ -2,8 +2,8 @@
   "title": "dvkashapov",
   "login": "dvkashapov",
   "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
-  "score": 137,
-  "commit_count": 26,
+  "score": 138,
+  "commit_count": 27,
   "review_count": 111,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-luau"
   ],
   "commit_list": [
+    {
+      "sha": "048c5389d3",
+      "message": "Skip new debugger tests",
+      "date": "2026-12-01",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/93",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/048c5389d36db98ce24b80d9e52f30bb7f68321c"
+    },
     {
       "sha": "20f6409302",
       "message": "Make VM_CallArgv() API public (#3911)",

@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1050,
-  "commit_count": 401,
+  "score": 1051,
+  "commit_count": 402,
   "review_count": 649,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "4b41ec7fd6",
+      "message": "Fix stale config name in forkless BGSAVE snapshot test (#5705)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5705",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4b41ec7fd6e6c4b6c4ab19bf111f5de3526899a0"
+    },
     {
       "sha": "bb94c2ebd4",
       "message": "Count delete misses and expired-key deletes in hotkey tracking (#5079)",

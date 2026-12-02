@@ -2,8 +2,8 @@
   "title": "alon-arenberg",
   "login": "alon-arenberg",
   "avatar_url": "https://avatars.githubusercontent.com/u/93711356?v=4",
-  "score": 30,
-  "commit_count": 30,
+  "score": 31,
+  "commit_count": 31,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "9dd480bd02",
+      "message": "Purge hot-key state only when a slot leaves this node's shard (#5660)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5660",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9dd480bd0233637874fad556510a5e35213ae1ff"
+    },
     {
       "sha": "39a17bfc71",
       "message": "hotkeys: drop the INFO hotkeys fields, removed from the server (#562)",

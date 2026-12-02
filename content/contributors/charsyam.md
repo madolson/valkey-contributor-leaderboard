@@ -2,9 +2,9 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 20,
+  "score": 22,
   "commit_count": 15,
-  "review_count": 5,
+  "review_count": 7,
   "repos": [
     "valkey"
   ],
@@ -131,6 +131,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c0e9bcc3e9",
+      "message": "Fix AOF/slot-migration dropping deleted stream PEL entries (#4973)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4973",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0e9bcc3e9c5a4394de0fa8ab30ca5fd2e952e4b"
+    },
+    {
+      "sha": "55eebf210f",
+      "message": "Propagate BITFIELD when OVERFLOW FAIL only creates or grows the key (#5611)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5611",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/55eebf210f8b0712d83e76fd6ea20f19260284b8"
+    },
     {
       "sha": "b8d6a54e7a",
       "message": "Skip pubsub channel defrag while a pending reply holds a reference (#4971)",

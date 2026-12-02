@@ -44,7 +44,7 @@
       "name": "Viktor S\u00f6derqvist",
       "company": "Ericsson Software Technology",
       "commits": 161,
-      "reviews": 1179,
+      "reviews": 1183,
       "per_repo": {
         "libvalkey": {
           "2024-06": [
@@ -255,7 +255,11 @@
           ],
           "2026-11": [
             0,
-            13
+            14
+          ],
+          "2026-12": [
+            0,
+            3
           ]
         },
         "valkey-container": {
@@ -507,7 +511,7 @@
           ]
         }
       },
-      "score": 1340,
+      "score": 1344,
       "repos": [
         "libvalkey",
         "valkey",
@@ -641,7 +645,7 @@
       "name": "Madelyn Olson",
       "company": "Amazon Web Services",
       "commits": 319,
-      "reviews": 823,
+      "reviews": 828,
       "per_repo": {
         ".github": {
           "2024-05": [
@@ -791,6 +795,10 @@
           "2026-11": [
             46,
             13
+          ],
+          "2026-12": [
+            0,
+            4
           ]
         },
         "valkey-admin": {
@@ -984,7 +992,7 @@
           ],
           "2026-11": [
             2,
-            10
+            11
           ]
         },
         "valkey-hashes": {
@@ -1178,7 +1186,7 @@
           ]
         }
       },
-      "score": 1142,
+      "score": 1147,
       "repos": [
         ".github",
         "assets",
@@ -1203,7 +1211,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
       "name": "Binbin",
       "company": "Tencent Cloud NoSQL",
-      "commits": 401,
+      "commits": 402,
       "reviews": 649,
       "per_repo": {
         "valkey": {
@@ -1334,6 +1342,10 @@
           "2026-11": [
             3,
             15
+          ],
+          "2026-12": [
+            1,
+            0
           ]
         },
         "valkey-bloom": {
@@ -1459,7 +1471,7 @@
           ]
         }
       },
-      "score": 1050,
+      "score": 1051,
       "repos": [
         "valkey",
         "valkey-bloom",
@@ -1476,7 +1488,7 @@
       "name": "Yi-Pin Chen",
       "company": "Improving",
       "commits": 45,
-      "reviews": 947,
+      "reviews": 956,
       "per_repo": {
         "spring-data-valkey": {
           "2026-09": [
@@ -1613,7 +1625,11 @@
           ],
           "2026-11": [
             0,
-            58
+            59
+          ],
+          "2026-12": [
+            0,
+            7
           ]
         },
         "valkey-glide-csharp": {
@@ -1764,6 +1780,10 @@
           "2026-11": [
             0,
             6
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         },
         "valkey-glide-ruby": {
@@ -1793,7 +1813,7 @@
           ]
         }
       },
-      "score": 992,
+      "score": 1001,
       "repos": [
         "spring-data-valkey",
         "valkey-doc",
@@ -1810,8 +1830,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
       "name": "Thomas Zhou",
       "company": "Improving",
-      "commits": 173,
-      "reviews": 398,
+      "commits": 180,
+      "reviews": 401,
       "per_repo": {
         ".github": {
           "2026-07": [
@@ -1896,7 +1916,11 @@
           ],
           "2026-11": [
             28,
-            32
+            33
+          ],
+          "2026-12": [
+            7,
+            2
           ]
         },
         "valkey-glide-csharp": {
@@ -2044,7 +2068,7 @@
           ]
         }
       },
-      "score": 571,
+      "score": 581,
       "repos": [
         ".github",
         "spring-data-valkey",
@@ -2118,8 +2142,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
       "name": "",
       "company": "",
-      "commits": 170,
-      "reviews": 349,
+      "commits": 171,
+      "reviews": 358,
       "per_repo": {
         "valkey-glide": {
           "2024-08": [
@@ -2228,7 +2252,11 @@
           ],
           "2026-11": [
             3,
-            8
+            9
+          ],
+          "2026-12": [
+            1,
+            4
           ]
         },
         "valkey-glide-csharp": {
@@ -2316,6 +2344,10 @@
           ],
           "2026-11": [
             0,
+            3
+          ],
+          "2026-12": [
+            0,
             1
           ]
         },
@@ -2374,7 +2406,7 @@
           ],
           "2026-11": [
             5,
-            18
+            19
           ]
         },
         "valkey-glide-ruby": {
@@ -2400,7 +2432,7 @@
           ]
         }
       },
-      "score": 519,
+      "score": 529,
       "repos": [
         "valkey-glide",
         "valkey-glide-csharp",
@@ -2415,8 +2447,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
       "name": "Sarthak Aggarwal",
       "company": "aws @valkey-io @opensearch-project",
-      "commits": 142,
-      "reviews": 351,
+      "commits": 143,
+      "reviews": 352,
       "per_repo": {
         "valkey": {
           "2024-12": [
@@ -2514,6 +2546,10 @@
           "2026-11": [
             16,
             13
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         },
         "valkey-bundle": {
@@ -2558,6 +2594,10 @@
           "2026-11": [
             2,
             1
+          ],
+          "2026-12": [
+            1,
+            0
           ]
         },
         "valkey-container": {
@@ -2753,7 +2793,7 @@
           ]
         }
       },
-      "score": 493,
+      "score": 495,
       "repos": [
         "valkey",
         "valkey-bundle",
@@ -2775,7 +2815,7 @@
       "name": "Roshan Khatri",
       "company": "",
       "commits": 176,
-      "reviews": 311,
+      "reviews": 312,
       "per_repo": {
         "valkey": {
           "2024-03": [
@@ -2971,6 +3011,10 @@
           "2026-11": [
             0,
             2
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         },
         "valkey-container": {
@@ -3392,7 +3436,7 @@
           ]
         }
       },
-      "score": 487,
+      "score": 488,
       "repos": [
         "valkey",
         "valkey-bloom",
@@ -3416,7 +3460,7 @@
       "name": "James Xin",
       "company": "",
       "commits": 88,
-      "reviews": 369,
+      "reviews": 382,
       "per_repo": {
         "valkey-glide": {
           "2024-06": [
@@ -3533,7 +3577,11 @@
           ],
           "2026-11": [
             3,
-            47
+            54
+          ],
+          "2026-12": [
+            0,
+            3
           ]
         },
         "valkey-glide-csharp": {
@@ -3624,6 +3672,10 @@
           "2026-11": [
             0,
             2
+          ],
+          "2026-12": [
+            0,
+            3
           ]
         },
         "valkey-glide-ruby": {
@@ -3649,7 +3701,7 @@
           ]
         }
       },
-      "score": 457,
+      "score": 470,
       "repos": [
         "valkey-glide",
         "valkey-glide-csharp",
@@ -3664,8 +3716,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
       "name": "Taylor Curran",
       "company": "Bit-Quill",
-      "commits": 247,
-      "reviews": 190,
+      "commits": 248,
+      "reviews": 191,
       "per_repo": {
         "valkey-doc": {
           "2026-04": [
@@ -3812,7 +3864,7 @@
           ],
           "2026-11": [
             1,
-            2
+            3
           ]
         },
         "valkey-glide-php": {
@@ -3873,6 +3925,10 @@
           "2026-11": [
             0,
             7
+          ],
+          "2026-12": [
+            1,
+            0
           ]
         },
         "valkey-io.github.io": {
@@ -3882,7 +3938,7 @@
           ]
         }
       },
-      "score": 437,
+      "score": 439,
       "repos": [
         "valkey-doc",
         "valkey-glide",
@@ -3899,8 +3955,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
       "name": "Alex Le",
       "company": "",
-      "commits": 158,
-      "reviews": 242,
+      "commits": 162,
+      "reviews": 247,
       "per_repo": {
         "spring-data-valkey": {
           "2026-05": [
@@ -3978,6 +4034,10 @@
           "2026-11": [
             4,
             12
+          ],
+          "2026-12": [
+            1,
+            1
           ]
         },
         "valkey-glide-csharp": {
@@ -4061,7 +4121,11 @@
           ],
           "2026-11": [
             13,
-            3
+            5
+          ],
+          "2026-12": [
+            3,
+            0
           ]
         },
         "valkey-glide-php": {
@@ -4117,7 +4181,7 @@
           ],
           "2026-11": [
             11,
-            6
+            8
           ]
         },
         "valkey-io.github.io": {
@@ -4131,7 +4195,7 @@
           ]
         }
       },
-      "score": 400,
+      "score": 409,
       "repos": [
         "spring-data-valkey",
         "valkey-doc",
@@ -4150,7 +4214,7 @@
       "name": "Allen Samuels",
       "company": "Amazon Web Services",
       "commits": 111,
-      "reviews": 271,
+      "reviews": 272,
       "per_repo": {
         "valkey": {
           "2025-08": [
@@ -4275,7 +4339,7 @@
           ],
           "2026-11": [
             20,
-            18
+            19
           ],
           "2026-12": [
             1,
@@ -4283,7 +4347,7 @@
           ]
         }
       },
-      "score": 382,
+      "score": 383,
       "repos": [
         "valkey",
         "valkey-doc",
@@ -4298,8 +4362,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
       "name": "Jeremy Parr-Pearson",
       "company": "",
-      "commits": 111,
-      "reviews": 253,
+      "commits": 113,
+      "reviews": 259,
       "per_repo": {
         "spring-data-valkey": {
           "2025-10": [
@@ -4395,6 +4459,10 @@
           "2026-11": [
             9,
             30
+          ],
+          "2026-12": [
+            0,
+            6
           ]
         },
         "valkey-glide-csharp": {
@@ -4475,6 +4543,10 @@
           "2026-11": [
             1,
             7
+          ],
+          "2026-12": [
+            2,
+            0
           ]
         },
         "valkey-glide-php": {
@@ -4510,7 +4582,7 @@
           ]
         }
       },
-      "score": 364,
+      "score": 372,
       "repos": [
         "spring-data-valkey",
         "valkey-glide",
@@ -4521,12 +4593,277 @@
       ]
     },
     {
+      "login": "ranshid",
+      "id": 88133677,
+      "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
+      "name": "Ran Shidlansik",
+      "company": "Amazon Web Services",
+      "commits": 98,
+      "reviews": 260,
+      "per_repo": {
+        "valkey": {
+          "2024-03": [
+            1,
+            0
+          ],
+          "2024-05": [
+            0,
+            1
+          ],
+          "2024-06": [
+            3,
+            3
+          ],
+          "2024-07": [
+            2,
+            4
+          ],
+          "2024-08": [
+            1,
+            2
+          ],
+          "2024-09": [
+            2,
+            3
+          ],
+          "2024-10": [
+            3,
+            1
+          ],
+          "2024-11": [
+            1,
+            10
+          ],
+          "2024-12": [
+            3,
+            8
+          ],
+          "2025-01": [
+            5,
+            10
+          ],
+          "2025-02": [
+            5,
+            14
+          ],
+          "2025-03": [
+            1,
+            4
+          ],
+          "2025-04": [
+            1,
+            4
+          ],
+          "2025-05": [
+            3,
+            9
+          ],
+          "2025-06": [
+            0,
+            9
+          ],
+          "2025-07": [
+            4,
+            2
+          ],
+          "2025-08": [
+            14,
+            14
+          ],
+          "2025-09": [
+            3,
+            12
+          ],
+          "2025-10": [
+            1,
+            4
+          ],
+          "2025-11": [
+            1,
+            11
+          ],
+          "2025-12": [
+            4,
+            9
+          ],
+          "2026-01": [
+            8,
+            17
+          ],
+          "2026-02": [
+            1,
+            8
+          ],
+          "2026-03": [
+            4,
+            7
+          ],
+          "2026-04": [
+            1,
+            4
+          ],
+          "2026-05": [
+            5,
+            11
+          ],
+          "2026-06": [
+            2,
+            4
+          ],
+          "2026-07": [
+            0,
+            8
+          ],
+          "2026-08": [
+            4,
+            4
+          ],
+          "2026-09": [
+            0,
+            10
+          ],
+          "2026-10": [
+            0,
+            10
+          ],
+          "2026-11": [
+            1,
+            13
+          ],
+          "2026-12": [
+            0,
+            4
+          ]
+        },
+        "valkey-container": {
+          "2025-02": [
+            2,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2025-03": [
+            3,
+            1
+          ],
+          "2025-05": [
+            0,
+            1
+          ],
+          "2025-09": [
+            1,
+            1
+          ],
+          "2025-10": [
+            0,
+            1
+          ],
+          "2026-01": [
+            0,
+            1
+          ],
+          "2026-09": [
+            0,
+            1
+          ],
+          "2026-10": [
+            0,
+            2
+          ],
+          "2026-11": [
+            0,
+            2
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-glide": {
+          "2026-05": [
+            1,
+            0
+          ]
+        },
+        "valkey-hashes": {
+          "2025-02": [
+            1,
+            0
+          ]
+        },
+        "valkey-io.github.io": {
+          "2025-02": [
+            1,
+            0
+          ],
+          "2025-03": [
+            1,
+            0
+          ],
+          "2025-04": [
+            1,
+            1
+          ],
+          "2025-09": [
+            1,
+            0
+          ],
+          "2026-05": [
+            0,
+            4
+          ],
+          "2026-10": [
+            0,
+            1
+          ]
+        },
+        "valkey-perf-benchmark": {
+          "2026-03": [
+            1,
+            0
+          ]
+        },
+        "valkey-review-bot": {
+          "2026-10": [
+            0,
+            3
+          ],
+          "2026-11": [
+            0,
+            5
+          ]
+        },
+        "valkey-try-me": {
+          "2025-05": [
+            0,
+            1
+          ],
+          "2025-12": [
+            0,
+            1
+          ]
+        }
+      },
+      "score": 358,
+      "repos": [
+        "valkey",
+        "valkey-container",
+        "valkey-doc",
+        "valkey-glide",
+        "valkey-hashes",
+        "valkey-io.github.io",
+        "valkey-perf-benchmark",
+        "valkey-review-bot",
+        "valkey-try-me"
+      ]
+    },
+    {
       "login": "KarthikSubbarao",
       "id": 104098378,
       "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
       "name": "",
       "company": "",
-      "commits": 144,
+      "commits": 145,
       "reviews": 211,
       "per_repo": {
         "valkey": {
@@ -4649,6 +4986,10 @@
             0
           ],
           "2026-11": [
+            1,
+            0
+          ],
+          "2026-12": [
             1,
             0
           ]
@@ -4802,7 +5143,7 @@
           ]
         }
       },
-      "score": 355,
+      "score": 356,
       "repos": [
         "valkey",
         "valkey-bloom",
@@ -4817,270 +5158,13 @@
       ]
     },
     {
-      "login": "ranshid",
-      "id": 88133677,
-      "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-      "name": "Ran Shidlansik",
-      "company": "Amazon Web Services",
-      "commits": 97,
-      "reviews": 256,
-      "per_repo": {
-        "valkey": {
-          "2024-03": [
-            1,
-            0
-          ],
-          "2024-05": [
-            0,
-            1
-          ],
-          "2024-06": [
-            3,
-            3
-          ],
-          "2024-07": [
-            2,
-            4
-          ],
-          "2024-08": [
-            1,
-            2
-          ],
-          "2024-09": [
-            2,
-            3
-          ],
-          "2024-10": [
-            3,
-            1
-          ],
-          "2024-11": [
-            1,
-            10
-          ],
-          "2024-12": [
-            3,
-            8
-          ],
-          "2025-01": [
-            5,
-            10
-          ],
-          "2025-02": [
-            5,
-            14
-          ],
-          "2025-03": [
-            1,
-            4
-          ],
-          "2025-04": [
-            1,
-            4
-          ],
-          "2025-05": [
-            3,
-            9
-          ],
-          "2025-06": [
-            0,
-            9
-          ],
-          "2025-07": [
-            4,
-            2
-          ],
-          "2025-08": [
-            14,
-            14
-          ],
-          "2025-09": [
-            3,
-            12
-          ],
-          "2025-10": [
-            1,
-            4
-          ],
-          "2025-11": [
-            1,
-            11
-          ],
-          "2025-12": [
-            4,
-            9
-          ],
-          "2026-01": [
-            8,
-            17
-          ],
-          "2026-02": [
-            1,
-            8
-          ],
-          "2026-03": [
-            4,
-            7
-          ],
-          "2026-04": [
-            1,
-            4
-          ],
-          "2026-05": [
-            5,
-            11
-          ],
-          "2026-06": [
-            2,
-            4
-          ],
-          "2026-07": [
-            0,
-            8
-          ],
-          "2026-08": [
-            4,
-            4
-          ],
-          "2026-09": [
-            0,
-            10
-          ],
-          "2026-10": [
-            0,
-            10
-          ],
-          "2026-11": [
-            1,
-            13
-          ]
-        },
-        "valkey-container": {
-          "2025-02": [
-            2,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2025-03": [
-            3,
-            1
-          ],
-          "2025-05": [
-            0,
-            1
-          ],
-          "2025-09": [
-            1,
-            1
-          ],
-          "2025-10": [
-            0,
-            1
-          ],
-          "2026-01": [
-            0,
-            1
-          ],
-          "2026-09": [
-            0,
-            1
-          ],
-          "2026-10": [
-            0,
-            2
-          ],
-          "2026-11": [
-            0,
-            2
-          ]
-        },
-        "valkey-glide": {
-          "2026-05": [
-            1,
-            0
-          ]
-        },
-        "valkey-hashes": {
-          "2025-02": [
-            1,
-            0
-          ]
-        },
-        "valkey-io.github.io": {
-          "2025-02": [
-            1,
-            0
-          ],
-          "2025-03": [
-            1,
-            0
-          ],
-          "2025-04": [
-            1,
-            1
-          ],
-          "2025-09": [
-            1,
-            0
-          ],
-          "2026-05": [
-            0,
-            4
-          ],
-          "2026-10": [
-            0,
-            1
-          ]
-        },
-        "valkey-perf-benchmark": {
-          "2026-03": [
-            1,
-            0
-          ]
-        },
-        "valkey-review-bot": {
-          "2026-10": [
-            0,
-            3
-          ],
-          "2026-11": [
-            0,
-            5
-          ]
-        },
-        "valkey-try-me": {
-          "2025-05": [
-            0,
-            1
-          ],
-          "2025-12": [
-            0,
-            1
-          ]
-        }
-      },
-      "score": 353,
-      "repos": [
-        "valkey",
-        "valkey-container",
-        "valkey-doc",
-        "valkey-glide",
-        "valkey-hashes",
-        "valkey-io.github.io",
-        "valkey-perf-benchmark",
-        "valkey-review-bot",
-        "valkey-try-me"
-      ]
-    },
-    {
       "login": "bjosv",
       "id": 60651423,
       "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
       "name": "Bj\u00f6rn Svensson",
       "company": "Ericsson",
-      "commits": 147,
-      "reviews": 196,
+      "commits": 148,
+      "reviews": 197,
       "per_repo": {
         "libvalkey": {
           "2024-06": [
@@ -5302,10 +5386,14 @@
           "2026-11": [
             10,
             22
+          ],
+          "2026-12": [
+            1,
+            1
           ]
         }
       },
-      "score": 343,
+      "score": 345,
       "repos": [
         "libvalkey",
         "valkey",
@@ -5559,140 +5647,12 @@
       ]
     },
     {
-      "login": "shohamazon",
-      "id": 116083498,
-      "avatar_url": "https://avatars.githubusercontent.com/u/116083498?v=4",
-      "name": "Shoham Elias",
-      "company": "Amazon Web Services",
-      "commits": 135,
-      "reviews": 180,
-      "per_repo": {
-        "valkey": {
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-glide": {
-          "2024-03": [
-            2,
-            3
-          ],
-          "2024-04": [
-            8,
-            13
-          ],
-          "2024-05": [
-            9,
-            17
-          ],
-          "2024-06": [
-            19,
-            7
-          ],
-          "2024-07": [
-            35,
-            22
-          ],
-          "2024-08": [
-            10,
-            2
-          ],
-          "2024-09": [
-            8,
-            6
-          ],
-          "2024-10": [
-            11,
-            10
-          ],
-          "2024-11": [
-            4,
-            11
-          ],
-          "2024-12": [
-            1,
-            3
-          ],
-          "2025-01": [
-            0,
-            1
-          ],
-          "2025-02": [
-            0,
-            2
-          ],
-          "2025-03": [
-            1,
-            4
-          ],
-          "2025-04": [
-            3,
-            12
-          ],
-          "2025-05": [
-            11,
-            12
-          ],
-          "2025-06": [
-            0,
-            10
-          ],
-          "2025-07": [
-            0,
-            4
-          ],
-          "2025-08": [
-            0,
-            15
-          ],
-          "2025-09": [
-            0,
-            7
-          ],
-          "2025-10": [
-            3,
-            9
-          ],
-          "2025-12": [
-            1,
-            2
-          ],
-          "2026-01": [
-            3,
-            3
-          ],
-          "2026-02": [
-            2,
-            2
-          ],
-          "2026-03": [
-            0,
-            2
-          ],
-          "2026-04": [
-            2,
-            1
-          ],
-          "2026-05": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 315,
-      "repos": [
-        "valkey",
-        "valkey-glide"
-      ]
-    },
-    {
       "login": "hpatro",
       "id": 30795839,
       "avatar_url": "https://avatars.githubusercontent.com/u/30795839?v=4",
       "name": "Harkrishn Patro",
       "company": "AWS",
-      "commits": 67,
+      "commits": 68,
       "reviews": 247,
       "per_repo": {
         "valkey": {
@@ -5899,6 +5859,10 @@
           "2026-11": [
             1,
             0
+          ],
+          "2026-12": [
+            1,
+            0
           ]
         },
         "valkey-hashes": {
@@ -5974,7 +5938,7 @@
           ]
         }
       },
-      "score": 314,
+      "score": 315,
       "repos": [
         "valkey",
         "valkey-bloom",
@@ -5985,6 +5949,134 @@
         "valkey-io.github.io",
         "valkey-json",
         "valkey-rfc"
+      ]
+    },
+    {
+      "login": "shohamazon",
+      "id": 116083498,
+      "avatar_url": "https://avatars.githubusercontent.com/u/116083498?v=4",
+      "name": "Shoham Elias",
+      "company": "Amazon Web Services",
+      "commits": 135,
+      "reviews": 180,
+      "per_repo": {
+        "valkey": {
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-glide": {
+          "2024-03": [
+            2,
+            3
+          ],
+          "2024-04": [
+            8,
+            13
+          ],
+          "2024-05": [
+            9,
+            17
+          ],
+          "2024-06": [
+            19,
+            7
+          ],
+          "2024-07": [
+            35,
+            22
+          ],
+          "2024-08": [
+            10,
+            2
+          ],
+          "2024-09": [
+            8,
+            6
+          ],
+          "2024-10": [
+            11,
+            10
+          ],
+          "2024-11": [
+            4,
+            11
+          ],
+          "2024-12": [
+            1,
+            3
+          ],
+          "2025-01": [
+            0,
+            1
+          ],
+          "2025-02": [
+            0,
+            2
+          ],
+          "2025-03": [
+            1,
+            4
+          ],
+          "2025-04": [
+            3,
+            12
+          ],
+          "2025-05": [
+            11,
+            12
+          ],
+          "2025-06": [
+            0,
+            10
+          ],
+          "2025-07": [
+            0,
+            4
+          ],
+          "2025-08": [
+            0,
+            15
+          ],
+          "2025-09": [
+            0,
+            7
+          ],
+          "2025-10": [
+            3,
+            9
+          ],
+          "2025-12": [
+            1,
+            2
+          ],
+          "2026-01": [
+            3,
+            3
+          ],
+          "2026-02": [
+            2,
+            2
+          ],
+          "2026-03": [
+            0,
+            2
+          ],
+          "2026-04": [
+            2,
+            1
+          ],
+          "2026-05": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 315,
+      "repos": [
+        "valkey",
+        "valkey-glide"
       ]
     },
     {
@@ -6152,6 +6244,135 @@
         "valkey-io.github.io",
         "valkey-review-bot",
         "valkey-skills"
+      ]
+    },
+    {
+      "login": "jdheyburn",
+      "id": 34041368,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
+      "name": "Joseph Heyburn",
+      "company": "braze-inc",
+      "commits": 93,
+      "reviews": 170,
+      "per_repo": {
+        "valkey": {
+          "2026-02": [
+            1,
+            0
+          ],
+          "2026-07": [
+            1,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-helm": {
+          "2026-04": [
+            0,
+            1
+          ],
+          "2026-05": [
+            0,
+            1
+          ],
+          "2026-06": [
+            5,
+            4
+          ],
+          "2026-07": [
+            2,
+            4
+          ],
+          "2026-08": [
+            1,
+            1
+          ],
+          "2026-09": [
+            2,
+            2
+          ],
+          "2026-10": [
+            8,
+            0
+          ],
+          "2026-11": [
+            5,
+            2
+          ]
+        },
+        "valkey-io.github.io": {
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-operator": {
+          "2025-10": [
+            5,
+            0
+          ],
+          "2026-01": [
+            0,
+            4
+          ],
+          "2026-02": [
+            0,
+            8
+          ],
+          "2026-03": [
+            3,
+            7
+          ],
+          "2026-04": [
+            2,
+            10
+          ],
+          "2026-05": [
+            9,
+            12
+          ],
+          "2026-06": [
+            5,
+            16
+          ],
+          "2026-07": [
+            6,
+            13
+          ],
+          "2026-08": [
+            5,
+            16
+          ],
+          "2026-09": [
+            5,
+            9
+          ],
+          "2026-10": [
+            8,
+            13
+          ],
+          "2026-11": [
+            17,
+            47
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 263,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-helm",
+        "valkey-io.github.io",
+        "valkey-operator"
       ]
     },
     {
@@ -6333,131 +6554,6 @@
         "valkey-glide-docs",
         "valkey-glide-php",
         "valkey-glide-ruby"
-      ]
-    },
-    {
-      "login": "jdheyburn",
-      "id": 34041368,
-      "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-      "name": "Joseph Heyburn",
-      "company": "braze-inc",
-      "commits": 92,
-      "reviews": 169,
-      "per_repo": {
-        "valkey": {
-          "2026-02": [
-            1,
-            0
-          ],
-          "2026-07": [
-            1,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-helm": {
-          "2026-04": [
-            0,
-            1
-          ],
-          "2026-05": [
-            0,
-            1
-          ],
-          "2026-06": [
-            5,
-            4
-          ],
-          "2026-07": [
-            2,
-            4
-          ],
-          "2026-08": [
-            1,
-            1
-          ],
-          "2026-09": [
-            2,
-            2
-          ],
-          "2026-10": [
-            8,
-            0
-          ],
-          "2026-11": [
-            5,
-            2
-          ]
-        },
-        "valkey-io.github.io": {
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-operator": {
-          "2025-10": [
-            5,
-            0
-          ],
-          "2026-01": [
-            0,
-            4
-          ],
-          "2026-02": [
-            0,
-            8
-          ],
-          "2026-03": [
-            3,
-            7
-          ],
-          "2026-04": [
-            2,
-            10
-          ],
-          "2026-05": [
-            9,
-            12
-          ],
-          "2026-06": [
-            5,
-            16
-          ],
-          "2026-07": [
-            6,
-            13
-          ],
-          "2026-08": [
-            5,
-            16
-          ],
-          "2026-09": [
-            5,
-            9
-          ],
-          "2026-10": [
-            8,
-            13
-          ],
-          "2026-11": [
-            17,
-            46
-          ]
-        }
-      },
-      "score": 261,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-helm",
-        "valkey-io.github.io",
-        "valkey-operator"
       ]
     },
     {
@@ -8260,8 +8356,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
       "name": "Brennan",
       "company": "Amazon",
-      "commits": 47,
-      "reviews": 128,
+      "commits": 48,
+      "reviews": 130,
       "per_repo": {
         "valkey": {
           "2024-07": [
@@ -8344,15 +8440,15 @@
           ],
           "2026-11": [
             3,
-            12
+            13
           ],
           "2026-12": [
-            0,
-            1
+            1,
+            2
           ]
         }
       },
-      "score": 175,
+      "score": 178,
       "repos": [
         "valkey",
         "valkey-doc",
@@ -9027,50 +9123,13 @@
       ]
     },
     {
-      "login": "Elen-Ghulam",
-      "id": 0,
-      "avatar_url": "https://github.com/Elen-Ghulam.png?size=64",
-      "name": "Elen Ghulam",
-      "company": "",
-      "commits": 0,
-      "reviews": 159,
-      "per_repo": {
-        "valkey-glide": {
-          "2024-03": [
-            0,
-            3
-          ],
-          "2024-04": [
-            0,
-            58
-          ],
-          "2024-05": [
-            0,
-            38
-          ],
-          "2024-06": [
-            0,
-            35
-          ],
-          "2024-07": [
-            0,
-            25
-          ]
-        }
-      },
-      "score": 159,
-      "repos": [
-        "valkey-glide"
-      ]
-    },
-    {
       "login": "murphyjacob4",
       "id": 22739141,
       "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
       "name": "Jacob Murphy",
       "company": "Google",
       "commits": 50,
-      "reviews": 107,
+      "reviews": 114,
       "per_repo": {
         "valkey": {
           "2024-04": [
@@ -9155,7 +9214,11 @@
           ],
           "2026-11": [
             1,
-            1
+            2
+          ],
+          "2026-12": [
+            0,
+            6
           ]
         },
         "valkey-doc": {
@@ -9249,12 +9312,49 @@
           ]
         }
       },
-      "score": 157,
+      "score": 164,
       "repos": [
         "valkey",
         "valkey-doc",
         "valkey-io.github.io",
         "valkey-search"
+      ]
+    },
+    {
+      "login": "Elen-Ghulam",
+      "id": 0,
+      "avatar_url": "https://github.com/Elen-Ghulam.png?size=64",
+      "name": "Elen Ghulam",
+      "company": "",
+      "commits": 0,
+      "reviews": 159,
+      "per_repo": {
+        "valkey-glide": {
+          "2024-03": [
+            0,
+            3
+          ],
+          "2024-04": [
+            0,
+            58
+          ],
+          "2024-05": [
+            0,
+            38
+          ],
+          "2024-06": [
+            0,
+            35
+          ],
+          "2024-07": [
+            0,
+            25
+          ]
+        }
+      },
+      "score": 159,
+      "repos": [
+        "valkey-glide"
       ]
     },
     {
@@ -9264,7 +9364,7 @@
       "name": "Argus Li",
       "company": "Bit-Quill",
       "commits": 82,
-      "reviews": 73,
+      "reviews": 74,
       "per_repo": {
         "valkey-admin": {
           "2025-09": [
@@ -9325,11 +9425,11 @@
           ],
           "2026-11": [
             3,
-            9
+            10
           ]
         }
       },
-      "score": 155,
+      "score": 156,
       "repos": [
         "valkey-admin"
       ]
@@ -9509,6 +9609,271 @@
       ]
     },
     {
+      "login": "nderraugh",
+      "id": 970382,
+      "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
+      "name": "Neil Derraugh",
+      "company": "https://github.com/improving",
+      "commits": 44,
+      "reviews": 96,
+      "per_repo": {
+        "valkey-glide": {
+          "2026-07": [
+            0,
+            1
+          ],
+          "2026-08": [
+            3,
+            3
+          ],
+          "2026-09": [
+            4,
+            9
+          ],
+          "2026-10": [
+            18,
+            28
+          ],
+          "2026-11": [
+            15,
+            24
+          ],
+          "2026-12": [
+            0,
+            4
+          ]
+        },
+        "valkey-glide-csharp": {
+          "2026-08": [
+            0,
+            4
+          ],
+          "2026-09": [
+            0,
+            2
+          ],
+          "2026-10": [
+            0,
+            3
+          ],
+          "2026-11": [
+            0,
+            1
+          ]
+        },
+        "valkey-glide-docs": {
+          "2026-07": [
+            0,
+            2
+          ],
+          "2026-09": [
+            2,
+            0
+          ],
+          "2026-10": [
+            0,
+            1
+          ],
+          "2026-11": [
+            0,
+            1
+          ]
+        },
+        "valkey-glide-php": {
+          "2026-07": [
+            0,
+            1
+          ],
+          "2026-08": [
+            0,
+            4
+          ],
+          "2026-09": [
+            0,
+            1
+          ],
+          "2026-10": [
+            1,
+            0
+          ],
+          "2026-11": [
+            0,
+            1
+          ]
+        },
+        "valkey-glide-ruby": {
+          "2026-07": [
+            1,
+            1
+          ],
+          "2026-09": [
+            0,
+            5
+          ]
+        }
+      },
+      "score": 140,
+      "repos": [
+        "valkey-glide",
+        "valkey-glide-csharp",
+        "valkey-glide-docs",
+        "valkey-glide-php",
+        "valkey-glide-ruby"
+      ]
+    },
+    {
+      "login": "dvkashapov",
+      "id": 81564730,
+      "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
+      "name": "Daniil Kashapov",
+      "company": "",
+      "commits": 27,
+      "reviews": 111,
+      "per_repo": {
+        "valkey": {
+          "2025-08": [
+            0,
+            2
+          ],
+          "2025-11": [
+            1,
+            0
+          ],
+          "2025-12": [
+            3,
+            0
+          ],
+          "2026-01": [
+            7,
+            11
+          ],
+          "2026-02": [
+            3,
+            21
+          ],
+          "2026-03": [
+            1,
+            7
+          ],
+          "2026-04": [
+            1,
+            8
+          ],
+          "2026-05": [
+            0,
+            7
+          ],
+          "2026-06": [
+            1,
+            7
+          ],
+          "2026-07": [
+            0,
+            3
+          ],
+          "2026-08": [
+            0,
+            1
+          ],
+          "2026-10": [
+            2,
+            2
+          ],
+          "2026-11": [
+            0,
+            1
+          ]
+        },
+        "valkey-doc": {
+          "2025-12": [
+            2,
+            0
+          ],
+          "2026-05": [
+            1,
+            0
+          ],
+          "2026-06": [
+            1,
+            1
+          ]
+        },
+        "valkey-io.github.io": {
+          "2025-12": [
+            2,
+            0
+          ]
+        },
+        "valkey-lua5.5": {
+          "2026-09": [
+            0,
+            2
+          ],
+          "2026-11": [
+            0,
+            5
+          ]
+        },
+        "valkey-luajit": {
+          "2026-03": [
+            1,
+            7
+          ],
+          "2026-04": [
+            0,
+            5
+          ],
+          "2026-05": [
+            0,
+            1
+          ],
+          "2026-06": [
+            0,
+            3
+          ],
+          "2026-07": [
+            0,
+            1
+          ],
+          "2026-08": [
+            0,
+            1
+          ],
+          "2026-09": [
+            0,
+            3
+          ],
+          "2026-11": [
+            0,
+            5
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-luau": {
+          "2026-10": [
+            0,
+            1
+          ],
+          "2026-11": [
+            0,
+            6
+          ]
+        }
+      },
+      "score": 138,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-io.github.io",
+        "valkey-lua5.5",
+        "valkey-luajit",
+        "valkey-luau"
+      ]
+    },
+    {
       "login": "mkmkme",
       "id": 4062234,
       "avatar_url": "https://avatars.githubusercontent.com/u/4062234?v=4",
@@ -9668,263 +10033,6 @@
         "libvalkey-py",
         "valkey-json",
         "valkey-py"
-      ]
-    },
-    {
-      "login": "dvkashapov",
-      "id": 81564730,
-      "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
-      "name": "Daniil Kashapov",
-      "company": "",
-      "commits": 26,
-      "reviews": 111,
-      "per_repo": {
-        "valkey": {
-          "2025-08": [
-            0,
-            2
-          ],
-          "2025-11": [
-            1,
-            0
-          ],
-          "2025-12": [
-            3,
-            0
-          ],
-          "2026-01": [
-            7,
-            11
-          ],
-          "2026-02": [
-            3,
-            21
-          ],
-          "2026-03": [
-            1,
-            7
-          ],
-          "2026-04": [
-            1,
-            8
-          ],
-          "2026-05": [
-            0,
-            7
-          ],
-          "2026-06": [
-            1,
-            7
-          ],
-          "2026-07": [
-            0,
-            3
-          ],
-          "2026-08": [
-            0,
-            1
-          ],
-          "2026-10": [
-            2,
-            2
-          ],
-          "2026-11": [
-            0,
-            1
-          ]
-        },
-        "valkey-doc": {
-          "2025-12": [
-            2,
-            0
-          ],
-          "2026-05": [
-            1,
-            0
-          ],
-          "2026-06": [
-            1,
-            1
-          ]
-        },
-        "valkey-io.github.io": {
-          "2025-12": [
-            2,
-            0
-          ]
-        },
-        "valkey-lua5.5": {
-          "2026-09": [
-            0,
-            2
-          ],
-          "2026-11": [
-            0,
-            5
-          ]
-        },
-        "valkey-luajit": {
-          "2026-03": [
-            1,
-            7
-          ],
-          "2026-04": [
-            0,
-            5
-          ],
-          "2026-05": [
-            0,
-            1
-          ],
-          "2026-06": [
-            0,
-            3
-          ],
-          "2026-07": [
-            0,
-            1
-          ],
-          "2026-08": [
-            0,
-            1
-          ],
-          "2026-09": [
-            0,
-            3
-          ],
-          "2026-11": [
-            0,
-            5
-          ]
-        },
-        "valkey-luau": {
-          "2026-10": [
-            0,
-            1
-          ],
-          "2026-11": [
-            0,
-            6
-          ]
-        }
-      },
-      "score": 137,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-io.github.io",
-        "valkey-lua5.5",
-        "valkey-luajit",
-        "valkey-luau"
-      ]
-    },
-    {
-      "login": "nderraugh",
-      "id": 970382,
-      "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-      "name": "Neil Derraugh",
-      "company": "https://github.com/improving",
-      "commits": 44,
-      "reviews": 92,
-      "per_repo": {
-        "valkey-glide": {
-          "2026-07": [
-            0,
-            1
-          ],
-          "2026-08": [
-            3,
-            3
-          ],
-          "2026-09": [
-            4,
-            9
-          ],
-          "2026-10": [
-            18,
-            28
-          ],
-          "2026-11": [
-            15,
-            24
-          ]
-        },
-        "valkey-glide-csharp": {
-          "2026-08": [
-            0,
-            4
-          ],
-          "2026-09": [
-            0,
-            2
-          ],
-          "2026-10": [
-            0,
-            3
-          ],
-          "2026-11": [
-            0,
-            1
-          ]
-        },
-        "valkey-glide-docs": {
-          "2026-07": [
-            0,
-            2
-          ],
-          "2026-09": [
-            2,
-            0
-          ],
-          "2026-10": [
-            0,
-            1
-          ],
-          "2026-11": [
-            0,
-            1
-          ]
-        },
-        "valkey-glide-php": {
-          "2026-07": [
-            0,
-            1
-          ],
-          "2026-08": [
-            0,
-            4
-          ],
-          "2026-09": [
-            0,
-            1
-          ],
-          "2026-10": [
-            1,
-            0
-          ],
-          "2026-11": [
-            0,
-            1
-          ]
-        },
-        "valkey-glide-ruby": {
-          "2026-07": [
-            1,
-            1
-          ],
-          "2026-09": [
-            0,
-            5
-          ]
-        }
-      },
-      "score": 136,
-      "repos": [
-        "valkey-glide",
-        "valkey-glide-csharp",
-        "valkey-glide-docs",
-        "valkey-glide-php",
-        "valkey-glide-ruby"
       ]
     },
     {
@@ -10304,6 +10412,53 @@
       ]
     },
     {
+      "login": "Baraa-Hasheesh",
+      "id": 202973079,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
+      "name": "Bara' Hasheesh",
+      "company": "Amazon Web Services",
+      "commits": 49,
+      "reviews": 68,
+      "per_repo": {
+        "valkey": {
+          "2026-09": [
+            10,
+            1
+          ],
+          "2026-10": [
+            13,
+            33
+          ],
+          "2026-11": [
+            22,
+            30
+          ],
+          "2026-12": [
+            3,
+            3
+          ]
+        },
+        "valkey-container": {
+          "2026-10": [
+            0,
+            1
+          ]
+        },
+        "valkey-perf-benchmark": {
+          "2026-10": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 117,
+      "repos": [
+        "valkey",
+        "valkey-container",
+        "valkey-perf-benchmark"
+      ]
+    },
+    {
       "login": "Aksha1812",
       "id": 48383029,
       "avatar_url": "https://avatars.githubusercontent.com/u/48383029?v=4",
@@ -10400,49 +10555,6 @@
         "valkey",
         "valkey-ci-agent",
         "valkey-search"
-      ]
-    },
-    {
-      "login": "Baraa-Hasheesh",
-      "id": 202973079,
-      "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-      "name": "Bara' Hasheesh",
-      "company": "Amazon Web Services",
-      "commits": 46,
-      "reviews": 63,
-      "per_repo": {
-        "valkey": {
-          "2026-09": [
-            10,
-            1
-          ],
-          "2026-10": [
-            13,
-            33
-          ],
-          "2026-11": [
-            22,
-            28
-          ]
-        },
-        "valkey-container": {
-          "2026-10": [
-            0,
-            1
-          ]
-        },
-        "valkey-perf-benchmark": {
-          "2026-10": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 109,
-      "repos": [
-        "valkey",
-        "valkey-container",
-        "valkey-perf-benchmark"
       ]
     },
     {
@@ -10604,7 +10716,7 @@
       "name": "Shaopeng Gu",
       "company": "",
       "commits": 37,
-      "reviews": 63,
+      "reviews": 64,
       "per_repo": {
         "valkey-bundle": {
           "2026-11": [
@@ -10670,10 +10782,14 @@
           "2026-11": [
             5,
             28
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         }
       },
-      "score": 100,
+      "score": 101,
       "repos": [
         "valkey-bundle",
         "valkey-ci-agent",
@@ -11455,6 +11571,79 @@
       ]
     },
     {
+      "login": "leslie-bq",
+      "id": 70974092,
+      "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
+      "name": "Leslie",
+      "company": "",
+      "commits": 19,
+      "reviews": 49,
+      "per_repo": {
+        "valkey-glide": {
+          "2026-10": [
+            0,
+            2
+          ],
+          "2026-11": [
+            2,
+            9
+          ],
+          "2026-12": [
+            2,
+            0
+          ]
+        },
+        "valkey-glide-csharp": {
+          "2026-10": [
+            1,
+            3
+          ],
+          "2026-11": [
+            0,
+            3
+          ]
+        },
+        "valkey-glide-docs": {
+          "2026-11": [
+            0,
+            4
+          ],
+          "2026-12": [
+            0,
+            1
+          ]
+        },
+        "valkey-glide-php": {
+          "2026-10": [
+            1,
+            4
+          ],
+          "2026-11": [
+            11,
+            20
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-glide-ruby": {
+          "2026-11": [
+            1,
+            3
+          ]
+        }
+      },
+      "score": 68,
+      "repos": [
+        "valkey-glide",
+        "valkey-glide-csharp",
+        "valkey-glide-docs",
+        "valkey-glide-php",
+        "valkey-glide-ruby"
+      ]
+    },
+    {
       "login": "sandeepkunusoth",
       "id": 31273507,
       "avatar_url": "https://avatars.githubusercontent.com/u/31273507?v=4",
@@ -11736,67 +11925,6 @@
         "valkey-glide",
         "valkey-glide-php",
         "valkey-io.github.io"
-      ]
-    },
-    {
-      "login": "leslie-bq",
-      "id": 70974092,
-      "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-      "name": "Leslie",
-      "company": "",
-      "commits": 16,
-      "reviews": 46,
-      "per_repo": {
-        "valkey-glide": {
-          "2026-10": [
-            0,
-            2
-          ],
-          "2026-11": [
-            2,
-            9
-          ]
-        },
-        "valkey-glide-csharp": {
-          "2026-10": [
-            1,
-            3
-          ],
-          "2026-11": [
-            0,
-            3
-          ]
-        },
-        "valkey-glide-docs": {
-          "2026-11": [
-            0,
-            3
-          ]
-        },
-        "valkey-glide-php": {
-          "2026-10": [
-            1,
-            4
-          ],
-          "2026-11": [
-            11,
-            20
-          ]
-        },
-        "valkey-glide-ruby": {
-          "2026-11": [
-            1,
-            2
-          ]
-        }
-      },
-      "score": 62,
-      "repos": [
-        "valkey-glide",
-        "valkey-glide-csharp",
-        "valkey-glide-docs",
-        "valkey-glide-php",
-        "valkey-glide-ruby"
       ]
     },
     {
@@ -12481,13 +12609,92 @@
       ]
     },
     {
+      "login": "Andriciuc",
+      "id": 9531841,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
+      "name": "Dragos Andriciuc",
+      "company": "percona",
+      "commits": 23,
+      "reviews": 24,
+      "per_repo": {
+        "valkey": {
+          "2026-08": [
+            1,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2025-09": [
+            3,
+            0
+          ],
+          "2025-10": [
+            1,
+            0
+          ],
+          "2025-11": [
+            1,
+            0
+          ],
+          "2026-07": [
+            1,
+            0
+          ],
+          "2026-10": [
+            4,
+            8
+          ],
+          "2026-11": [
+            6,
+            6
+          ],
+          "2026-12": [
+            0,
+            1
+          ]
+        },
+        "valkey-io.github.io": {
+          "2026-06": [
+            1,
+            0
+          ],
+          "2026-08": [
+            2,
+            0
+          ],
+          "2026-09": [
+            2,
+            0
+          ],
+          "2026-10": [
+            0,
+            2
+          ],
+          "2026-11": [
+            1,
+            6
+          ],
+          "2026-12": [
+            0,
+            1
+          ]
+        }
+      },
+      "score": 47,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-io.github.io"
+      ]
+    },
+    {
       "login": "secwall",
       "id": 1869308,
       "avatar_url": "https://avatars.githubusercontent.com/u/1869308?v=4",
       "name": "",
       "company": "",
       "commits": 43,
-      "reviews": 2,
+      "reviews": 3,
       "per_repo": {
         "valkey": {
           "2024-08": [
@@ -12553,6 +12760,10 @@
           "2026-11": [
             5,
             0
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         },
         "valkey-luau": {
@@ -12566,7 +12777,7 @@
           ]
         }
       },
-      "score": 45,
+      "score": 46,
       "repos": [
         "valkey",
         "valkey-lua5.5",
@@ -12581,7 +12792,7 @@
       "name": "Amit Nagler",
       "company": "AWS",
       "commits": 23,
-      "reviews": 21,
+      "reviews": 22,
       "per_repo": {
         "valkey": {
           "2024-06": [
@@ -12651,6 +12862,10 @@
           "2026-11": [
             0,
             1
+          ],
+          "2026-12": [
+            0,
+            1
           ]
         },
         "valkey-doc": {
@@ -12660,81 +12875,10 @@
           ]
         }
       },
-      "score": 44,
+      "score": 45,
       "repos": [
         "valkey",
         "valkey-doc"
-      ]
-    },
-    {
-      "login": "Andriciuc",
-      "id": 9531841,
-      "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-      "name": "Dragos Andriciuc",
-      "company": "percona",
-      "commits": 23,
-      "reviews": 21,
-      "per_repo": {
-        "valkey": {
-          "2026-08": [
-            1,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2025-09": [
-            3,
-            0
-          ],
-          "2025-10": [
-            1,
-            0
-          ],
-          "2025-11": [
-            1,
-            0
-          ],
-          "2026-07": [
-            1,
-            0
-          ],
-          "2026-10": [
-            4,
-            8
-          ],
-          "2026-11": [
-            6,
-            5
-          ]
-        },
-        "valkey-io.github.io": {
-          "2026-06": [
-            1,
-            0
-          ],
-          "2026-08": [
-            2,
-            0
-          ],
-          "2026-09": [
-            2,
-            0
-          ],
-          "2026-10": [
-            0,
-            2
-          ],
-          "2026-11": [
-            1,
-            6
-          ]
-        }
-      },
-      "score": 44,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-io.github.io"
       ]
     },
     {
@@ -12921,6 +13065,97 @@
       ]
     },
     {
+      "login": "bandalgomsu",
+      "id": 121839239,
+      "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
+      "name": "",
+      "company": "Nexon",
+      "commits": 39,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2025-12": [
+            1,
+            0
+          ],
+          "2026-01": [
+            2,
+            0
+          ],
+          "2026-03": [
+            2,
+            0
+          ],
+          "2026-04": [
+            1,
+            0
+          ],
+          "2026-05": [
+            1,
+            0
+          ],
+          "2026-09": [
+            3,
+            0
+          ],
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2026-03": [
+            1,
+            0
+          ],
+          "2026-11": [
+            2,
+            0
+          ]
+        },
+        "valkey-search": {
+          "2026-03": [
+            5,
+            0
+          ],
+          "2026-04": [
+            2,
+            0
+          ],
+          "2026-06": [
+            5,
+            0
+          ],
+          "2026-08": [
+            1,
+            0
+          ],
+          "2026-09": [
+            3,
+            0
+          ],
+          "2026-10": [
+            2,
+            0
+          ],
+          "2026-11": [
+            6,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 39,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-search"
+      ]
+    },
+    {
       "login": "pratheep-kumar",
       "id": 40911083,
       "avatar_url": "https://avatars.githubusercontent.com/u/40911083?v=4",
@@ -13062,93 +13297,6 @@
       "repos": [
         "valkey",
         "valkey-glide"
-      ]
-    },
-    {
-      "login": "bandalgomsu",
-      "id": 121839239,
-      "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-      "name": "",
-      "company": "Nexon",
-      "commits": 38,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2025-12": [
-            1,
-            0
-          ],
-          "2026-01": [
-            2,
-            0
-          ],
-          "2026-03": [
-            2,
-            0
-          ],
-          "2026-04": [
-            1,
-            0
-          ],
-          "2026-05": [
-            1,
-            0
-          ],
-          "2026-09": [
-            3,
-            0
-          ],
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2026-03": [
-            1,
-            0
-          ],
-          "2026-11": [
-            2,
-            0
-          ]
-        },
-        "valkey-search": {
-          "2026-03": [
-            5,
-            0
-          ],
-          "2026-04": [
-            2,
-            0
-          ],
-          "2026-06": [
-            5,
-            0
-          ],
-          "2026-08": [
-            1,
-            0
-          ],
-          "2026-09": [
-            3,
-            0
-          ],
-          "2026-10": [
-            2,
-            0
-          ],
-          "2026-11": [
-            6,
-            0
-          ]
-        }
-      },
-      "score": 38,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-search"
       ]
     },
     {
@@ -13779,6 +13927,35 @@
       ]
     },
     {
+      "login": "uintaam",
+      "id": 295346,
+      "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
+      "name": "Andrew Winter",
+      "company": "zaikoio",
+      "commits": 35,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-glide-php": {
+          "2026-10": [
+            18,
+            0
+          ],
+          "2026-11": [
+            14,
+            0
+          ],
+          "2026-12": [
+            3,
+            0
+          ]
+        }
+      },
+      "score": 35,
+      "repos": [
+        "valkey-glide-php"
+      ]
+    },
+    {
       "login": "Bloodraven21",
       "id": 60031755,
       "avatar_url": "https://avatars.githubusercontent.com/u/60031755?v=4",
@@ -13817,6 +13994,76 @@
       "score": 33,
       "repos": [
         "valkey-helm"
+      ]
+    },
+    {
+      "login": "xdk-amz",
+      "id": 202004444,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
+      "name": "Dante Knowles",
+      "company": "",
+      "commits": 8,
+      "reviews": 24,
+      "per_repo": {
+        "valkey": {
+          "2026-04": [
+            0,
+            1
+          ],
+          "2026-05": [
+            0,
+            2
+          ],
+          "2026-09": [
+            1,
+            0
+          ],
+          "2026-10": [
+            2,
+            0
+          ],
+          "2026-11": [
+            0,
+            16
+          ],
+          "2026-12": [
+            0,
+            2
+          ]
+        },
+        "valkey-doc": {
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-glide": {
+          "2025-11": [
+            1,
+            0
+          ],
+          "2025-12": [
+            2,
+            0
+          ],
+          "2026-02": [
+            1,
+            0
+          ]
+        },
+        "valkey-perf-benchmark": {
+          "2026-10": [
+            0,
+            3
+          ]
+        }
+      },
+      "score": 32,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-glide",
+        "valkey-perf-benchmark"
       ]
     },
     {
@@ -13872,31 +14119,6 @@
         "valkey",
         "valkey-large-object",
         "valkeymodule-rs"
-      ]
-    },
-    {
-      "login": "uintaam",
-      "id": 295346,
-      "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-      "name": "Andrew Winter",
-      "company": "zaikoio",
-      "commits": 32,
-      "reviews": 0,
-      "per_repo": {
-        "valkey-glide-php": {
-          "2026-10": [
-            18,
-            0
-          ],
-          "2026-11": [
-            14,
-            0
-          ]
-        }
-      },
-      "score": 32,
-      "repos": [
-        "valkey-glide-php"
       ]
     },
     {
@@ -13956,6 +14178,53 @@
       ]
     },
     {
+      "login": "alon-arenberg",
+      "id": 93711356,
+      "avatar_url": "https://avatars.githubusercontent.com/u/93711356?v=4",
+      "name": "Alon Arenberg",
+      "company": "AWS",
+      "commits": 31,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-03": [
+            1,
+            0
+          ],
+          "2026-09": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2026-11": [
+            2,
+            0
+          ]
+        },
+        "valkey-glide": {
+          "2024-06": [
+            14,
+            0
+          ],
+          "2024-07": [
+            12,
+            0
+          ]
+        }
+      },
+      "score": 31,
+      "repos": [
+        "valkey",
+        "valkey-doc",
+        "valkey-glide"
+      ]
+    },
+    {
       "login": "fabianfett",
       "id": 6780861,
       "avatar_url": "https://avatars.githubusercontent.com/u/6780861?v=4",
@@ -13990,49 +14259,6 @@
       "score": 31,
       "repos": [
         "valkey-swift"
-      ]
-    },
-    {
-      "login": "alon-arenberg",
-      "id": 93711356,
-      "avatar_url": "https://avatars.githubusercontent.com/u/93711356?v=4",
-      "name": "Alon Arenberg",
-      "company": "AWS",
-      "commits": 30,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2026-03": [
-            1,
-            0
-          ],
-          "2026-09": [
-            1,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2026-11": [
-            2,
-            0
-          ]
-        },
-        "valkey-glide": {
-          "2024-06": [
-            14,
-            0
-          ],
-          "2024-07": [
-            12,
-            0
-          ]
-        }
-      },
-      "score": 30,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-glide"
       ]
     },
     {
@@ -14543,72 +14769,6 @@
       ]
     },
     {
-      "login": "xdk-amz",
-      "id": 202004444,
-      "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-      "name": "Dante Knowles",
-      "company": "",
-      "commits": 8,
-      "reviews": 17,
-      "per_repo": {
-        "valkey": {
-          "2026-04": [
-            0,
-            1
-          ],
-          "2026-05": [
-            0,
-            2
-          ],
-          "2026-09": [
-            1,
-            0
-          ],
-          "2026-10": [
-            2,
-            0
-          ],
-          "2026-11": [
-            0,
-            11
-          ]
-        },
-        "valkey-doc": {
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-glide": {
-          "2025-11": [
-            1,
-            0
-          ],
-          "2025-12": [
-            2,
-            0
-          ],
-          "2026-02": [
-            1,
-            0
-          ]
-        },
-        "valkey-perf-benchmark": {
-          "2026-10": [
-            0,
-            3
-          ]
-        }
-      },
-      "score": 25,
-      "repos": [
-        "valkey",
-        "valkey-doc",
-        "valkey-glide",
-        "valkey-perf-benchmark"
-      ]
-    },
-    {
       "login": "rlunar",
       "id": 2453805,
       "avatar_url": "https://avatars.githubusercontent.com/u/2453805?v=4",
@@ -14751,6 +14911,54 @@
       "repos": [
         "valkey",
         "valkey-doc"
+      ]
+    },
+    {
+      "login": "quanyeyang",
+      "id": 155656201,
+      "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
+      "name": "Quanye Yang",
+      "company": "Xi'an Jiaotong University",
+      "commits": 19,
+      "reviews": 6,
+      "per_repo": {
+        "libvalkey": {
+          "2026-09": [
+            1,
+            0
+          ]
+        },
+        "valkey": {
+          "2026-07": [
+            1,
+            0
+          ],
+          "2026-08": [
+            11,
+            2
+          ],
+          "2026-09": [
+            2,
+            0
+          ],
+          "2026-10": [
+            3,
+            2
+          ],
+          "2026-11": [
+            0,
+            2
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 25,
+      "repos": [
+        "libvalkey",
+        "valkey"
       ]
     },
     {
@@ -15002,50 +15210,6 @@
       ]
     },
     {
-      "login": "quanyeyang",
-      "id": 155656201,
-      "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-      "name": "Quanye Yang",
-      "company": "Xi'an Jiaotong University",
-      "commits": 18,
-      "reviews": 6,
-      "per_repo": {
-        "libvalkey": {
-          "2026-09": [
-            1,
-            0
-          ]
-        },
-        "valkey": {
-          "2026-07": [
-            1,
-            0
-          ],
-          "2026-08": [
-            11,
-            2
-          ],
-          "2026-09": [
-            2,
-            0
-          ],
-          "2026-10": [
-            3,
-            2
-          ],
-          "2026-11": [
-            0,
-            2
-          ]
-        }
-      },
-      "score": 24,
-      "repos": [
-        "libvalkey",
-        "valkey"
-      ]
-    },
-    {
       "login": "Fusl",
       "id": 2349496,
       "avatar_url": "https://avatars.githubusercontent.com/u/2349496?v=4",
@@ -15164,6 +15328,43 @@
       ]
     },
     {
+      "login": "charsyam",
+      "id": 439301,
+      "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
+      "name": "charsyam",
+      "company": "",
+      "commits": 15,
+      "reviews": 7,
+      "per_repo": {
+        "valkey": {
+          "2025-06": [
+            2,
+            0
+          ],
+          "2026-04": [
+            5,
+            0
+          ],
+          "2026-09": [
+            2,
+            0
+          ],
+          "2026-10": [
+            6,
+            6
+          ],
+          "2026-11": [
+            0,
+            1
+          ]
+        }
+      },
+      "score": 22,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
       "login": "joehu21",
       "id": 89549026,
       "avatar_url": "https://avatars.githubusercontent.com/u/89549026?v=4",
@@ -15213,39 +15414,6 @@
       "repos": [
         "valkey-json",
         "valkey-rfc"
-      ]
-    },
-    {
-      "login": "charsyam",
-      "id": 439301,
-      "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-      "name": "charsyam",
-      "company": "",
-      "commits": 15,
-      "reviews": 5,
-      "per_repo": {
-        "valkey": {
-          "2025-06": [
-            2,
-            0
-          ],
-          "2026-04": [
-            5,
-            0
-          ],
-          "2026-09": [
-            2,
-            0
-          ],
-          "2026-10": [
-            6,
-            5
-          ]
-        }
-      },
-      "score": 20,
-      "repos": [
-        "valkey"
       ]
     },
     {
@@ -15392,6 +15560,80 @@
         "valkey-glide-php",
         "valkey-io.github.io",
         "valkey-proxy"
+      ]
+    },
+    {
+      "login": "yanamolo",
+      "id": 59420437,
+      "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
+      "name": "Yana Molodetsky",
+      "company": "AWS",
+      "commits": 20,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-02": [
+            1,
+            0
+          ],
+          "2026-05": [
+            1,
+            0
+          ],
+          "2026-11": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-admin": {
+          "2026-11": [
+            2,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2026-11": [
+            1,
+            0
+          ]
+        },
+        "valkey-search": {
+          "2025-06": [
+            2,
+            0
+          ],
+          "2025-07": [
+            3,
+            0
+          ],
+          "2025-08": [
+            2,
+            0
+          ],
+          "2025-09": [
+            2,
+            0
+          ],
+          "2025-12": [
+            2,
+            0
+          ],
+          "2026-02": [
+            2,
+            0
+          ]
+        }
+      },
+      "score": 20,
+      "repos": [
+        "valkey",
+        "valkey-admin",
+        "valkey-doc",
+        "valkey-search"
       ]
     },
     {
@@ -15544,76 +15786,6 @@
         "valkey-io.github.io",
         "valkey-ldap",
         "valkey-operator"
-      ]
-    },
-    {
-      "login": "yanamolo",
-      "id": 59420437,
-      "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-      "name": "Yana Molodetsky",
-      "company": "AWS",
-      "commits": 19,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2026-02": [
-            1,
-            0
-          ],
-          "2026-05": [
-            1,
-            0
-          ],
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-admin": {
-          "2026-11": [
-            2,
-            0
-          ]
-        },
-        "valkey-doc": {
-          "2026-11": [
-            1,
-            0
-          ]
-        },
-        "valkey-search": {
-          "2025-06": [
-            2,
-            0
-          ],
-          "2025-07": [
-            3,
-            0
-          ],
-          "2025-08": [
-            2,
-            0
-          ],
-          "2025-09": [
-            2,
-            0
-          ],
-          "2025-12": [
-            2,
-            0
-          ],
-          "2026-02": [
-            2,
-            0
-          ]
-        }
-      },
-      "score": 19,
-      "repos": [
-        "valkey",
-        "valkey-admin",
-        "valkey-doc",
-        "valkey-search"
       ]
     },
     {
@@ -17834,6 +18006,42 @@
       ]
     },
     {
+      "login": "RajGahoi",
+      "id": 191273099,
+      "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
+      "name": "Raj Gahoi",
+      "company": "",
+      "commits": 9,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-admin": {
+          "2026-10": [
+            1,
+            0
+          ],
+          "2026-11": [
+            2,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-glide": {
+          "2026-11": [
+            5,
+            0
+          ]
+        }
+      },
+      "score": 9,
+      "repos": [
+        "valkey-admin",
+        "valkey-glide"
+      ]
+    },
+    {
       "login": "khrisrichardson",
       "id": 3643677,
       "avatar_url": "https://avatars.githubusercontent.com/u/3643677?v=4",
@@ -18148,38 +18356,6 @@
       "repos": [
         "valkey-helm",
         "valkey-operator"
-      ]
-    },
-    {
-      "login": "RajGahoi",
-      "id": 191273099,
-      "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-      "name": "Raj Gahoi",
-      "company": "",
-      "commits": 8,
-      "reviews": 0,
-      "per_repo": {
-        "valkey-admin": {
-          "2026-10": [
-            1,
-            0
-          ],
-          "2026-11": [
-            2,
-            0
-          ]
-        },
-        "valkey-glide": {
-          "2026-11": [
-            5,
-            0
-          ]
-        }
-      },
-      "score": 8,
-      "repos": [
-        "valkey-admin",
-        "valkey-glide"
       ]
     },
     {
@@ -19695,6 +19871,42 @@
       ]
     },
     {
+      "login": "rileydes-improving",
+      "id": 216890177,
+      "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
+      "name": "",
+      "company": "",
+      "commits": 5,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-developer-resources": {
+          "2026-09": [
+            1,
+            0
+          ]
+        },
+        "valkey-search": {
+          "2026-08": [
+            1,
+            0
+          ],
+          "2026-09": [
+            2,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 5,
+      "repos": [
+        "valkey-developer-resources",
+        "valkey-search"
+      ]
+    },
+    {
       "login": "daric93",
       "id": 14977665,
       "avatar_url": "https://avatars.githubusercontent.com/u/14977665?v=4",
@@ -19717,6 +19929,39 @@
       "score": 5,
       "repos": [
         "valkey-developer-resources"
+      ]
+    },
+    {
+      "login": "deepakrn",
+      "id": 4788274,
+      "avatar_url": "https://avatars.githubusercontent.com/u/4788274?v=4",
+      "name": "Deepak Nandihalli",
+      "company": "Google",
+      "commits": 4,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2025-12": [
+            1,
+            0
+          ],
+          "2026-01": [
+            1,
+            0
+          ],
+          "2026-04": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 4,
+      "repos": [
+        "valkey"
       ]
     },
     {
@@ -19918,6 +20163,35 @@
           ],
           "2024-09": [
             3,
+            0
+          ]
+        }
+      },
+      "score": 4,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "eliblight",
+      "id": 7364086,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
+      "name": "Eran Liberty",
+      "company": "",
+      "commits": 4,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2024-06": [
+            2,
+            0
+          ],
+          "2024-08": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
             0
           ]
         }
@@ -20219,38 +20493,6 @@
       ]
     },
     {
-      "login": "rileydes-improving",
-      "id": 216890177,
-      "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-      "name": "",
-      "company": "",
-      "commits": 4,
-      "reviews": 0,
-      "per_repo": {
-        "valkey-developer-resources": {
-          "2026-09": [
-            1,
-            0
-          ]
-        },
-        "valkey-search": {
-          "2026-08": [
-            1,
-            0
-          ],
-          "2026-09": [
-            2,
-            0
-          ]
-        }
-      },
-      "score": 4,
-      "repos": [
-        "valkey-developer-resources",
-        "valkey-search"
-      ]
-    },
-    {
       "login": "chky1386",
       "id": 63842058,
       "avatar_url": "https://avatars.githubusercontent.com/u/63842058?v=4",
@@ -20398,35 +20640,6 @@
       "score": 3,
       "repos": [
         "iovalkey"
-      ]
-    },
-    {
-      "login": "deepakrn",
-      "id": 4788274,
-      "avatar_url": "https://avatars.githubusercontent.com/u/4788274?v=4",
-      "name": "Deepak Nandihalli",
-      "company": "Google",
-      "commits": 3,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2025-12": [
-            1,
-            0
-          ],
-          "2026-01": [
-            1,
-            0
-          ],
-          "2026-04": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 3,
-      "repos": [
-        "valkey"
       ]
     },
     {
@@ -20850,31 +21063,6 @@
             0
           ],
           "2024-11": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 3,
-      "repos": [
-        "valkey"
-      ]
-    },
-    {
-      "login": "eliblight",
-      "id": 7364086,
-      "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
-      "name": "Eran Liberty",
-      "company": "",
-      "commits": 3,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2024-06": [
-            2,
-            0
-          ],
-          "2024-08": [
             1,
             0
           ]
@@ -21396,6 +21584,31 @@
       "repos": [
         "valkey",
         "valkey-doc"
+      ]
+    },
+    {
+      "login": "xhon-pelushi",
+      "id": 219772018,
+      "avatar_url": "https://avatars.githubusercontent.com/u/219772018?v=4",
+      "name": "",
+      "company": "",
+      "commits": 1,
+      "reviews": 2,
+      "per_repo": {
+        "valkey": {
+          "2026-08": [
+            0,
+            2
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 3,
+      "repos": [
+        "valkey"
       ]
     },
     {
@@ -23585,6 +23798,31 @@
       ]
     },
     {
+      "login": "superbaddude",
+      "id": 7436343,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7436343?v=4",
+      "name": "",
+      "company": "",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-glide": {
+          "2026-08": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey-glide"
+      ]
+    },
+    {
       "login": "bcfmtolgahan",
       "id": 49946947,
       "avatar_url": "https://avatars.githubusercontent.com/u/49946947?v=4",
@@ -23702,27 +23940,6 @@
       "repos": [
         "valkey",
         "valkey-doc"
-      ]
-    },
-    {
-      "login": "xhon-pelushi",
-      "id": 0,
-      "avatar_url": "https://github.com/xhon-pelushi.png?size=64",
-      "name": "",
-      "company": "",
-      "commits": 0,
-      "reviews": 2,
-      "per_repo": {
-        "valkey": {
-          "2026-08": [
-            0,
-            2
-          ]
-        }
-      },
-      "score": 2,
-      "repos": [
-        "valkey"
       ]
     },
     {
@@ -24172,6 +24389,31 @@
       ]
     },
     {
+      "login": "sumitk163",
+      "id": 13454692,
+      "avatar_url": "https://avatars.githubusercontent.com/u/13454692?v=4",
+      "name": "Sumit Sharma",
+      "company": "Google Inc",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-11": [
+            1,
+            0
+          ],
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
       "login": "ibrahimnd2000",
       "id": 55791790,
       "avatar_url": "https://avatars.githubusercontent.com/u/55791790?v=4",
@@ -24316,6 +24558,69 @@
       "score": 2,
       "repos": [
         "valkey"
+      ]
+    },
+    {
+      "login": "locker95",
+      "id": 51218137,
+      "avatar_url": "https://avatars.githubusercontent.com/u/51218137?v=4",
+      "name": "Dean Chen",
+      "company": "",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            2,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "cueon",
+      "id": 63178849,
+      "avatar_url": "https://avatars.githubusercontent.com/u/63178849?v=4",
+      "name": "Kyuwon Jeong",
+      "company": "",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            2,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "B-Janson",
+      "id": 35671333,
+      "avatar_url": "https://avatars.githubusercontent.com/u/35671333?v=4",
+      "name": "Brandon Janson",
+      "company": "Canva",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-glide": {
+          "2026-12": [
+            2,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey-glide"
       ]
     },
     {
@@ -29611,27 +29916,6 @@
       ]
     },
     {
-      "login": "superbaddude",
-      "id": 7436343,
-      "avatar_url": "https://avatars.githubusercontent.com/u/7436343?v=4",
-      "name": "",
-      "company": "",
-      "commits": 1,
-      "reviews": 0,
-      "per_repo": {
-        "valkey-glide": {
-          "2026-08": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 1,
-      "repos": [
-        "valkey-glide"
-      ]
-    },
-    {
       "login": "jamiegs",
       "id": 64500,
       "avatar_url": "https://avatars.githubusercontent.com/u/64500?v=4",
@@ -31060,27 +31344,6 @@
       ]
     },
     {
-      "login": "sumitk163",
-      "id": 13454692,
-      "avatar_url": "https://avatars.githubusercontent.com/u/13454692?v=4",
-      "name": "Sumit Sharma",
-      "company": "Google Inc",
-      "commits": 1,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2026-11": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 1,
-      "repos": [
-        "valkey"
-      ]
-    },
-    {
       "login": "tarikermis",
       "id": 31302793,
       "avatar_url": "https://avatars.githubusercontent.com/u/31302793?v=4",
@@ -31490,6 +31753,132 @@
       "per_repo": {
         "valkey-search": {
           "2026-11": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey-search"
+      ]
+    },
+    {
+      "login": "drakeo338",
+      "id": 328244157,
+      "avatar_url": "https://avatars.githubusercontent.com/u/328244157?v=4",
+      "name": "Younes Beriane",
+      "company": "",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "tatikoma",
+      "id": 1888609,
+      "avatar_url": "https://avatars.githubusercontent.com/u/1888609?v=4",
+      "name": "Oz Kaiser",
+      "company": "",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "AviAvni",
+      "id": 1097246,
+      "avatar_url": "https://avatars.githubusercontent.com/u/1097246?v=4",
+      "name": "Avi Avni",
+      "company": "FalkorDB",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "liorm11",
+      "id": 10139204,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10139204?v=4",
+      "name": "",
+      "company": "",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
+      "login": "nhajratw",
+      "id": 128128,
+      "avatar_url": "https://avatars.githubusercontent.com/u/128128?v=4",
+      "name": "Nayan Hajratwala",
+      "company": "Chikli Consulting LLC",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-glide": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey-glide"
+      ]
+    },
+    {
+      "login": "nathanku3-hue",
+      "id": 234354927,
+      "avatar_url": "https://avatars.githubusercontent.com/u/234354927?v=4",
+      "name": "Nathan",
+      "company": "",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-search": {
+          "2026-12": [
             1,
             0
           ]

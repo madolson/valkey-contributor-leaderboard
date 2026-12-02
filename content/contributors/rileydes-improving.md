@@ -2,14 +2,22 @@
   "title": "rileydes-improving",
   "login": "rileydes-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-developer-resources",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "03aed0fa7b",
+      "message": "Keep TAG membership on case-only updates (#1649)",
+      "date": "2026-12-01",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1649",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/03aed0fa7b9f6fd6de5019bf194f4f12d9e68ba2"
+    },
     {
       "sha": "d719c30c20",
       "message": "feat: Implement INKEYS parameter for FT.SEARCH (#967)",

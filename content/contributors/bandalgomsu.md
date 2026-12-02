@@ -2,8 +2,8 @@
   "title": "bandalgomsu",
   "login": "bandalgomsu",
   "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-  "score": 38,
-  "commit_count": 38,
+  "score": 39,
+  "commit_count": 39,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "202962c833",
+      "message": "Fix Drop KNN results with missing or invalid current vectors (#1613)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1613",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/202962c8333bd38b0a4527912c038dc74d466171"
+    },
     {
       "sha": "deebfcb180",
       "message": "Implement Index Default Timeout (#936)",

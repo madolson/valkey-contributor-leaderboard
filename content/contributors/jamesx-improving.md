@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 457,
+  "score": 470,
   "commit_count": 88,
-  "review_count": 369,
+  "review_count": 382,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,110 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d53fa931dd",
+      "message": "fix(php): raise the default connection timeout to 2 seconds (#475)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/475",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d53fa931dd0799a39bf3c5fc96205c6d86d400e5"
+    },
+    {
+      "sha": "fb2da0e816",
+      "message": "docs(php): document persistent client read routing and connect()'s $timeout (#473)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/473",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/fb2da0e81600494c4a92f83f1630b3d4a7f41ea3"
+    },
+    {
+      "sha": "d7957a6d03",
+      "message": "ci(php): check PIE and PECL installs nightly on Linux and macOS (#465)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/465",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d7957a6d0358386ff22e7aff148a5c7506447040"
+    },
+    {
+      "sha": "b850c9979c",
+      "message": "test(java): fix flaky IamTokenCallbackTest deadlines (#7733)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7733",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b850c9979c40dd8412e40bd7a15fa8fc6790415b"
+    },
+    {
+      "sha": "a436d2d0e6",
+      "message": "fix(go): initialize pubsub handlers before client registration (#7822)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7822",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a436d2d0e62b5347a840f5c9f549d3401179af3a"
+    },
+    {
+      "sha": "edf27264e7",
+      "message": "perf(java): build batch commands once from the JNI arrays (#7866)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7866",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/edf27264e7b6ea8bcf245f368db94133f177ef96"
+    },
+    {
+      "sha": "55246558bc",
+      "message": "fix(java): compile out jni-rs trace and debug logging in release builds (#7865)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7865",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/55246558bc82bf4af13f3020f732aa4dd0ab1b5d"
+    },
+    {
+      "sha": "b5f4a2be2a",
+      "message": "fix(python): stop test_response_failure_preserves_later_frames flaking on StopIteration (#7590)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7590",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b5f4a2be2a9688a9f04ddd6da9a0b83a319ebd76"
+    },
+    {
+      "sha": "0d7e846727",
+      "message": "fix(core): reject empty commands to avoid shifted replies (#7892)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7892",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7e846727bd82f952d84e1fa09a48308068012b"
+    },
+    {
+      "sha": "a032e1098f",
+      "message": "feat(python): allow_partial_results option for cluster info() (#7757)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7757",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a032e1098f40978924015f7a786560051180a415"
+    },
+    {
+      "sha": "c3c1e97699",
+      "message": "test(node): reduce cluster size in Dns.test.ts to fix startup timeout flake (#7854)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7854",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3c1e976990e8181a892c1895121050aa9a72add"
+    },
+    {
+      "sha": "ca3de6cbf5",
+      "message": "feat(java): infoWithPartialResults for the cluster client (#7754)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7754",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ca3de6cbf5e2e62cfa697f3e6afa03051325b7bc"
+    },
+    {
+      "sha": "5021a0c88e",
+      "message": "feat(ffi, go): InfoWithPartialResults for the cluster client (#7756)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7756",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5021a0c88eb2249c8e4d0a3c310a2b1a02c89399"
+    },
     {
       "sha": "0682f238f8",
       "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",

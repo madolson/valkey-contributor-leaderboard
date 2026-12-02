@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 155,
+  "score": 156,
   "commit_count": 82,
-  "review_count": 73,
+  "review_count": 74,
   "repos": [
     "valkey-admin"
   ],
@@ -667,6 +667,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "135b5079fa",
+      "message": "fix(dashboard): prevent time range race condition on CPU and memory metrics charts (#590) (#591)",
+      "date": "2026-12-01",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/591",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/135b5079faba688d9f431f0c14166b19c223bc73"
+    },
     {
       "sha": "c0026e644c",
       "message": "Keep Valkey credentials out of the MCP child and collector logs (#602)",

@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 382,
+  "score": 383,
   "commit_count": 111,
-  "review_count": 271,
+  "review_count": 272,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -903,6 +903,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "dd13197474",
+      "message": "fix(cursor): cap default WITHCURSOR COUNT by search.cursor-max-count (#1766)",
+      "date": "2026-12-01",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1766",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/dd1319747479addc4aac97ce6ddf68c07eb5011f"
+    },
     {
       "sha": "deebfcb180",
       "message": "Implement Index Default Timeout (#936)",

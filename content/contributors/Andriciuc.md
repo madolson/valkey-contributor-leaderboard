@@ -2,9 +2,9 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 44,
+  "score": 47,
   "commit_count": 23,
-  "review_count": 21,
+  "review_count": 24,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -197,6 +197,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b8b793850e",
+      "message": "Remove the INFO hotkeys section (#547)",
+      "date": "2026-12-01",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/547",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/b8b793850edfb8c56eadb90eaca7d1f6ecb6e1a8"
+    },
+    {
+      "sha": "393f0fe06b",
+      "message": "Document cluster bus byte counters in CLUSTER INFO (#551)",
+      "date": "2026-12-01",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/551",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/393f0fe06b6131773768b9176e97d7c35bddbeed"
+    },
+    {
+      "sha": "b46349f90e",
+      "message": "Update blog author for vlo blog (#811)",
+      "date": "2026-12-01",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/811",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/b46349f90eba8ecf946202488c88b099ea071298"
+    },
     {
       "sha": "49046da323",
       "message": "Update website for version 9.2.1 (#808)",

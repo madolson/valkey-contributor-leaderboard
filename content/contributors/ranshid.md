@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 353,
-  "commit_count": 97,
-  "review_count": 256,
+  "score": 358,
+  "commit_count": 98,
+  "review_count": 260,
   "repos": [
     "valkey",
     "valkey-container",
@@ -17,6 +17,14 @@
     "valkey-try-me"
   ],
   "commit_list": [
+    {
+      "sha": "b8b793850e",
+      "message": "Remove the INFO hotkeys section (#547)",
+      "date": "2026-12-01",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/547",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/b8b793850edfb8c56eadb90eaca7d1f6ecb6e1a8"
+    },
     {
       "sha": "0dbc5344ff",
       "message": "Remove the INFO hotkeys section (#5340)",
@@ -795,6 +803,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8eeb4b3866",
+      "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5682",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8eeb4b38666266cf26c306916b79c9fae721d7c7"
+    },
+    {
+      "sha": "dcb4539944",
+      "message": "Keep reply blocks until the IO write completion is processed (#5669)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5669",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dcb4539944ae2b3851d1e9e24b3177c3ea88f719"
+    },
+    {
+      "sha": "9dd480bd02",
+      "message": "Purge hot-key state only when a slot leaves this node's shard (#5660)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5660",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9dd480bd0233637874fad556510a5e35213ae1ff"
+    },
+    {
+      "sha": "16533f723c",
+      "message": "Fix wrong maxlen value in the script debugger on 32-bit builds (#5684)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5684",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/16533f723c621392988db1037df6ccfb9e0a55a1"
+    },
     {
       "sha": "42985b7b1f",
       "message": "Limit the Lua debugger to the client that runs the session (#5596)",

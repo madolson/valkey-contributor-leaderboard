@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 343,
-  "commit_count": 147,
-  "review_count": 196,
+  "score": 345,
+  "commit_count": 148,
+  "review_count": 197,
   "repos": [
     "libvalkey",
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "14a05d2df9",
+      "message": "perf: share a scrape's peer strings through a per-scrape table (#722)",
+      "date": "2026-12-01",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/14a05d2df9092bb45c471fda88ee449e3e637bd0"
+    },
     {
       "sha": "10d9b7c03c",
       "message": "fix: keep a deleted primary's slots while a replica still follows it (#705)",
@@ -1191,6 +1199,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f8f2de309a",
+      "message": "chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 (#755)",
+      "date": "2026-12-02",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/755",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f8f2de309ac46f8b6a5ba418ad9cece2c99adedd"
+    },
+    {
+      "sha": "bbe16744d5",
+      "message": "chore(deps): bump docker/login-action from 4.7.0 to 4.8.0 (#756)",
+      "date": "2026-12-01",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/756",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/bbe16744d58c1a9d76dd8161df82f94e68f5eb85"
+    },
+    {
+      "sha": "395b8885a0",
+      "message": "test(e2e): retry the cert-manager manifest apply (#752)",
+      "date": "2026-12-01",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/752",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/395b8885a08624405596015d6d64727414de124e"
+    },
     {
       "sha": "0c154b3fdc",
       "message": "Release valkey-resources 0.7.0 (#357)",

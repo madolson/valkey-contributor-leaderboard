@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 8,
-  "commit_count": 8,
+  "score": 9,
+  "commit_count": 9,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "135b5079fa",
+      "message": "fix(dashboard): prevent time range race condition on CPU and memory metrics charts (#590) (#591)",
+      "date": "2026-12-01",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/591",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/135b5079faba688d9f431f0c14166b19c223bc73"
+    },
     {
       "sha": "c95082b4d9",
       "message": "fix(node): validate cursor instance in GlideClusterClient.scan (#7610)",

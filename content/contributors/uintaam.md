@@ -2,13 +2,37 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 32,
-  "commit_count": 32,
+  "score": 35,
+  "commit_count": 35,
   "review_count": 0,
   "repos": [
     "valkey-glide-php"
   ],
   "commit_list": [
+    {
+      "sha": "d53fa931dd",
+      "message": "fix(php): raise the default connection timeout to 2 seconds (#475)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/475",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d53fa931dd0799a39bf3c5fc96205c6d86d400e5"
+    },
+    {
+      "sha": "fb2da0e816",
+      "message": "docs(php): document persistent client read routing and connect()'s $timeout (#473)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/473",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/fb2da0e81600494c4a92f83f1630b3d4a7f41ea3"
+    },
+    {
+      "sha": "d7957a6d03",
+      "message": "ci(php): check PIE and PECL installs nightly on Linux and macOS (#465)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/465",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d7957a6d0358386ff22e7aff148a5c7506447040"
+    },
     {
       "sha": "c4f817c3ba",
       "message": "fix(php): apply PHPRedis-style $auth and $timeout in ValkeyGlideCluster (#457)",

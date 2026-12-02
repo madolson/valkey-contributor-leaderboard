@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 992,
+  "score": 1001,
   "commit_count": 45,
-  "review_count": 947,
+  "review_count": 956,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,78 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b850c9979c",
+      "message": "test(java): fix flaky IamTokenCallbackTest deadlines (#7733)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7733",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b850c9979c40dd8412e40bd7a15fa8fc6790415b"
+    },
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
+    {
+      "sha": "edf27264e7",
+      "message": "perf(java): build batch commands once from the JNI arrays (#7866)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7866",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/edf27264e7b6ea8bcf245f368db94133f177ef96"
+    },
+    {
+      "sha": "92ea3c0e51",
+      "message": "feat(java): add DELEX command to Jedis compatibility layer (#7940)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7940",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/92ea3c0e5114e394d3f6b37b682ac7d9fe90ae35"
+    },
+    {
+      "sha": "0d7e846727",
+      "message": "fix(core): reject empty commands to avoid shifted replies (#7892)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7892",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7e846727bd82f952d84e1fa09a48308068012b"
+    },
+    {
+      "sha": "c18ef409b7",
+      "message": "test(node): pin single-node route and lost-primary timeout for partial info results (#7910)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7910",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c18ef409b7a0f6f89eec3bb0c71a60a614204253"
+    },
+    {
+      "sha": "c3c1e97699",
+      "message": "test(node): reduce cluster size in Dns.test.ts to fix startup timeout flake (#7854)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7854",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3c1e976990e8181a892c1895121050aa9a72add"
+    },
+    {
+      "sha": "45c155f84f",
+      "message": "feat(command): add DELEX command (#501)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/501",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/45c155f84f1f826b1996727806c3fe42cbeea628"
+    },
     {
       "sha": "0682f238f8",
       "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",

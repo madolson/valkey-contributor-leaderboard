@@ -2,15 +2,39 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 109,
-  "commit_count": 46,
-  "review_count": 63,
+  "score": 117,
+  "commit_count": 49,
+  "review_count": 68,
   "repos": [
     "valkey",
     "valkey-container",
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "d5c4b28033",
+      "message": "Parse numkeys strictly in genericGetKeys (#5360)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5360",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d5c4b28033e8d798bf67bd4032aa303f19f10315"
+    },
+    {
+      "sha": "386650d045",
+      "message": "Free a stream node when XTRIM leaves it with no live entries (#5398)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5398",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/386650d045f5bf516619f96000e365f3fabeef5b"
+    },
+    {
+      "sha": "ea8f21a73e",
+      "message": "Disable the flaky empty-shard failover tests in slot-migration.tcl (#5688)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5688",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ea8f21a73eb0d5aa905c5122e2e11cd64ceefda6"
+    },
     {
       "sha": "1eaf118fdf",
       "message": "Fix RDB checker infinite loop on an RDB truncated inside a module value (#5476)",
@@ -381,6 +405,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c2ed7cb9f2",
+      "message": "Accept RDB_OPCODE_UPDATE in valkey-check-rdb (#5617)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5617",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c2ed7cb9f2d7d18261496d7e12c5d9d48613942b"
+    },
+    {
+      "sha": "8eeb4b3866",
+      "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5682",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8eeb4b38666266cf26c306916b79c9fae721d7c7"
+    },
+    {
+      "sha": "25c212e053",
+      "message": "Fuse bulk string replies into a single append (#5580)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5580",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/25c212e05319cbb459449a6507543e542ee43ccc"
+    },
+    {
+      "sha": "16533f723c",
+      "message": "Fix wrong maxlen value in the script debugger on 32-bit builds (#5684)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5684",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/16533f723c621392988db1037df6ccfb9e0a55a1"
+    },
+    {
+      "sha": "fc5ff1fc89",
+      "message": "Skip the expires-table lookup in setKey for keys without a TTL (#5388)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5388",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fc5ff1fc89b8a5d277cae8646db556e2832b3031"
+    },
     {
       "sha": "ebfdf0af25",
       "message": "Keep slot imports loaded during a swapdb full sync (#5143)",

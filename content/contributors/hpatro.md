@@ -2,8 +2,8 @@
   "title": "hpatro",
   "login": "hpatro",
   "avatar_url": "https://avatars.githubusercontent.com/u/30795839?v=4",
-  "score": 314,
-  "commit_count": 67,
+  "score": 315,
+  "commit_count": 68,
   "review_count": 247,
   "repos": [
     "valkey",
@@ -17,6 +17,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "393f0fe06b",
+      "message": "Document cluster bus byte counters in CLUSTER INFO (#551)",
+      "date": "2026-12-01",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/551",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/393f0fe06b6131773768b9176e97d7c35bddbeed"
+    },
     {
       "sha": "85b2827043",
       "message": "Document cluster_io_* fields in CLUSTER INFO (#550)",

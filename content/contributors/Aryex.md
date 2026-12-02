@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 400,
-  "commit_count": 158,
-  "review_count": 242,
+  "score": 409,
+  "commit_count": 162,
+  "review_count": 247,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,38 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "3008d84ee5",
+      "message": "docs: PHP cluster PHPRedis-style auth and timeout (#399)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/399",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/3008d84ee53005ae37ce3cb18adc71acd3eedea0"
+    },
+    {
+      "sha": "19ec6eb73c",
+      "message": "docs: queue rawcommand() in PHP multi() and pipeline() (#379)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/379",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/19ec6eb73cd74c30321a1e14bcad3ac84771b8ad"
+    },
+    {
+      "sha": "0e7b9cd68c",
+      "message": "docs: DELEX support across clients and compression incompatibility (#392)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
     {
       "sha": "85344265f1",
       "message": "docs: update pipeline read-only behavior (#391)",
@@ -1282,6 +1314,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e8df3040a3",
+      "message": "feat(java): add NX/XX support to HSETEX to Jedis compatibility layer (#7923)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7923",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e8df3040a3081c4ad04344e3297750b074fbd2f3"
+    },
+    {
+      "sha": "639bf7783f",
+      "message": "docs: update pool and scope limitations for 2.7 (#405)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/405",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/639bf7783f42960f2d452a13d8b04ee6580f7f34"
+    },
+    {
+      "sha": "4594651123",
+      "message": "docs: list Node.js as supported on Windows (#406)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/406",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/459465112389fdd0f9b1e1449c5273e76c384e29"
+    },
+    {
+      "sha": "125e6350c6",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from 8d5d1355dfd433edb6058e477fa5d15840712ad8 to 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe (#453)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/453",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/125e6350c648f7c8c5ea21e331f994da9d173787"
+    },
+    {
+      "sha": "eb89d223f7",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/git-secrets-scan.yml from 8d5d1355dfd433edb6058e477fa5d15840712ad8 to 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe (#454)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/454",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/eb89d223f749aaf6bad714517e057776312b8a99"
+    },
+    {
+      "sha": "08c1b05d8c",
+      "message": "feat(ruby): add DELEX command support (#451)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/451",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/08c1b05d8c13bba661c421bb5bec2986eb1b3240"
+    },
+    {
+      "sha": "08c1b05d8c",
+      "message": "feat(ruby): add DELEX command support (#451)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/451",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/08c1b05d8c13bba661c421bb5bec2986eb1b3240"
+    },
     {
       "sha": "8d96c30b49",
       "message": "docs: move unreleased changelog entries to Pending 2.7 and add a 2.6.1 section for the shipped patch (#7878)",

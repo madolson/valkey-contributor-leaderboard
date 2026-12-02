@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 437,
-  "commit_count": 247,
-  "review_count": 190,
+  "score": 439,
+  "commit_count": 248,
+  "review_count": 191,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "08c1b05d8c",
+      "message": "feat(ruby): add DELEX command support (#451)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/451",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/08c1b05d8c13bba661c421bb5bec2986eb1b3240"
+    },
     {
       "sha": "6cafa1667c",
       "message": "docs: replace redirecting links with their final URLs (#687)",
@@ -1993,6 +2001,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0e7b9cd68c",
+      "message": "docs: DELEX support across clients and compression incompatibility (#392)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
     {
       "sha": "1f72edb4b3",
       "message": "build(deps): bump the patch-updates group across 8 directories with 21 updates (#7903)",

@@ -105,6 +105,30 @@
   ],
   "review_list": [
     {
+      "sha": "00400c7737",
+      "message": "build(deps): bump rojopolis/spellcheck-github-actions (#99)",
+      "date": "2026-12-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/99",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/00400c7737ea8350adf3e4ddc8c385d6eda6702c"
+    },
+    {
+      "sha": "604bd65630",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.3.0 to 10.4.0 (#98)",
+      "date": "2026-12-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/98",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/604bd65630671bd623312ae05e11011dc28c3620"
+    },
+    {
+      "sha": "a4d29e0315",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0",
+      "date": "2026-12-01",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/397",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/a4d29e03154d0d861fb2d2e912e4052795b62b68"
+    },
+    {
       "sha": "2dd65b14e3",
       "message": "Run the CLIENT UNBLOCK test on standalone servers only",
       "date": "2026-11-20",

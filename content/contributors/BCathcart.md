@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 175,
-  "commit_count": 47,
-  "review_count": 128,
+  "score": 178,
+  "commit_count": 48,
+  "review_count": 130,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "264e85397d",
+      "message": "Avoid TAG copies for case-sensitive updates (#1786)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1786",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/264e85397d7d85c3caa49e61c8f77160d6bc2e4f"
+    },
     {
       "sha": "42d6c8adb5",
       "message": "Make OOM integration tests deterministic (#1755)",
@@ -391,12 +399,28 @@
   ],
   "review_list": [
     {
+      "sha": "202962c833",
+      "message": "Fix Drop KNN results with missing or invalid current vectors (#1613)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1613",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/202962c8333bd38b0a4527912c038dc74d466171"
+    },
+    {
       "sha": "2c9dc04824",
       "message": "Defer vector unshares of busy keys instead of dropping them (#1782)",
       "date": "2026-12-01",
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1782",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/2c9dc04824e7c9fd24f42e168fbcdf7f24801a70"
+    },
+    {
+      "sha": "03aed0fa7b",
+      "message": "Keep TAG membership on case-only updates (#1649)",
+      "date": "2026-12-01",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1649",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/03aed0fa7b9f6fd6de5019bf194f4f12d9e68ba2"
     },
     {
       "sha": "5492bc75cc",

@@ -2,9 +2,9 @@
   "title": "prateek-kumar-improving",
   "login": "prateek-kumar-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
-  "score": 519,
-  "commit_count": 170,
-  "review_count": 349,
+  "score": 529,
+  "commit_count": 171,
+  "review_count": 358,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "0d7e846727",
+      "message": "fix(core): reject empty commands to avoid shifted replies (#7892)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7892",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7e846727bd82f952d84e1fa09a48308068012b"
+    },
     {
       "sha": "ea907c9570",
       "message": "chore(php): release 1.2.0 (#317)",
@@ -1375,6 +1383,78 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3008d84ee5",
+      "message": "docs: PHP cluster PHPRedis-style auth and timeout (#399)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/399",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/3008d84ee53005ae37ce3cb18adc71acd3eedea0"
+    },
+    {
+      "sha": "19ec6eb73c",
+      "message": "docs: queue rawcommand() in PHP multi() and pipeline() (#379)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/379",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/19ec6eb73cd74c30321a1e14bcad3ac84771b8ad"
+    },
+    {
+      "sha": "0e7b9cd68c",
+      "message": "docs: DELEX support across clients and compression incompatibility (#392)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
+    {
+      "sha": "ba45d552e8",
+      "message": "docs: correct compression docs and remove experimental label (#7913)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7913",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba45d552e8be9135397f6aa99468c375d61486f1"
+    },
+    {
+      "sha": "92ea3c0e51",
+      "message": "feat(java): add DELEX command to Jedis compatibility layer (#7940)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7940",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/92ea3c0e5114e394d3f6b37b682ac7d9fe90ae35"
+    },
+    {
+      "sha": "b5f4a2be2a",
+      "message": "fix(python): stop test_response_failure_preserves_later_frames flaking on StopIteration (#7590)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7590",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b5f4a2be2a9688a9f04ddd6da9a0b83a319ebd76"
+    },
+    {
+      "sha": "e8df3040a3",
+      "message": "feat(java): add NX/XX support to HSETEX to Jedis compatibility layer (#7923)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7923",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e8df3040a3081c4ad04344e3297750b074fbd2f3"
+    },
+    {
+      "sha": "45c155f84f",
+      "message": "feat(command): add DELEX command (#501)",
+      "date": "2026-12-01",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/501",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/45c155f84f1f826b1996727806c3fe42cbeea628"
+    },
     {
       "sha": "5c7be264d1",
       "message": "feat(rust): add NX/XX key existence check to HSETEX (#7874)",

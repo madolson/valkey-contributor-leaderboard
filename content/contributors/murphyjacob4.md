@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 157,
+  "score": 164,
   "commit_count": 50,
-  "review_count": 107,
+  "review_count": 114,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -414,6 +414,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4b41ec7fd6",
+      "message": "Fix stale config name in forkless BGSAVE snapshot test (#5705)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5705",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4b41ec7fd6e6c4b6c4ab19bf111f5de3526899a0"
+    },
+    {
+      "sha": "c0e9bcc3e9",
+      "message": "Fix AOF/slot-migration dropping deleted stream PEL entries (#4973)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4973",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0e9bcc3e9c5a4394de0fa8ab30ca5fd2e952e4b"
+    },
+    {
+      "sha": "c2ed7cb9f2",
+      "message": "Accept RDB_OPCODE_UPDATE in valkey-check-rdb (#5617)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5617",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c2ed7cb9f2d7d18261496d7e12c5d9d48613942b"
+    },
+    {
+      "sha": "0110a68368",
+      "message": "Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE (#4941)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4941",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0110a68368c06507581d1d3262c597270de98b94"
+    },
+    {
+      "sha": "55eebf210f",
+      "message": "Propagate BITFIELD when OVERFLOW FAIL only creates or grows the key (#5611)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5611",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/55eebf210f8b0712d83e76fd6ea20f19260284b8"
+    },
+    {
+      "sha": "41f873f020",
+      "message": "Send tracking invalidation on SWAPDB (#5690)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5690",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/41f873f020e99d3990e8319b44f3a7dad8458de5"
+    },
+    {
+      "sha": "12b3635f4e",
+      "message": "Implement AOF data integrity check support. (#3565)",
+      "date": "2026-12-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3565",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/12b3635f4e2122cfc7705ace6523e817f504dd9b"
+    },
     {
       "sha": "838999bd52",
       "message": "Document the design doc process and restructure patch submission (#5062)",

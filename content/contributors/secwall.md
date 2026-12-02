@@ -2,9 +2,9 @@
   "title": "secwall",
   "login": "secwall",
   "avatar_url": "https://avatars.githubusercontent.com/u/1869308?v=4",
-  "score": 45,
+  "score": 46,
   "commit_count": 43,
-  "review_count": 2,
+  "review_count": 3,
   "repos": [
     "valkey",
     "valkey-lua5.5",
@@ -358,6 +358,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7d0071ed8b",
+      "message": "Bump deps/luajit from `3bfb8fa` to `b82d612`",
+      "date": "2026-12-01",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/94",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/7d0071ed8bd644b7ce304b209a8f053c51bff8fc"
+    },
+    {
+      "sha": "048c5389d3",
+      "message": "Skip new debugger tests",
+      "date": "2026-12-01",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/93",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/048c5389d36db98ce24b80d9e52f30bb7f68321c"
+    },
     {
       "sha": "d2d2bf95a1",
       "message": "Bump deps/luajit from `96f7b29` to `3bfb8fa`",

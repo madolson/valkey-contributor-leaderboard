@@ -2,14 +2,22 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 24,
-  "commit_count": 18,
+  "score": 25,
+  "commit_count": 19,
   "review_count": 6,
   "repos": [
     "libvalkey",
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "c0e9bcc3e9",
+      "message": "Fix AOF/slot-migration dropping deleted stream PEL entries (#4973)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4973",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0e9bcc3e9c5a4394de0fa8ab30ca5fd2e952e4b"
+    },
     {
       "sha": "255018c000",
       "message": "Fix module blocking of RESP3 Pub/Sub clients (#4863)",
