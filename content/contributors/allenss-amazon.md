@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 383,
-  "commit_count": 111,
-  "review_count": 272,
+  "score": 386,
+  "commit_count": 112,
+  "review_count": 274,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "111615004f",
+      "message": "Initialize FT._DEBUG SHOW_INFO metadata flag (#1787)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1787",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/111615004f2030c388b28121f4ce699118f182bc"
+    },
     {
       "sha": "2c9dc04824",
       "message": "Defer vector unshares of busy keys instead of dropping them (#1782)",
@@ -903,6 +911,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "42b3714062",
+      "message": "fix(search): honor RETURN AS alias for KNN distance field (#1773)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1773",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/42b3714062fff3067ace86b7197baa7bd91972f4"
+    },
+    {
+      "sha": "6597ebbc22",
+      "message": "fix: give DB 0 names with a numeric hash tag their own metadata id (#1746)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1746",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6597ebbc2210ca035994a7c2b2ffedf7e01b6c58"
+    },
     {
       "sha": "dd13197474",
       "message": "fix(cursor): cap default WITHCURSOR COUNT by search.cursor-max-count (#1766)",

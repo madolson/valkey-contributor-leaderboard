@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 470,
+  "score": 478,
   "commit_count": 88,
-  "review_count": 382,
+  "review_count": 390,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -720,6 +720,14 @@
   ],
   "review_list": [
     {
+      "sha": "098f4a1ebe",
+      "message": "ci(ruby): run valkey-search 1.3 module tests in CI (#462)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
+    {
       "sha": "d53fa931dd",
       "message": "fix(php): raise the default connection timeout to 2 seconds (#475)",
       "date": "2026-12-02",
@@ -742,6 +750,78 @@
       "repo": "valkey-glide-php",
       "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/465",
       "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d7957a6d0358386ff22e7aff148a5c7506447040"
+    },
+    {
+      "sha": "caa8cb14a0",
+      "message": "ci(glide-rdma): add EFA hardware test for RDMA (#7741)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7741",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/caa8cb14a048589729ef09fa9ca40ed116c8371b"
+    },
+    {
+      "sha": "2fe450fc02",
+      "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7814",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2fe450fc02602517eb08bb5734bdba826bb7dcf5"
+    },
+    {
+      "sha": "c8c482d5c0",
+      "message": "feat(ffi, go, java, node, python): expose search_coordinator connection option (#7907)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7907",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c482d5c05ee0bb26c328a5a61c62d8f69f3c45"
+    },
+    {
+      "sha": "d6f6efd886",
+      "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d6f6efd886f7bb1a1f6e3b0436a9b6faaa299838"
+    },
+    {
+      "sha": "19ab65e287",
+      "message": "Update cluster scan example with timeout handling (#400)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/19ab65e2879d627bafbdd7c2f3a6d72f956b240c"
+    },
+    {
+      "sha": "19ab65e287",
+      "message": "Update cluster scan example with timeout handling (#400)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/19ab65e2879d627bafbdd7c2f3a6d72f956b240c"
+    },
+    {
+      "sha": "c0d9783aee",
+      "message": "chore(deps): Bump the minor-updates group across 1 directory with 2 updates (#459)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/459",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/c0d9783aee44b62762c41fe9406cd1c4405894bb"
+    },
+    {
+      "sha": "1f1cd6afe7",
+      "message": "chore(deps): Bump valkey-glide from `836f68e` to `156406c` (#455)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/455",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1f1cd6afe7619e53f0f598dfa3724e349dd8305b"
+    },
+    {
+      "sha": "a9f106a70e",
+      "message": "feat(ruby): add search_coordinator connection option (#456)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/456",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a9f106a70e1f55df355506ffb1f19751dee3939d"
     },
     {
       "sha": "b850c9979c",

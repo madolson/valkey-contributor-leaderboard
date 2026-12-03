@@ -2,14 +2,22 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 38,
-  "commit_count": 15,
+  "score": 39,
+  "commit_count": 16,
   "review_count": 23,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "6597ebbc22",
+      "message": "fix: give DB 0 names with a numeric hash tag their own metadata id (#1746)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1746",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6597ebbc2210ca035994a7c2b2ffedf7e01b6c58"
+    },
     {
       "sha": "ab8e70a222",
       "message": "docs: add a scoring topic page (#1506)",

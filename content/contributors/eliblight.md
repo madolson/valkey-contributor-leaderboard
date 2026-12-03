@@ -2,13 +2,21 @@
   "title": "eliblight",
   "login": "eliblight",
   "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "50110639f6",
+      "message": "Fix crash in VM_GetClientInfoById for a client without a connection (#5713)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5713",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/50110639f615043d8b91f90d82b338441d300830"
+    },
     {
       "sha": "8eeb4b3866",
       "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",

@@ -2,14 +2,22 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 10,
-  "commit_count": 10,
+  "score": 11,
+  "commit_count": 11,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "264923c44c",
+      "message": "feat: keep an unreachable primary's slots and report NodesUnreachable (#689)",
+      "date": "2026-12-02",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/689",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/264923c44c19298704b8982ee7b145807c8081eb"
+    },
     {
       "sha": "5fb82f9ca9",
       "message": "feat(valkey-operator): add opt-in namespace-scoped manager RBAC (#308)",

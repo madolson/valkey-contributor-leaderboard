@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 345,
+  "score": 346,
   "commit_count": 148,
-  "review_count": 197,
+  "review_count": 198,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1206,6 +1206,14 @@
       "repo": "valkey-operator",
       "pr_url": "https://github.com/valkey-io/valkey-operator/pull/755",
       "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f8f2de309ac46f8b6a5ba418ad9cece2c99adedd"
+    },
+    {
+      "sha": "f9959bf34c",
+      "message": "fix: keep an excess shard while its nodes hold slots, by Valkey node ID (#690)",
+      "date": "2026-12-02",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/690",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f9959bf34c29f11dd929692758cfa534ac7a302c"
     },
     {
       "sha": "bbe16744d5",

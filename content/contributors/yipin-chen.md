@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1001,
+  "score": 1006,
   "commit_count": 45,
-  "review_count": 956,
+  "review_count": 961,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "2fe450fc02",
+      "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7814",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2fe450fc02602517eb08bb5734bdba826bb7dcf5"
+    },
+    {
+      "sha": "cab9d3fffb",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 (#693)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/693",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cab9d3fffb9674ebf264616d5e44a836f7688254"
+    },
+    {
+      "sha": "57a1b69566",
+      "message": "Document safe transparent compression usage (#395)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/395",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/57a1b6956664a60893d4adb444b14c70f404eec9"
+    },
+    {
+      "sha": "bae1599698",
+      "message": "fix(php): enable compression in the compressed benchmark and complete compression docs (#498)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/498",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/bae1599698d6d9e6419395ae48e0fe99787c0e28"
+    },
     {
       "sha": "b850c9979c",
       "message": "test(java): fix flaky IamTokenCallbackTest deadlines (#7733)",

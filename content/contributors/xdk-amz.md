@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 32,
+  "score": 36,
   "commit_count": 8,
-  "review_count": 24,
+  "review_count": 28,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -93,6 +93,38 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5611",
       "commit_url": "https://github.com/valkey-io/valkey/commit/55eebf210f8b0712d83e76fd6ea20f19260284b8"
+    },
+    {
+      "sha": "3516dc9920",
+      "message": "Fix integer precision loss in HINCRBY propagation (#5511)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5511",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3516dc9920a027e838ba81422e7feb980ed01ca9"
+    },
+    {
+      "sha": "e31eb85a2b",
+      "message": "Don't let a retried election demote a primary others see as up (#5446)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5446",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e31eb85a2b9f265942ec4f7593a0b497a8debfe0"
+    },
+    {
+      "sha": "e31eb85a2b",
+      "message": "Don't let a retried election demote a primary others see as up (#5446)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5446",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e31eb85a2b9f265942ec4f7593a0b497a8debfe0"
+    },
+    {
+      "sha": "8311b7170a",
+      "message": "Grant Viewer role view access to synced dashboards (#103)",
+      "date": "2026-12-02",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/103",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/8311b7170acad79152f3c8fb9b06600ddbe8c7c9"
     },
     {
       "sha": "d5c4b28033",

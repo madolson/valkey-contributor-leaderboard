@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 439,
+  "score": 442,
   "commit_count": 248,
-  "review_count": 191,
+  "review_count": 194,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2002,12 +2002,36 @@
   ],
   "review_list": [
     {
+      "sha": "b183aa418c",
+      "message": "fix(search): run ServerModules tests against module servers and parse nested FT.INFO (#691)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/691",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b183aa418c135514660700edc37373ea7f3b9ffa"
+    },
+    {
       "sha": "0e7b9cd68c",
       "message": "docs: DELEX support across clients and compression incompatibility (#392)",
       "date": "2026-12-02",
       "repo": "valkey-glide-docs",
       "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
       "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "03c1d00be6",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 in every Cargo.lock (#7960)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7960",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/03c1d00be6fee84e03954bd8a7990acd9507b95a"
+    },
+    {
+      "sha": "cab9d3fffb",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 (#693)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/693",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cab9d3fffb9674ebf264616d5e44a836f7688254"
     },
     {
       "sha": "1f72edb4b3",

@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1147,
+  "score": 1148,
   "commit_count": 319,
-  "review_count": 828,
+  "review_count": 829,
   "repos": [
     ".github",
     "assets",
@@ -2577,6 +2577,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e31eb85a2b",
+      "message": "Don't let a retried election demote a primary others see as up (#5446)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5446",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e31eb85a2b9f265942ec4f7593a0b497a8debfe0"
+    },
     {
       "sha": "d5c4b28033",
       "message": "Parse numkeys strictly in genericGetKeys (#5360)",

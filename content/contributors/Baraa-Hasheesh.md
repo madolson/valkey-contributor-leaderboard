@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 117,
+  "score": 118,
   "commit_count": 49,
-  "review_count": 68,
+  "review_count": 69,
   "repos": [
     "valkey",
     "valkey-container",
@@ -412,6 +412,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5617",
       "commit_url": "https://github.com/valkey-io/valkey/commit/c2ed7cb9f2d7d18261496d7e12c5d9d48613942b"
+    },
+    {
+      "sha": "50110639f6",
+      "message": "Fix crash in VM_GetClientInfoById for a client without a connection (#5713)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5713",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/50110639f615043d8b91f90d82b338441d300830"
     },
     {
       "sha": "8eeb4b3866",

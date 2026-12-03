@@ -2,9 +2,9 @@
   "title": "stockholmux",
   "login": "stockholmux",
   "avatar_url": "https://avatars.githubusercontent.com/u/1152927?v=4",
-  "score": 173,
+  "score": 174,
   "commit_count": 23,
-  "review_count": 150,
+  "review_count": 151,
   "repos": [
     "valkey",
     "valkey-container",
@@ -200,6 +200,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9821e81fd9",
+      "message": "Add blog post: Valkey 9.2: Fewer Reasons to Reach for Lua (#659)",
+      "date": "2026-12-02",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/659",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/9821e81fd9155e166468a4df9fcf1de6ce580eb0"
+    },
     {
       "sha": "9284d4b508",
       "message": "Add Simafri as participant (#797)",

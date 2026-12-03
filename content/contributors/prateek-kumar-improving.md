@@ -2,9 +2,9 @@
   "title": "prateek-kumar-improving",
   "login": "prateek-kumar-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
-  "score": 529,
+  "score": 531,
   "commit_count": 171,
-  "review_count": 358,
+  "review_count": 360,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -1406,6 +1406,22 @@
       "repo": "valkey-glide-docs",
       "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
       "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "57a1b69566",
+      "message": "Document safe transparent compression usage (#395)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/395",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/57a1b6956664a60893d4adb444b14c70f404eec9"
+    },
+    {
+      "sha": "bae1599698",
+      "message": "fix(php): enable compression in the compressed benchmark and complete compression docs (#498)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/498",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/bae1599698d6d9e6419395ae48e0fe99787c0e28"
     },
     {
       "sha": "ba45d552e8",

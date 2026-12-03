@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 68,
+  "score": 71,
   "commit_count": 19,
-  "review_count": 49,
+  "review_count": 52,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -182,6 +182,30 @@
       "repo": "valkey-glide-docs",
       "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
       "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "7888682396",
+      "message": "feat(php): add search_coordinator connection option (#497)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/497",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/78886823962099ce1b5e402e7c2368aca73be006"
+    },
+    {
+      "sha": "c8b5138988",
+      "message": "refactor(search): remove RediSearch-only NOHL option and vector sortable() (#507)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c8b51389887e33a464114d47ac7d42ee453921b9"
+    },
+    {
+      "sha": "7a53350801",
+      "message": "fix(php): reject NUL bytes in credentials instead of truncating them (#469)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/469",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/7a533508015162ba59db3d3d5607f40bb171b5d0"
     },
     {
       "sha": "08c1b05d8c",

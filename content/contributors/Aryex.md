@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 409,
-  "commit_count": 162,
-  "review_count": 247,
+  "score": 420,
+  "commit_count": 167,
+  "review_count": 253,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "098f4a1ebe",
+      "message": "ci(ruby): run valkey-search 1.3 module tests in CI (#462)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
     {
       "sha": "3008d84ee5",
       "message": "docs: PHP cluster PHPRedis-style auth and timeout (#399)",
@@ -39,6 +47,38 @@
       "repo": "valkey-glide-docs",
       "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/392",
       "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/0e7b9cd68c506d6a996a4d5ae87614351b2148cf"
+    },
+    {
+      "sha": "2e026eccaa",
+      "message": "docs: allow fresh Ruby clients after fork (#381)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/2e026eccaa8f5d80b1abb4322c8275898fe9728c"
+    },
+    {
+      "sha": "19ab65e287",
+      "message": "Update cluster scan example with timeout handling (#400)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/19ab65e2879d627bafbdd7c2f3a6d72f956b240c"
+    },
+    {
+      "sha": "57a1b69566",
+      "message": "Document safe transparent compression usage (#395)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/395",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/57a1b6956664a60893d4adb444b14c70f404eec9"
+    },
+    {
+      "sha": "bae1599698",
+      "message": "fix(php): enable compression in the compressed benchmark and complete compression docs (#498)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/498",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/bae1599698d6d9e6419395ae48e0fe99787c0e28"
     },
     {
       "sha": "ba45d552e8",
@@ -1314,6 +1354,94 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b931367e48",
+      "message": "refactor(search): remove options valkey-search ignores from the typed APIs (#7942)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7942",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b931367e4822c98ecbbf3e4768c2961a2fdc859e"
+    },
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "e1f154a237",
+      "message": "build(deps): bump brace-expansion in /node (#7946)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7946",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e1f154a23767fea3e9b069a8cdb0e7cda3562a2f"
+    },
+    {
+      "sha": "3e9ccf7d4e",
+      "message": "build(deps): bump cross-spawn in /node (#7947)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7947",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3e9ccf7d4e968c20cb2d3bee9fcecb8cfdcde104"
+    },
+    {
+      "sha": "c0d9783aee",
+      "message": "chore(deps): Bump the minor-updates group across 1 directory with 2 updates (#459)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/459",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/c0d9783aee44b62762c41fe9406cd1c4405894bb"
+    },
+    {
+      "sha": "c0d9783aee",
+      "message": "chore(deps): Bump the minor-updates group across 1 directory with 2 updates (#459)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/459",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/c0d9783aee44b62762c41fe9406cd1c4405894bb"
+    },
+    {
+      "sha": "1f1cd6afe7",
+      "message": "chore(deps): Bump valkey-glide from `836f68e` to `156406c` (#455)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/455",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1f1cd6afe7619e53f0f598dfa3724e349dd8305b"
+    },
+    {
+      "sha": "b7c638ef98",
+      "message": "chore(ruby): remove local module-server scripts (#463)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/463",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/b7c638ef98c672fe929051ef9bedbe1e0ecf7d93"
+    },
+    {
+      "sha": "a9f106a70e",
+      "message": "feat(ruby): add search_coordinator connection option (#456)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/456",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a9f106a70e1f55df355506ffb1f19751dee3939d"
+    },
     {
       "sha": "e8df3040a3",
       "message": "feat(java): add NX/XX support to HSETEX to Jedis compatibility layer (#7923)",

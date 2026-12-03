@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 140,
-  "commit_count": 44,
-  "review_count": 96,
+  "score": 144,
+  "commit_count": 45,
+  "review_count": 99,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "caa8cb14a0",
+      "message": "ci(glide-rdma): add EFA hardware test for RDMA (#7741)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7741",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/caa8cb14a048589729ef09fa9ca40ed116c8371b"
+    },
     {
       "sha": "156406c06e",
       "message": "fix(core): restore constant-time argument lookup for cluster routing",
@@ -367,6 +375,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "2fe450fc02",
+      "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7814",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2fe450fc02602517eb08bb5734bdba826bb7dcf5"
+    },
+    {
+      "sha": "d6f6efd886",
+      "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d6f6efd886f7bb1a1f6e3b0436a9b6faaa299838"
+    },
     {
       "sha": "edf27264e7",
       "message": "perf(java): build batch commands once from the JNI arrays (#7866)",

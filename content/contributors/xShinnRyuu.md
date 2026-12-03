@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 581,
-  "commit_count": 180,
-  "review_count": 401,
+  "score": 587,
+  "commit_count": 183,
+  "review_count": 404,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "d6f6efd886",
+      "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d6f6efd886f7bb1a1f6e3b0436a9b6faaa299838"
+    },
+    {
+      "sha": "03c1d00be6",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 in every Cargo.lock (#7960)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7960",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/03c1d00be6fee84e03954bd8a7990acd9507b95a"
+    },
+    {
+      "sha": "cab9d3fffb",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 (#693)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/693",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cab9d3fffb9674ebf264616d5e44a836f7688254"
+    },
     {
       "sha": "b850c9979c",
       "message": "test(java): fix flaky IamTokenCallbackTest deadlines (#7733)",
@@ -1457,6 +1481,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "caa8cb14a0",
+      "message": "ci(glide-rdma): add EFA hardware test for RDMA (#7741)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7741",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/caa8cb14a048589729ef09fa9ca40ed116c8371b"
+    },
+    {
+      "sha": "c8c482d5c0",
+      "message": "feat(ffi, go, java, node, python): expose search_coordinator connection option (#7907)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7907",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c482d5c05ee0bb26c328a5a61c62d8f69f3c45"
+    },
+    {
+      "sha": "e1f154a237",
+      "message": "build(deps): bump brace-expansion in /node (#7946)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7946",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e1f154a23767fea3e9b069a8cdb0e7cda3562a2f"
+    },
+    {
+      "sha": "3e9ccf7d4e",
+      "message": "build(deps): bump cross-spawn in /node (#7947)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7947",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3e9ccf7d4e968c20cb2d3bee9fcecb8cfdcde104"
+    },
+    {
+      "sha": "2e026eccaa",
+      "message": "docs: allow fresh Ruby clients after fork (#381)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/2e026eccaa8f5d80b1abb4322c8275898fe9728c"
+    },
+    {
+      "sha": "c0d9783aee",
+      "message": "chore(deps): Bump the minor-updates group across 1 directory with 2 updates (#459)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/459",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/c0d9783aee44b62762c41fe9406cd1c4405894bb"
+    },
+    {
+      "sha": "1f1cd6afe7",
+      "message": "chore(deps): Bump valkey-glide from `836f68e` to `156406c` (#455)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/455",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1f1cd6afe7619e53f0f598dfa3724e349dd8305b"
+    },
     {
       "sha": "a436d2d0e6",
       "message": "fix(go): initialize pubsub handlers before client registration (#7822)",

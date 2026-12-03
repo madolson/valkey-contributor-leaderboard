@@ -2,13 +2,21 @@
   "title": "imasahiro",
   "login": "imasahiro",
   "avatar_url": "https://avatars.githubusercontent.com/u/73532?v=4",
-  "score": 6,
-  "commit_count": 6,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "3516dc9920",
+      "message": "Fix integer precision loss in HINCRBY propagation (#5511)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5511",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3516dc9920a027e838ba81422e7feb980ed01ca9"
+    },
     {
       "sha": "1c9b6a3815",
       "message": "Optimize bulk integer replies by building them in a single buffer (#4828)",

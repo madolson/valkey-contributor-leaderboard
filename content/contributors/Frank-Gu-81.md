@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 101,
+  "score": 102,
   "commit_count": 37,
-  "review_count": 64,
+  "review_count": 65,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -318,6 +318,14 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1786",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/264e85397d7d85c3caa49e61c8f77160d6bc2e4f"
+    },
+    {
+      "sha": "111615004f",
+      "message": "Initialize FT._DEBUG SHOW_INFO metadata flag (#1787)",
+      "date": "2026-12-02",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1787",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/111615004f2030c388b28121f4ce699118f182bc"
     },
     {
       "sha": "ad069e16d9",

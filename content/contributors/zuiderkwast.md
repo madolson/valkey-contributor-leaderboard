@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1344,
+  "score": 1346,
   "commit_count": 161,
-  "review_count": 1183,
+  "review_count": 1185,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1310,6 +1310,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e3a958b501",
+      "message": "Use the compiler CTZ builtin directly in HyperLogLog (#5718)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5718",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e3a958b50161899382be7438dedf14149131a9f6"
+    },
+    {
+      "sha": "664d9db945",
+      "message": "Reject module cross-slot BlockClientOnKeys in cluster mode (#4541)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4541",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/664d9db94522bbbbf56dc3217324054493180c38"
+    },
     {
       "sha": "25c212e053",
       "message": "Fuse bulk string replies into a single append (#5580)",

@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 358,
+  "score": 361,
   "commit_count": 98,
-  "review_count": 260,
+  "review_count": 263,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "50110639f6",
+      "message": "Fix crash in VM_GetClientInfoById for a client without a connection (#5713)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5713",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/50110639f615043d8b91f90d82b338441d300830"
+    },
+    {
+      "sha": "f19e92349b",
+      "message": "Read replica compression state only when the IO write is idle (#5689)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5689",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f19e92349baa5b6c72678c6b12958e077fd37c0b"
+    },
+    {
+      "sha": "f19e92349b",
+      "message": "Read replica compression state only when the IO write is idle (#5689)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5689",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f19e92349baa5b6c72678c6b12958e077fd37c0b"
+    },
     {
       "sha": "8eeb4b3866",
       "message": "Abort dual channel sync cleanly when main link write fails after $ENDOFF (#5682)",

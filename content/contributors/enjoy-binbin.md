@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1051,
-  "commit_count": 402,
-  "review_count": 649,
+  "score": 1054,
+  "commit_count": 403,
+  "review_count": 651,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -21,6 +21,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5705",
       "commit_url": "https://github.com/valkey-io/valkey/commit/4b41ec7fd6e6c4b6c4ab19bf111f5de3526899a0"
+    },
+    {
+      "sha": "664d9db945",
+      "message": "Reject module cross-slot BlockClientOnKeys in cluster mode (#4541)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4541",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/664d9db94522bbbbf56dc3217324054493180c38"
     },
     {
       "sha": "bb94c2ebd4",
@@ -3232,6 +3240,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3516dc9920",
+      "message": "Fix integer precision loss in HINCRBY propagation (#5511)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5511",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3516dc9920a027e838ba81422e7feb980ed01ca9"
+    },
+    {
+      "sha": "e31eb85a2b",
+      "message": "Don't let a retried election demote a primary others see as up (#5446)",
+      "date": "2026-12-02",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5446",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e31eb85a2b9f265942ec4f7593a0b497a8debfe0"
+    },
     {
       "sha": "5804dbfa49",
       "message": "Fix slot export accepting a slot claim from a node other than the target (#5534)",

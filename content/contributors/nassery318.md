@@ -2,13 +2,21 @@
   "title": "nassery318",
   "login": "nassery318",
   "avatar_url": "https://avatars.githubusercontent.com/u/86083902?v=4",
-  "score": 172,
-  "commit_count": 125,
+  "score": 173,
+  "commit_count": 126,
   "review_count": 47,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "3466fb7b05",
+      "message": "Reset the MCP user in the read-only ACL rule (#610)",
+      "date": "2026-12-02",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/610",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/3466fb7b05b544c4ef65676847b161e2fc23004b"
+    },
     {
       "sha": "c0026e644c",
       "message": "Keep Valkey credentials out of the MCP child and collector logs (#602)",

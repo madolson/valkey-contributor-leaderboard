@@ -2,9 +2,9 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 325,
+  "score": 337,
   "commit_count": 103,
-  "review_count": 222,
+  "review_count": 234,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -840,6 +840,102 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b931367e48",
+      "message": "refactor(search): remove options valkey-search ignores from the typed APIs (#7942)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7942",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b931367e4822c98ecbbf3e4768c2961a2fdc859e"
+    },
+    {
+      "sha": "b931367e48",
+      "message": "refactor(search): remove options valkey-search ignores from the typed APIs (#7942)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7942",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b931367e4822c98ecbbf3e4768c2961a2fdc859e"
+    },
+    {
+      "sha": "b183aa418c",
+      "message": "fix(search): run ServerModules tests against module servers and parse nested FT.INFO (#691)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/691",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b183aa418c135514660700edc37373ea7f3b9ffa"
+    },
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "3a47c71c8d",
+      "message": "refactor(search): remove RediSearch-only search options (#460)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "098f4a1ebe",
+      "message": "ci(ruby): run valkey-search 1.3 module tests in CI (#462)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
+    {
+      "sha": "c8c482d5c0",
+      "message": "feat(ffi, go, java, node, python): expose search_coordinator connection option (#7907)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7907",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c482d5c05ee0bb26c328a5a61c62d8f69f3c45"
+    },
+    {
+      "sha": "7888682396",
+      "message": "feat(php): add search_coordinator connection option (#497)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/497",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/78886823962099ce1b5e402e7c2368aca73be006"
+    },
+    {
+      "sha": "c8b5138988",
+      "message": "refactor(search): remove RediSearch-only NOHL option and vector sortable() (#507)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c8b51389887e33a464114d47ac7d42ee453921b9"
+    },
+    {
+      "sha": "c8b5138988",
+      "message": "refactor(search): remove RediSearch-only NOHL option and vector sortable() (#507)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c8b51389887e33a464114d47ac7d42ee453921b9"
+    },
+    {
+      "sha": "b7c638ef98",
+      "message": "chore(ruby): remove local module-server scripts (#463)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/463",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/b7c638ef98c672fe929051ef9bedbe1e0ecf7d93"
+    },
+    {
+      "sha": "a9f106a70e",
+      "message": "feat(ruby): add search_coordinator connection option (#456)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/456",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a9f106a70e1f55df355506ffb1f19751dee3939d"
+    },
     {
       "sha": "4ff8d1eeef",
       "message": "fix(core): add search_coordinator option to route cluster FT.SEARCH, FT.AGGREGATE and FT.PROFILE to a random shard (#7877)",

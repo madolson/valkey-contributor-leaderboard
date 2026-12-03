@@ -2,13 +2,21 @@
   "title": "sonalijhala-23",
   "login": "sonalijhala-23",
   "avatar_url": "https://avatars.githubusercontent.com/u/321700091?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "215a50d95d",
+      "message": "feat(valkeygcp): add zone-aware replica reads and read-your-writes (#213)",
+      "date": "2026-12-02",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/213",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/215a50d95dbce6bba2c034fdb6590d9786d8ae60"
+    },
     {
       "sha": "48112faa28",
       "message": "Feat/structured acl api (#187)",

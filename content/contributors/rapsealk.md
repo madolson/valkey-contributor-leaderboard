@@ -2,13 +2,21 @@
   "title": "rapsealk",
   "login": "rapsealk",
   "avatar_url": "https://avatars.githubusercontent.com/u/14137676?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "2fe450fc02",
+      "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7814",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2fe450fc02602517eb08bb5734bdba826bb7dcf5"
+    },
     {
       "sha": "6b58c7b364",
       "message": "fix(core): bound the explicit GLIDE_SOCKET_LISTENER_WORKERS override at 64 (#7712)",

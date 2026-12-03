@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 156,
+  "score": 157,
   "commit_count": 82,
-  "review_count": 74,
+  "review_count": 75,
   "repos": [
     "valkey-admin"
   ],
@@ -667,6 +667,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3466fb7b05",
+      "message": "Reset the MCP user in the read-only ACL rule (#610)",
+      "date": "2026-12-02",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/610",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/3466fb7b05b544c4ef65676847b161e2fc23004b"
+    },
     {
       "sha": "135b5079fa",
       "message": "fix(dashboard): prevent time range race condition on CPU and memory metrics charts (#590) (#591)",

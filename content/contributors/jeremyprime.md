@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 372,
+  "score": 377,
   "commit_count": 113,
-  "review_count": 259,
+  "review_count": 264,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -920,6 +920,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2fe450fc02",
+      "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7814",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2fe450fc02602517eb08bb5734bdba826bb7dcf5"
+    },
+    {
+      "sha": "d6f6efd886",
+      "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d6f6efd886f7bb1a1f6e3b0436a9b6faaa299838"
+    },
+    {
+      "sha": "d6f6efd886",
+      "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d6f6efd886f7bb1a1f6e3b0436a9b6faaa299838"
+    },
+    {
+      "sha": "03c1d00be6",
+      "message": "build(deps): bump pin-project-lite to 0.2.19 in every Cargo.lock (#7960)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7960",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/03c1d00be6fee84e03954bd8a7990acd9507b95a"
+    },
+    {
+      "sha": "57a1b69566",
+      "message": "Document safe transparent compression usage (#395)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/395",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/57a1b6956664a60893d4adb444b14c70f404eec9"
+    },
     {
       "sha": "ba45d552e8",
       "message": "docs: correct compression docs and remove experimental label (#7913)",

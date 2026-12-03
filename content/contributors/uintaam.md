@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 35,
-  "commit_count": 35,
+  "score": 36,
+  "commit_count": 36,
   "review_count": 0,
   "repos": [
     "valkey-glide-php"
@@ -32,6 +32,14 @@
       "repo": "valkey-glide-php",
       "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/465",
       "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d7957a6d0358386ff22e7aff148a5c7506447040"
+    },
+    {
+      "sha": "7a53350801",
+      "message": "fix(php): reject NUL bytes in credentials instead of truncating them (#469)",
+      "date": "2026-12-02",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/469",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/7a533508015162ba59db3d3d5607f40bb171b5d0"
     },
     {
       "sha": "c4f817c3ba",

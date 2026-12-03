@@ -2,8 +2,8 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 488,
-  "commit_count": 176,
+  "score": 489,
+  "commit_count": 177,
   "review_count": 312,
   "repos": [
     "valkey",
@@ -21,6 +21,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "8311b7170a",
+      "message": "Grant Viewer role view access to synced dashboards (#103)",
+      "date": "2026-12-02",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/103",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/8311b7170acad79152f3c8fb9b06600ddbe8c7c9"
+    },
     {
       "sha": "666bebb8e4",
       "message": "Shorten the summary lines in the comparison report (#107)",

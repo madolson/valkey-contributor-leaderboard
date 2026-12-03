@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 81,
+  "score": 84,
   "commit_count": 9,
-  "review_count": 72,
+  "review_count": 75,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "93303d1b00",
+      "message": "feat(valkeygcp): support other IAM identities, ACL usernames and IAM error backoff (#219)",
+      "date": "2026-12-02",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/219",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/93303d1b0079b12683b4a1f0404707886a38db9b"
+    },
+    {
+      "sha": "afd540d699",
+      "message": "feat(valkeyotel): tag DoCache/DoMultiCache duration samples with db.cache.source (#218)",
+      "date": "2026-12-02",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/218",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/afd540d699a7690a0a88869a254da23cd1d81ee9"
+    },
+    {
+      "sha": "215a50d95d",
+      "message": "feat(valkeygcp): add zone-aware replica reads and read-your-writes (#213)",
+      "date": "2026-12-02",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/213",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/215a50d95dbce6bba2c034fdb6590d9786d8ae60"
+    },
     {
       "sha": "30c92f1ea6",
       "message": "feat(valkeygcp): add Token Auth (WithTokenAuth) (#223)",

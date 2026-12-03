@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 263,
-  "commit_count": 93,
-  "review_count": 170,
+  "score": 265,
+  "commit_count": 94,
+  "review_count": 171,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "f9959bf34c",
+      "message": "fix: keep an excess shard while its nodes hold slots, by Valkey node ID (#690)",
+      "date": "2026-12-02",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/690",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f9959bf34c29f11dd929692758cfa534ac7a302c"
+    },
     {
       "sha": "395b8885a0",
       "message": "test(e2e): retry the cert-manager manifest apply (#752)",
@@ -759,6 +767,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "264923c44c",
+      "message": "feat: keep an unreachable primary's slots and report NodesUnreachable (#689)",
+      "date": "2026-12-02",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/689",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/264923c44c19298704b8982ee7b145807c8081eb"
+    },
     {
       "sha": "14a05d2df9",
       "message": "perf: share a scrape's peer strings through a per-scrape table (#722)",

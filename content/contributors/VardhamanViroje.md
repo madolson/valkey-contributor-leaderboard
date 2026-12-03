@@ -2,13 +2,21 @@
   "title": "VardhamanViroje",
   "login": "VardhamanViroje",
   "avatar_url": "https://avatars.githubusercontent.com/u/332303478?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "93303d1b00",
+      "message": "feat(valkeygcp): support other IAM identities, ACL usernames and IAM error backoff (#219)",
+      "date": "2026-12-02",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/219",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/93303d1b0079b12683b4a1f0404707886a38db9b"
+    },
     {
       "sha": "f5c6d2b9b7",
       "message": "feat(valkeygcp): add IAM authentication for Memorystore for Valkey (#215)",
