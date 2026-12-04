@@ -2,11 +2,12 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 36,
+  "score": 46,
   "commit_count": 8,
-  "review_count": 28,
+  "review_count": 38,
   "repos": [
     "valkey",
+    "valkey-ci-agent",
     "valkey-doc",
     "valkey-glide",
     "valkey-perf-benchmark"
@@ -78,6 +79,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "05a46f48a2",
+      "message": "Pick up a labelled issue within five minutes (#182)",
+      "date": "2026-12-04",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/182",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/05a46f48a2a4c5e74fee1ba82b3f942e040332d5"
+    },
+    {
+      "sha": "cfeb0907e0",
+      "message": "Fix a CI job from the step that failed, not only from a failing test (#181)",
+      "date": "2026-12-04",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/181",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/cfeb0907e00105cd7882f854f873b8e7ca24a5bb"
+    },
+    {
+      "sha": "73dd977086",
+      "message": "Fix slot-stats.tcl aborting when a test is skipped, and close leaked clients (#5371)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5371",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/73dd97708689dcf1c6f200998ff73c10a275ea22"
+    },
+    {
+      "sha": "9beb2ff343",
+      "message": "Fix the valkey-cli JSON escape test so it checks backslash and quote escaping (#5362)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5362",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9beb2ff3436cd0f35a3a809ad6768a7400602dd4"
+    },
+    {
+      "sha": "152c53f53a",
+      "message": "Raise cluster-node-timeout in many-slot-migration test to survive CI stalls (#5528)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5528",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/152c53f53a9115ffb37c3501629545f743b6b832"
+    },
+    {
+      "sha": "c7553eaa8b",
+      "message": "Fix flaky \"SHUTDOWN will abort if rdb save failed on signal\" test (#5505)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5505",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c7553eaa8bf8430c088dc8807c3812292b0ba10a"
+    },
+    {
+      "sha": "fcde72011e",
+      "message": "Address review comments on every PR the bot opens, one way (#178)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/178",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/fcde72011e38cb52562aad3d6d38b5c52a8d4dfb"
+    },
+    {
+      "sha": "12bc0f717d",
+      "message": "CI fix: look after the pull request a labelled issue's change opened (#176)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/176",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/12bc0f717dc9581126d9cbceacc4400c1f43ed46"
+    },
+    {
+      "sha": "8488d88f9e",
+      "message": "CI fix: make the change a labelled issue asks for (#175)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/175",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/8488d88f9e129be7e29621a8963d6577bf431f07"
+    },
+    {
+      "sha": "050232bd87",
+      "message": "Date the tiering commit dropdown by commit time (#108)",
+      "date": "2026-12-03",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/108",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/050232bd87d2fb57d86a587e579c99f332eea3ea"
+    },
     {
       "sha": "0110a68368",
       "message": "Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE (#4941)",

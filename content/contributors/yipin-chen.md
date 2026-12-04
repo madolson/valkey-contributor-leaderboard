@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1006,
+  "score": 1008,
   "commit_count": 45,
-  "review_count": 961,
+  "review_count": 963,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -384,6 +384,22 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "72732dc43f",
+      "message": "chore(deps): bump valkey-glide to v2.7.0-rc1 (#467)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/467",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/72732dc43f2a61f0145045219618b8a4fb027778"
     },
     {
       "sha": "2fe450fc02",

@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 178,
+  "score": 179,
   "commit_count": 48,
-  "review_count": 130,
+  "review_count": 131,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -398,6 +398,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aae4c47342",
+      "message": "Add run-search-benchmark-cluster-mode label (#1780)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1780",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/aae4c47342468f8845b7aa6967fab1aa2ed4f38a"
+    },
     {
       "sha": "202962c833",
       "message": "Fix Drop KNN results with missing or invalid current vectors (#1613)",

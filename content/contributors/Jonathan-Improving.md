@@ -2,9 +2,9 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 37,
-  "commit_count": 26,
-  "review_count": 11,
+  "score": 41,
+  "commit_count": 29,
+  "review_count": 12,
   "repos": [
     "valkey-developer-resources",
     "valkey-glide",
@@ -36,6 +36,30 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "7b8cb755df",
+      "message": "chore: remove local module-CI scripts (#7959)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7959",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b8cb755dfc8cf680c06e6e5de18eb2dd6a595b2"
+    },
+    {
+      "sha": "09f4045bfb",
+      "message": "feat(config): add UseSearchCoordinator connection option (#684)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/684",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/09f4045bfbbd4efc8cd5778cd40ba2341818ea53"
+    },
+    {
+      "sha": "02fc4e95da",
+      "message": "feat(csharp): valkey-search 1.3 support (#620)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/620",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/02fc4e95da40cf2e1c8bb2a7cc80abbcf386579c"
     },
     {
       "sha": "c8c482d5c0",
@@ -223,6 +247,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "51d85cf4e3",
+      "message": "fix(php): send FtAggregateBuilder::params() floats in their exact form (#489)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/489",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/51d85cf4e38de2de22364019d60e8e5732d8bdc7"
+    },
     {
       "sha": "0a650b09c9",
       "message": "Merge pull request #43 from valkey-io/ci-cookbook-validation",

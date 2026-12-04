@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 102,
+  "score": 103,
   "commit_count": 37,
-  "review_count": 65,
+  "review_count": 66,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -311,6 +311,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8fe95df384",
+      "message": "Fix uninitialized reads and broken tests found by valgrind (#1793)",
+      "date": "2026-12-04",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1793",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/8fe95df384e329ccba6ce43b6a3665e4ea9b5ba6"
+    },
     {
       "sha": "264e85397d",
       "message": "Avoid TAG copies for case-sensitive updates (#1786)",

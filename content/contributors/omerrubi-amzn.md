@@ -2,8 +2,8 @@
   "title": "omerrubi-amzn",
   "login": "omerrubi-amzn",
   "avatar_url": "https://avatars.githubusercontent.com/u/169974275?v=4",
-  "score": 15,
-  "commit_count": 15,
+  "score": 16,
+  "commit_count": 16,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "bddc3c7ac0",
+      "message": "perf(core): cluster single-node fast path from the caller's task (#7532)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7532",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bddc3c7ac088f45871499d7a01eac21a16906ac2"
+    },
     {
       "sha": "0682f238f8",
       "message": "perf(core): cut per-command allocations on the standalone request path (#7529)",

@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1346,
+  "score": 1348,
   "commit_count": 161,
-  "review_count": 1185,
+  "review_count": 1187,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1310,6 +1310,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "96eb04489d",
+      "message": "Sismember nit fix (#580)",
+      "date": "2026-12-03",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/580",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/96eb04489dd1083fcd885159923ced5dfb4edb1d"
+    },
+    {
+      "sha": "7e315e9bca",
+      "message": "Document SISMEMBER XX option for Valkey 9.2 (#574)",
+      "date": "2026-12-03",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/574",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/7e315e9bcac4d4fa2b06293a1ed3b5e4f2eca94f"
+    },
     {
       "sha": "e3a958b501",
       "message": "Use the compiler CTZ builtin directly in HyperLogLog (#5718)",

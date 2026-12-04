@@ -2,9 +2,9 @@
   "title": "JasonLi314",
   "login": "JasonLi314",
   "avatar_url": "https://avatars.githubusercontent.com/u/47095666?v=4",
-  "score": 13,
+  "score": 14,
   "commit_count": 11,
-  "review_count": 2,
+  "review_count": 3,
   "repos": [
     "valkey-search"
   ],
@@ -99,6 +99,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aae4c47342",
+      "message": "Add run-search-benchmark-cluster-mode label (#1780)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1780",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/aae4c47342468f8845b7aa6967fab1aa2ed4f38a"
+    },
     {
       "sha": "8433b8fff1",
       "message": "docs: align 1.3.0 documentation and command JSON with the implementation (#1735)",

@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 377,
+  "score": 379,
   "commit_count": 113,
-  "review_count": 264,
+  "review_count": 266,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -920,6 +920,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "bddc3c7ac0",
+      "message": "perf(core): cluster single-node fast path from the caller's task (#7532)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7532",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bddc3c7ac088f45871499d7a01eac21a16906ac2"
+    },
     {
       "sha": "2fe450fc02",
       "message": "fix(python): offload GlideClient.create() off the event-loop thread (#7814)",

@@ -359,6 +359,14 @@
   ],
   "review_list": [
     {
+      "sha": "61e89bdabf",
+      "message": "Bump softprops/action-gh-release from 3.0.4 to 3.0.5",
+      "date": "2026-12-03",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/95",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/61e89bdabfb724b6aafa9b264b9914987634ef06"
+    },
+    {
       "sha": "7d0071ed8b",
       "message": "Bump deps/luajit from `3bfb8fa` to `b82d612`",
       "date": "2026-12-01",

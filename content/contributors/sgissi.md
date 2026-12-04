@@ -2,9 +2,9 @@
   "title": "sgissi",
   "login": "sgissi",
   "avatar_url": "https://avatars.githubusercontent.com/u/2590559?v=4",
-  "score": 5,
+  "score": 7,
   "commit_count": 2,
-  "review_count": 3,
+  "review_count": 5,
   "repos": [
     "valkey",
     "valkey-helm",
@@ -29,6 +29,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1739ac6483",
+      "message": "feat(valkey): pin the HAProxy image to 3.4.7-alpine (#319)",
+      "date": "2026-12-03",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/319",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/1739ac648393f3754e0a989228193564b6aa3045"
+    },
+    {
+      "sha": "a0bb5c1639",
+      "message": "updated docs for valkey-bundle (#367)",
+      "date": "2026-12-03",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/367",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/a0bb5c163985310e155b873bb38096e57327db31"
+    },
     {
       "sha": "a8e233e1c9",
       "message": "Add blog post: Valkey Helm chart 1.0.0 generally available (#752)",

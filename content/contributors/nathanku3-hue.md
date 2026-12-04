@@ -2,8 +2,8 @@
   "title": "nathanku3-hue",
   "login": "nathanku3-hue",
   "avatar_url": "https://avatars.githubusercontent.com/u/234354927?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-search"
@@ -16,6 +16,14 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1773",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/42b3714062fff3067ace86b7197baa7bd91972f4"
+    },
+    {
+      "sha": "854cf5ac9e",
+      "message": "fix(coordinator): apply metadata callbacks during AOF loading replay (#1774)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1774",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/854cf5ac9e44226385251823d277e4e769fb8068"
     },
     {
       "sha": "dd13197474",

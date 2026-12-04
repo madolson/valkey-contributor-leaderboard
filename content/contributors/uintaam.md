@@ -2,13 +2,85 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 36,
-  "commit_count": 36,
+  "score": 45,
+  "commit_count": 45,
   "review_count": 0,
   "repos": [
     "valkey-glide-php"
   ],
   "commit_list": [
+    {
+      "sha": "51d85cf4e3",
+      "message": "fix(php): send FtAggregateBuilder::params() floats in their exact form (#489)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/489",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/51d85cf4e38de2de22364019d60e8e5732d8bdc7"
+    },
+    {
+      "sha": "2440614517",
+      "message": "ci: stop installing the removed protobuf@3 formula on macOS (#502)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/502",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2440614517ec19d775458c96028e31a12e158a4d"
+    },
+    {
+      "sha": "3b51270dc8",
+      "message": "chore(php): zero-initialize FFI structs filled field by field (#496)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/496",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/3b51270dc8b474f1965d2c9e51744b82ada659c0"
+    },
+    {
+      "sha": "2e8ceea978",
+      "message": "test(php): check a non-zero PUBSUB NUMSUB count in cluster mode (#487)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/487",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2e8ceea97834d79cb68d0be060701770f6347927"
+    },
+    {
+      "sha": "a647b78907",
+      "message": "docs(php): list Ubuntu 24.04 instead of Ubuntu 20 as tested (#485)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/485",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a647b78907e72ed6080eab471f08bf8317185ac7"
+    },
+    {
+      "sha": "e738c5cf59",
+      "message": "fix(php): send JSON.NUMINCRBY/NUMMULTBY numbers in their exact form (#483)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/483",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e738c5cf59558d2998cb729fd8e7201c3d0d2ed2"
+    },
+    {
+      "sha": "2da4b274a9",
+      "message": "refactor(php): drop the NOSCRIPT rewrite in valkey_glide_set_last_error (#482)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/482",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2da4b274a90d98e15f77a82ea724dc4ed815ebd1"
+    },
+    {
+      "sha": "1aea8dc0b8",
+      "message": "ci: build the PIE test extension from the checked-out commit (#484)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/484",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/1aea8dc0b80e0324bcccd4991a3cef9d34dac65d"
+    },
+    {
+      "sha": "c3ee81a078",
+      "message": "feat(php): report persistent-client counters in getStatistics() (#477)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/477",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c3ee81a07857b360061e3fd0c3ed58fc2cc40224"
+    },
     {
       "sha": "d53fa931dd",
       "message": "fix(php): raise the default connection timeout to 2 seconds (#475)",

@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1054,
+  "score": 1055,
   "commit_count": 403,
-  "review_count": 651,
+  "review_count": 652,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -3240,6 +3240,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "864ec42c53",
+      "message": "Fix sentinel hello epoch test when run after other units (#5712)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5712",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/864ec42c532a65c0c816b4524add8bc6d12df834"
+    },
     {
       "sha": "3516dc9920",
       "message": "Fix integer precision loss in HINCRBY propagation (#5511)",

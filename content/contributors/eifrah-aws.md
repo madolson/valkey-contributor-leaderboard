@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 223,
-  "commit_count": 97,
+  "score": 224,
+  "commit_count": 98,
   "review_count": 126,
   "repos": [
     "valkey",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "73ef32179a",
+      "message": "Skip the pending channel reply defrag test in log-req-res mode (#5655)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5655",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/73ef32179a06c1b76fc5c9fa6c8834376e9055e6"
+    },
     {
       "sha": "5b4a77b88f",
       "message": "Avoid an O(N) re-scan per element in ZPOPMAX on listpack sorted sets (#5474)",

@@ -2,13 +2,21 @@
   "title": "Bloodraven21",
   "login": "Bloodraven21",
   "avatar_url": "https://avatars.githubusercontent.com/u/60031755?v=4",
-  "score": 33,
-  "commit_count": 11,
+  "score": 34,
+  "commit_count": 12,
   "review_count": 22,
   "repos": [
     "valkey-helm"
   ],
   "commit_list": [
+    {
+      "sha": "a0bb5c1639",
+      "message": "updated docs for valkey-bundle (#367)",
+      "date": "2026-12-03",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/367",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/a0bb5c163985310e155b873bb38096e57327db31"
+    },
     {
       "sha": "5a5538bc28",
       "message": "Merge pull request #331 from valkey-io/jdheyburn/resources-first-class-values",

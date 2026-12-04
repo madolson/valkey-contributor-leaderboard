@@ -2,8 +2,8 @@
   "title": "EvgeniyPatlan",
   "login": "EvgeniyPatlan",
   "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
-  "score": 15,
-  "commit_count": 10,
+  "score": 16,
+  "commit_count": 11,
   "review_count": 5,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "3ec264367d",
+      "message": "Add Alpine Linux (APK) packages with OpenRC support (#74)",
+      "date": "2026-12-03",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/74",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/3ec264367d9e07b4f6d54b6186fc98972e0d090f"
+    },
     {
       "sha": "06cded9e4f",
       "message": "Support system jemalloc with MALLOC=system-jemalloc (#4439)",

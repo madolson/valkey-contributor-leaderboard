@@ -2,9 +2,9 @@
   "title": "stockholmux",
   "login": "stockholmux",
   "avatar_url": "https://avatars.githubusercontent.com/u/1152927?v=4",
-  "score": 174,
+  "score": 175,
   "commit_count": 23,
-  "review_count": 151,
+  "review_count": 152,
   "repos": [
     "valkey",
     "valkey-container",
@@ -200,6 +200,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f709faf0af",
+      "message": "Update Valkey 9.2 blog publication date (#816)",
+      "date": "2026-12-03",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/f709faf0af7b90d48b51a353ff273721123d73ef"
+    },
     {
       "sha": "9821e81fd9",
       "message": "Add blog post: Valkey 9.2: Fewer Reasons to Reach for Lua (#659)",

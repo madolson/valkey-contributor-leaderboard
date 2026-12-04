@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 587,
-  "commit_count": 183,
-  "review_count": 404,
+  "score": 592,
+  "commit_count": 186,
+  "review_count": 406,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "bf03c7f225",
+      "message": "fix(go): return OK from FunctionKill and fix the flaky function kill tests (#7949)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7949",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bf03c7f225558c959252ebc46115c673f0ded636"
+    },
+    {
+      "sha": "ce26538c19",
+      "message": "test(core): avoid duplicate test ports and retry pool server bind collisions (#7931)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7931",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ce26538c1958ae92e2a48f92723f2fc312bbc3b7"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
     {
       "sha": "d6f6efd886",
       "message": "feat(rust): info_with_partial_results for the cluster client (#7752)",
@@ -1481,6 +1505,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "07bc1ff67b",
+      "message": "test: add `Assert.Equal` overloads for `ValkeyResult` (#679)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/679",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/07bc1ff67b162b3d9a286e1ae57bf80a0953d88b"
+    },
+    {
+      "sha": "72732dc43f",
+      "message": "chore(deps): bump valkey-glide to v2.7.0-rc1 (#467)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/467",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/72732dc43f2a61f0145045219618b8a4fb027778"
+    },
     {
       "sha": "caa8cb14a0",
       "message": "ci(glide-rdma): add EFA hardware test for RDMA (#7741)",

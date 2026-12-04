@@ -2,9 +2,9 @@
   "title": "prateek-kumar-improving",
   "login": "prateek-kumar-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
-  "score": 531,
+  "score": 532,
   "commit_count": 171,
-  "review_count": 360,
+  "review_count": 361,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -1383,6 +1383,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "74c6d00f70",
+      "message": "docs: remove the experimental label from compression (#499)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/499",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/74c6d00f70ed591d872d6f697b77324596d306f1"
+    },
     {
       "sha": "3008d84ee5",
       "message": "docs: PHP cluster PHPRedis-style auth and timeout (#399)",

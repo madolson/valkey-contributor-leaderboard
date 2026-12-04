@@ -2,9 +2,9 @@
   "title": "VoletiRam",
   "login": "VoletiRam",
   "avatar_url": "https://avatars.githubusercontent.com/u/90425341?v=4",
-  "score": 66,
+  "score": 67,
   "commit_count": 25,
-  "review_count": 41,
+  "review_count": 42,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -215,6 +215,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aae4c47342",
+      "message": "Add run-search-benchmark-cluster-mode label (#1780)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1780",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/aae4c47342468f8845b7aa6967fab1aa2ed4f38a"
+    },
     {
       "sha": "99aa23923f",
       "message": "Clean cluster config files only after nodes have exited (#102)",

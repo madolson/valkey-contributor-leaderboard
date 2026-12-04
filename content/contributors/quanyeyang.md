@@ -2,9 +2,9 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 25,
+  "score": 26,
   "commit_count": 19,
-  "review_count": 6,
+  "review_count": 7,
   "repos": [
     "libvalkey",
     "valkey"
@@ -164,6 +164,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "864ec42c53",
+      "message": "Fix sentinel hello epoch test when run after other units (#5712)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5712",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/864ec42c532a65c0c816b4524add8bc6d12df834"
+    },
     {
       "sha": "0be4771957",
       "message": "Skip unblocked clients in processPendingCommandAndInputBuffer (#5438)",

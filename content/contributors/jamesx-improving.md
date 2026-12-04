@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 478,
+  "score": 494,
   "commit_count": 88,
-  "review_count": 390,
+  "review_count": 406,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -726,6 +726,134 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
+    {
+      "sha": "ce26538c19",
+      "message": "test(core): avoid duplicate test ports and retry pool server bind collisions (#7931)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7931",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ce26538c1958ae92e2a48f92723f2fc312bbc3b7"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "7b8cb755df",
+      "message": "chore: remove local module-CI scripts (#7959)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7959",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b8cb755dfc8cf680c06e6e5de18eb2dd6a595b2"
+    },
+    {
+      "sha": "bddc3c7ac0",
+      "message": "perf(core): cluster single-node fast path from the caller's task (#7532)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7532",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bddc3c7ac088f45871499d7a01eac21a16906ac2"
+    },
+    {
+      "sha": "7aff6251c5",
+      "message": "docs: explain standalone read-only mode (#401)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/401",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7aff6251c5caf60215e0a4fc640f249396f38b0f"
+    },
+    {
+      "sha": "7e7eed2622",
+      "message": "docs: clarify multi-key atomicity with caching and clusters (#404)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/404",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7e7eed262284a6b23d10fb77c659b62f0d75aecc"
+    },
+    {
+      "sha": "2440614517",
+      "message": "ci: stop installing the removed protobuf@3 formula on macOS (#502)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/502",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2440614517ec19d775458c96028e31a12e158a4d"
+    },
+    {
+      "sha": "3b51270dc8",
+      "message": "chore(php): zero-initialize FFI structs filled field by field (#496)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/496",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/3b51270dc8b474f1965d2c9e51744b82ada659c0"
+    },
+    {
+      "sha": "2e8ceea978",
+      "message": "test(php): check a non-zero PUBSUB NUMSUB count in cluster mode (#487)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/487",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2e8ceea97834d79cb68d0be060701770f6347927"
+    },
+    {
+      "sha": "a647b78907",
+      "message": "docs(php): list Ubuntu 24.04 instead of Ubuntu 20 as tested (#485)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/485",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a647b78907e72ed6080eab471f08bf8317185ac7"
+    },
+    {
+      "sha": "e738c5cf59",
+      "message": "fix(php): send JSON.NUMINCRBY/NUMMULTBY numbers in their exact form (#483)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/483",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e738c5cf59558d2998cb729fd8e7201c3d0d2ed2"
+    },
+    {
+      "sha": "2da4b274a9",
+      "message": "refactor(php): drop the NOSCRIPT rewrite in valkey_glide_set_last_error (#482)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/482",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2da4b274a90d98e15f77a82ea724dc4ed815ebd1"
+    },
+    {
+      "sha": "1aea8dc0b8",
+      "message": "ci: build the PIE test extension from the checked-out commit (#484)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/484",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/1aea8dc0b80e0324bcccd4991a3cef9d34dac65d"
+    },
+    {
+      "sha": "c3ee81a078",
+      "message": "feat(php): report persistent-client counters in getStatistics() (#477)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/477",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c3ee81a07857b360061e3fd0c3ed58fc2cc40224"
+    },
+    {
+      "sha": "72732dc43f",
+      "message": "chore(deps): bump valkey-glide to v2.7.0-rc1 (#467)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/467",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/72732dc43f2a61f0145045219618b8a4fb027778"
     },
     {
       "sha": "d53fa931dd",

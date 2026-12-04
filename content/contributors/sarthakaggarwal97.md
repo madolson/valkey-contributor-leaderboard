@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 495,
-  "commit_count": 143,
-  "review_count": 352,
+  "score": 503,
+  "commit_count": 149,
+  "review_count": 354,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -19,6 +19,54 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "05a46f48a2",
+      "message": "Pick up a labelled issue within five minutes (#182)",
+      "date": "2026-12-04",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/182",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/05a46f48a2a4c5e74fee1ba82b3f942e040332d5"
+    },
+    {
+      "sha": "cfeb0907e0",
+      "message": "Fix a CI job from the step that failed, not only from a failing test (#181)",
+      "date": "2026-12-04",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/181",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/cfeb0907e00105cd7882f854f873b8e7ca24a5bb"
+    },
+    {
+      "sha": "02c3eebc73",
+      "message": "Make killAppendOnlyChild wait only for the AOF rewrite child (#5529)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5529",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/02c3eebc73642e6a4b1705d8a4d9933a31cae9e1"
+    },
+    {
+      "sha": "fcde72011e",
+      "message": "Address review comments on every PR the bot opens, one way (#178)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/178",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/fcde72011e38cb52562aad3d6d38b5c52a8d4dfb"
+    },
+    {
+      "sha": "12bc0f717d",
+      "message": "CI fix: look after the pull request a labelled issue's change opened (#176)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/176",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/12bc0f717dc9581126d9cbceacc4400c1f43ed46"
+    },
+    {
+      "sha": "8488d88f9e",
+      "message": "CI fix: make the change a labelled issue asks for (#175)",
+      "date": "2026-12-03",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/175",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/8488d88f9e129be7e29621a8963d6577bf431f07"
+    },
     {
       "sha": "a70089582f",
       "message": "Sign off every commit the agent makes as valkeyrie-ops (#180)",
@@ -1165,6 +1213,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "73ef32179a",
+      "message": "Skip the pending channel reply defrag test in log-req-res mode (#5655)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5655",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/73ef32179a06c1b76fc5c9fa6c8834376e9055e6"
+    },
+    {
+      "sha": "be7a2d4f2b",
+      "message": "Fix AOF timestamp formatting on 32-bit builds (#5715)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5715",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/be7a2d4f2bd12ea51c7904c9421fd51b01f62c5e"
+    },
     {
       "sha": "5e4d163312",
       "message": "Wait for the fork child before killing it in rdbloadsave test (#5440)",

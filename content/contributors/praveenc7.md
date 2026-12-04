@@ -2,14 +2,22 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 11,
-  "commit_count": 11,
+  "score": 12,
+  "commit_count": 12,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "228848a855",
+      "message": "docs: issue the mTLS quick-start certificate for the name the operator verifies (#772)",
+      "date": "2026-12-03",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/772",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/228848a8553b84dedc07feafb715c1c0e6cecd1d"
+    },
     {
       "sha": "264923c44c",
       "message": "feat: keep an unreachable primary's slots and report NodesUnreachable (#689)",

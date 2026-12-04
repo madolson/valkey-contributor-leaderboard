@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 442,
-  "commit_count": 248,
-  "review_count": 194,
+  "score": 445,
+  "commit_count": 249,
+  "review_count": 196,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "07bc1ff67b",
+      "message": "test: add `Assert.Equal` overloads for `ValkeyResult` (#679)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/679",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/07bc1ff67b162b3d9a286e1ae57bf80a0953d88b"
+    },
     {
       "sha": "08c1b05d8c",
       "message": "feat(ruby): add DELEX command support (#451)",
@@ -2008,6 +2016,22 @@
       "repo": "valkey-glide-csharp",
       "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/691",
       "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b183aa418c135514660700edc37373ea7f3b9ffa"
+    },
+    {
+      "sha": "09f4045bfb",
+      "message": "feat(config): add UseSearchCoordinator connection option (#684)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/684",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/09f4045bfbbd4efc8cd5778cd40ba2341818ea53"
+    },
+    {
+      "sha": "09f4045bfb",
+      "message": "feat(config): add UseSearchCoordinator connection option (#684)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/684",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/09f4045bfbbd4efc8cd5778cd40ba2341818ea53"
     },
     {
       "sha": "0e7b9cd68c",

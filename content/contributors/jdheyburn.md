@@ -2,8 +2,8 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 265,
-  "commit_count": 94,
+  "score": 266,
+  "commit_count": 95,
   "review_count": 171,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "b3909ad449",
+      "message": "refactor: give \"live\" one meaning in the operator code and docs (#736)",
+      "date": "2026-12-03",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/736",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b3909ad449056fb8161a2d1af3d29a656a6b578b"
+    },
     {
       "sha": "f9959bf34c",
       "message": "fix: keep an excess shard while its nodes hold slots, by Valkey node ID (#690)",

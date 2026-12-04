@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1148,
+  "score": 1152,
   "commit_count": 319,
-  "review_count": 829,
+  "review_count": 833,
   "repos": [
     ".github",
     "assets",
@@ -2577,6 +2577,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "73dd977086",
+      "message": "Fix slot-stats.tcl aborting when a test is skipped, and close leaked clients (#5371)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5371",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/73dd97708689dcf1c6f200998ff73c10a275ea22"
+    },
+    {
+      "sha": "9beb2ff343",
+      "message": "Fix the valkey-cli JSON escape test so it checks backslash and quote escaping (#5362)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5362",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9beb2ff3436cd0f35a3a809ad6768a7400602dd4"
+    },
+    {
+      "sha": "152c53f53a",
+      "message": "Raise cluster-node-timeout in many-slot-migration test to survive CI stalls (#5528)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5528",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/152c53f53a9115ffb37c3501629545f743b6b832"
+    },
+    {
+      "sha": "c7553eaa8b",
+      "message": "Fix flaky \"SHUTDOWN will abort if rdb save failed on signal\" test (#5505)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5505",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c7553eaa8bf8430c088dc8807c3812292b0ba10a"
+    },
     {
       "sha": "e31eb85a2b",
       "message": "Don't let a retried election demote a primary others see as up (#5446)",

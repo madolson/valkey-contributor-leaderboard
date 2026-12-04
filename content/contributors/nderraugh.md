@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 144,
+  "score": 148,
   "commit_count": 45,
-  "review_count": 99,
+  "review_count": 103,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -382,6 +382,38 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "ce26538c19",
+      "message": "test(core): avoid duplicate test ports and retry pool server bind collisions (#7931)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7931",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ce26538c1958ae92e2a48f92723f2fc312bbc3b7"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "f6bb2b4975",
+      "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7948",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6bb2b497592b297396e4ff089264c0382dae0cb"
+    },
+    {
+      "sha": "07bc1ff67b",
+      "message": "test: add `Assert.Equal` overloads for `ValkeyResult` (#679)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/679",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/07bc1ff67b162b3d9a286e1ae57bf80a0953d88b"
     },
     {
       "sha": "2fe450fc02",

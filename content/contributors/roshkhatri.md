@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 489,
-  "commit_count": 177,
-  "review_count": 312,
+  "score": 491,
+  "commit_count": 178,
+  "review_count": 313,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -21,6 +21,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "050232bd87",
+      "message": "Date the tiering commit dropdown by commit time (#108)",
+      "date": "2026-12-03",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/108",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/050232bd87d2fb57d86a587e579c99f332eea3ea"
+    },
     {
       "sha": "8311b7170a",
       "message": "Grant Viewer role view access to synced dashboards (#103)",
@@ -1439,6 +1447,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3ec264367d",
+      "message": "Add Alpine Linux (APK) packages with OpenRC support (#74)",
+      "date": "2026-12-03",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/74",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/3ec264367d9e07b4f6d54b6186fc98972e0d090f"
+    },
     {
       "sha": "a70089582f",
       "message": "Sign off every commit the agent makes as valkeyrie-ops (#180)",

@@ -2,9 +2,9 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 337,
+  "score": 341,
   "commit_count": 103,
-  "review_count": 234,
+  "review_count": 238,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -887,6 +887,38 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
+    {
+      "sha": "7b8cb755df",
+      "message": "chore: remove local module-CI scripts (#7959)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7959",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b8cb755dfc8cf680c06e6e5de18eb2dd6a595b2"
+    },
+    {
+      "sha": "09f4045bfb",
+      "message": "feat(config): add UseSearchCoordinator connection option (#684)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/684",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/09f4045bfbbd4efc8cd5778cd40ba2341818ea53"
+    },
+    {
+      "sha": "02fc4e95da",
+      "message": "feat(csharp): valkey-search 1.3 support (#620)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/620",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/02fc4e95da40cf2e1c8bb2a7cc80abbcf386579c"
+    },
+    {
+      "sha": "51d85cf4e3",
+      "message": "fix(php): send FtAggregateBuilder::params() floats in their exact form (#489)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/489",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/51d85cf4e38de2de22364019d60e8e5732d8bdc7"
     },
     {
       "sha": "c8c482d5c0",

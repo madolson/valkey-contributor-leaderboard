@@ -2,13 +2,21 @@
   "title": "VardhamanViroje",
   "login": "VardhamanViroje",
   "avatar_url": "https://avatars.githubusercontent.com/u/332303478?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "684db6f4e8",
+      "message": "Feature/memorystore command compatibility (#239)",
+      "date": "2026-12-04",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/239",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/684db6f4e8fde13173fd91b0ad6393582e0407f4"
+    },
     {
       "sha": "93303d1b00",
       "message": "feat(valkeygcp): support other IAM identities, ACL usernames and IAM error backoff (#219)",

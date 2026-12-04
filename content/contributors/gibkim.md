@@ -2,13 +2,30 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
-    "valkey-glide"
+    "valkey-glide",
+    "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "7aff6251c5",
+      "message": "docs: explain standalone read-only mode (#401)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/401",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7aff6251c5caf60215e0a4fc640f249396f38b0f"
+    },
+    {
+      "sha": "7e7eed2622",
+      "message": "docs: clarify multi-key atomicity with caching and clusters (#404)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/404",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7e7eed262284a6b23d10fb77c659b62f0d75aecc"
+    },
     {
       "sha": "62f02fc152",
       "message": "fix(core): respect command option boundaries in reply conversion (#7748)",

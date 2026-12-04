@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 420,
-  "commit_count": 167,
-  "review_count": 253,
+  "score": 423,
+  "commit_count": 169,
+  "review_count": 254,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -23,6 +23,22 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/462",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/098f4a1ebed6a4b5d49eab5c9ad6ac5b78eeb011"
+    },
+    {
+      "sha": "74c6d00f70",
+      "message": "docs: remove the experimental label from compression (#499)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/499",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/74c6d00f70ed591d872d6f697b77324596d306f1"
+    },
+    {
+      "sha": "72732dc43f",
+      "message": "chore(deps): bump valkey-glide to v2.7.0-rc1 (#467)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/467",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/72732dc43f2a61f0145045219618b8a4fb027778"
     },
     {
       "sha": "3008d84ee5",
@@ -1385,6 +1401,14 @@
       "repo": "valkey-glide-ruby",
       "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/460",
       "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/3a47c71c8d673604580cff9a407ff4614504a30b"
+    },
+    {
+      "sha": "7e7eed2622",
+      "message": "docs: clarify multi-key atomicity with caching and clusters (#404)",
+      "date": "2026-12-03",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/404",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7e7eed262284a6b23d10fb77c659b62f0d75aecc"
     },
     {
       "sha": "e1f154a237",

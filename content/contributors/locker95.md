@@ -2,13 +2,21 @@
   "title": "locker95",
   "login": "locker95",
   "avatar_url": "https://avatars.githubusercontent.com/u/51218137?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "864ec42c53",
+      "message": "Fix sentinel hello epoch test when run after other units (#5712)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5712",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/864ec42c532a65c0c816b4524add8bc6d12df834"
+    },
     {
       "sha": "c2ed7cb9f2",
       "message": "Accept RDB_OPCODE_UPDATE in valkey-check-rdb (#5617)",

@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 346,
+  "score": 348,
   "commit_count": 148,
-  "review_count": 198,
+  "review_count": 200,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1199,6 +1199,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "228848a855",
+      "message": "docs: issue the mTLS quick-start certificate for the name the operator verifies (#772)",
+      "date": "2026-12-03",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/772",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/228848a8553b84dedc07feafb715c1c0e6cecd1d"
+    },
+    {
+      "sha": "b3909ad449",
+      "message": "refactor: give \"live\" one meaning in the operator code and docs (#736)",
+      "date": "2026-12-03",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/736",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/b3909ad449056fb8161a2d1af3d29a656a6b578b"
+    },
     {
       "sha": "f8f2de309a",
       "message": "chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 (#755)",

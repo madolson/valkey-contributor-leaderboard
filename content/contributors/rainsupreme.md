@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 231,
+  "score": 232,
   "commit_count": 52,
-  "review_count": 179,
+  "review_count": 180,
   "repos": [
     "valkey",
     "valkey-container",
@@ -432,6 +432,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "02c3eebc73",
+      "message": "Make killAppendOnlyChild wait only for the AOF rewrite child (#5529)",
+      "date": "2026-12-03",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5529",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/02c3eebc73642e6a4b1705d8a4d9933a31cae9e1"
+    },
     {
       "sha": "ac4130d401",
       "message": "Keep an IFEQ/IFNE value spelled GET when propagating SET GET (#5090)",

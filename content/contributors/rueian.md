@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 84,
+  "score": 88,
   "commit_count": 9,
-  "review_count": 75,
+  "review_count": 79,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "684db6f4e8",
+      "message": "Feature/memorystore command compatibility (#239)",
+      "date": "2026-12-04",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/239",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/684db6f4e8fde13173fd91b0ad6393582e0407f4"
+    },
+    {
+      "sha": "684db6f4e8",
+      "message": "Feature/memorystore command compatibility (#239)",
+      "date": "2026-12-04",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/239",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/684db6f4e8fde13173fd91b0ad6393582e0407f4"
+    },
+    {
+      "sha": "ef5c84be86",
+      "message": "chore(deps): bump the go_modules group across 2 directories with 1 update (#238)",
+      "date": "2026-12-03",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/238",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/ef5c84be8641380991fa4ee672d8b8eb8c9a1d57"
+    },
+    {
+      "sha": "9690ecc478",
+      "message": "feat(valkeyotelgcp): send valkey-go telemetry to Cloud Monitoring and Cloud Trace (#225)",
+      "date": "2026-12-03",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/9690ecc4787b99a448eba970033d8129ed8e91eb"
+    },
+    {
+      "sha": "18e6b7b562",
+      "message": "fix(valkeycompat): unwatch keys when the Watch callback returns (#212)",
+      "date": "2026-12-03",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/212",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/18e6b7b562ee349813399b977aa5d64bb2dd222d"
+    },
     {
       "sha": "93303d1b00",
       "message": "feat(valkeygcp): support other IAM identities, ACL usernames and IAM error backoff (#219)",

@@ -2,8 +2,8 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 48,
-  "commit_count": 24,
+  "score": 51,
+  "commit_count": 27,
   "review_count": 24,
   "repos": [
     "valkey",
@@ -11,6 +11,30 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "96eb04489d",
+      "message": "Sismember nit fix (#580)",
+      "date": "2026-12-03",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/580",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/96eb04489dd1083fcd885159923ced5dfb4edb1d"
+    },
+    {
+      "sha": "7e315e9bca",
+      "message": "Document SISMEMBER XX option for Valkey 9.2 (#574)",
+      "date": "2026-12-03",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/574",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/7e315e9bcac4d4fa2b06293a1ed3b5e4f2eca94f"
+    },
+    {
+      "sha": "f709faf0af",
+      "message": "Update Valkey 9.2 blog publication date (#816)",
+      "date": "2026-12-03",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/f709faf0af7b90d48b51a353ff273721123d73ef"
+    },
     {
       "sha": "9821e81fd9",
       "message": "Add blog post: Valkey 9.2: Fewer Reasons to Reach for Lua (#659)",

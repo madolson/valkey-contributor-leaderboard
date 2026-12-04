@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 386,
-  "commit_count": 112,
-  "review_count": 274,
+  "score": 388,
+  "commit_count": 113,
+  "review_count": 275,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "8fe95df384",
+      "message": "Fix uninitialized reads and broken tests found by valgrind (#1793)",
+      "date": "2026-12-04",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1793",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/8fe95df384e329ccba6ce43b6a3665e4ea9b5ba6"
+    },
     {
       "sha": "111615004f",
       "message": "Initialize FT._DEBUG SHOW_INFO metadata flag (#1787)",
@@ -918,6 +926,14 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1773",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/42b3714062fff3067ace86b7197baa7bd91972f4"
+    },
+    {
+      "sha": "854cf5ac9e",
+      "message": "fix(coordinator): apply metadata callbacks during AOF loading replay (#1774)",
+      "date": "2026-12-03",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1774",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/854cf5ac9e44226385251823d277e4e769fb8068"
     },
     {
       "sha": "6597ebbc22",

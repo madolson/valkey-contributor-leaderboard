@@ -2,8 +2,8 @@
   "title": "adam-fowler",
   "login": "adam-fowler",
   "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
-  "score": 186,
-  "commit_count": 143,
+  "score": 187,
+  "commit_count": 144,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-swift"
   ],
   "commit_list": [
+    {
+      "sha": "c1163576bd",
+      "message": "Make ValkeySentinelClient.getSentinelClients cancellable (#421)",
+      "date": "2026-12-03",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/421",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/c1163576bda6a084f3687cdbc95b8da61d7b4e6e"
+    },
     {
       "sha": "45febc0c1a",
       "message": "Cache sentinel that successfully returned nodes first (#413)",
