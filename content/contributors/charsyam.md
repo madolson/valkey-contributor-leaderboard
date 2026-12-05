@@ -2,9 +2,9 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 22,
+  "score": 23,
   "commit_count": 15,
-  "review_count": 7,
+  "review_count": 8,
   "repos": [
     "valkey"
   ],
@@ -131,6 +131,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "15de98769d",
+      "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4962",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/15de98769d64830f5559fb747434581085424f53"
+    },
     {
       "sha": "c0e9bcc3e9",
       "message": "Fix AOF/slot-migration dropping deleted stream PEL entries (#4973)",

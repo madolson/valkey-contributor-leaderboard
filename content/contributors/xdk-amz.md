@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 46,
-  "commit_count": 8,
-  "review_count": 38,
+  "score": 48,
+  "commit_count": 9,
+  "review_count": 39,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -13,6 +13,14 @@
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "aca3618871",
+      "message": "Add set command scenarios with server-side throughput (#101)",
+      "date": "2026-12-04",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/101",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/aca36188713e199076782fdded3163655a041bc9"
+    },
     {
       "sha": "d82b1b6b8a",
       "message": "Fix five pages that differ from the server source (#572)",
@@ -94,6 +102,14 @@
       "repo": "valkey-ci-agent",
       "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/181",
       "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/cfeb0907e00105cd7882f854f873b8e7ca24a5bb"
+    },
+    {
+      "sha": "a4064a4147",
+      "message": "Deflake \"evict clients in right order (large to small)\" (#5664)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5664",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a4064a4147ab7a2b6a8f44ef7424b60434f5940e"
     },
     {
       "sha": "73dd977086",

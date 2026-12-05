@@ -2,14 +2,23 @@
   "title": "yangbodong22011",
   "login": "yangbodong22011",
   "avatar_url": "https://avatars.githubusercontent.com/u/13137470?v=4",
-  "score": 10,
-  "commit_count": 9,
+  "score": 11,
+  "commit_count": 10,
   "review_count": 1,
   "repos": [
     "valkey",
+    "valkey-doc",
     "valkey-java"
   ],
   "commit_list": [
+    {
+      "sha": "91ec650a28",
+      "message": "Document Path Hash for Valkey 9.2 (#538)",
+      "date": "2026-12-04",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/538",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/91ec650a281ca112f6272eba546ce1feb9422c49"
+    },
     {
       "sha": "b3b5ab983f",
       "message": "Feature pathhash prefixes (#5070)",

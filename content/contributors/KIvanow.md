@@ -2,9 +2,9 @@
   "title": "KIvanow",
   "login": "KIvanow",
   "avatar_url": "https://avatars.githubusercontent.com/u/541999?v=4",
-  "score": 20,
+  "score": 21,
   "commit_count": 14,
-  "review_count": 6,
+  "review_count": 7,
   "repos": [
     "planet",
     "valkey",
@@ -128,6 +128,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b325fa75ad",
+      "message": "Keep accepting legacy negative stream IDs from AOF and primaries (#5059)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5059",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b325fa75adb3c80dd4c70ce585ba6d3ed59943e1"
+    },
     {
       "sha": "7220c38f90",
       "message": "Feature pathhash pathdel (#5067)",

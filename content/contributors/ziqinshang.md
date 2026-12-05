@@ -2,14 +2,22 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 1,
+  "score": 2,
   "commit_count": 0,
-  "review_count": 1,
+  "review_count": 2,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "296f93d0eb",
+      "message": "test(core): fix flaky test_server_assisted_nil_invalidation_flushes_cache (#7906)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7906",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/296f93d0ebfc20525ba4392dc8b16462ef3a3377"
+    },
     {
       "sha": "bf03c7f225",
       "message": "fix(go): return OK from FunctionKill and fix the flaky function kill tests (#7949)",

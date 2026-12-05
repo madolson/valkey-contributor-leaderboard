@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1055,
-  "commit_count": 403,
+  "score": 1056,
+  "commit_count": 404,
   "review_count": 652,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "1f763fc86d",
+      "message": "Add NOTICE log for CLUSTER REPLICATE user requests (#5745)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5745",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1f763fc86db630b51995086c6f73d6c719c13df6"
+    },
     {
       "sha": "4b41ec7fd6",
       "message": "Fix stale config name in forkless BGSAVE snapshot test (#5705)",

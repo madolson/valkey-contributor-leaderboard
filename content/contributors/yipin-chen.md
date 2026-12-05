@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1008,
+  "score": 1013,
   "commit_count": 45,
-  "review_count": 963,
+  "review_count": 968,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0b2d026b76",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#701)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/701",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0b2d026b7686831e77e675ea6e95f472b91bcaae"
+    },
+    {
+      "sha": "04a2874435",
+      "message": "docs: correct compression docs and note incompatible commands (#688)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/688",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/04a2874435501a2db9a67f77fae5e71f8d41e63f"
+    },
+    {
+      "sha": "1d792e6c0c",
+      "message": "ci: fix flaky tests, fix PHP setup and Composer on macOS, add nightly Packagist version input (#511)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/511",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/1d792e6c0c08ecc6ea71e2bf0e62e1e9942f7892"
+    },
+    {
+      "sha": "30b4786a5e",
+      "message": "test(ruby): make test_wait independent of replica count (#458)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/458",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/30b4786a5e7b02f598f7fac0fd6c149728e663db"
+    },
+    {
+      "sha": "1376320952",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#466)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/466",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/13763209527400235bc3fd4dfc8458c63f5d3f81"
+    },
     {
       "sha": "3a47c71c8d",
       "message": "refactor(search): remove RediSearch-only search options (#460)",

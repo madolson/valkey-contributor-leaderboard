@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 592,
-  "commit_count": 186,
-  "review_count": 406,
+  "score": 599,
+  "commit_count": 189,
+  "review_count": 410,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "296f93d0eb",
+      "message": "test(core): fix flaky test_server_assisted_nil_invalidation_flushes_cache (#7906)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7906",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/296f93d0ebfc20525ba4392dc8b16462ef3a3377"
+    },
+    {
+      "sha": "aef0a74cd2",
+      "message": "chore(deps): bump valkey-glide to bf03c7f22 (#508)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/508",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/aef0a74cd28c8ab5070abf983aba044200485aea"
+    },
+    {
+      "sha": "30b4786a5e",
+      "message": "test(ruby): make test_wait independent of replica count (#458)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/458",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/30b4786a5e7b02f598f7fac0fd6c149728e663db"
+    },
     {
       "sha": "bf03c7f225",
       "message": "fix(go): return OK from FunctionKill and fix the flaky function kill tests (#7949)",
@@ -1505,6 +1529,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d7db66cdc1",
+      "message": "perf(python): reduce memory overhead of Trio futures (#7823)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7823",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d7db66cdc1e7c7ddcc7122f1407a857d761e35fb"
+    },
+    {
+      "sha": "2adc528492",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#510)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/510",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2adc528492ab2109246bb962c812d21fd85be481"
+    },
+    {
+      "sha": "ee433840c8",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#7998)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7998",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ee433840c8ba39411f7c5ca98158fb20a1017065"
+    },
+    {
+      "sha": "1376320952",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#466)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/466",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/13763209527400235bc3fd4dfc8458c63f5d3f81"
+    },
     {
       "sha": "07bc1ff67b",
       "message": "test: add `Assert.Equal` overloads for `ValkeyResult` (#679)",

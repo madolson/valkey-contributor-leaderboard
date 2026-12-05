@@ -2,10 +2,11 @@
   "title": "alexey-temnikov",
   "login": "alexey-temnikov",
   "avatar_url": "https://avatars.githubusercontent.com/u/7035336?v=4",
-  "score": 37,
-  "commit_count": 16,
+  "score": 38,
+  "commit_count": 17,
   "review_count": 21,
   "repos": [
+    "spring-data-valkey",
     "valkey-admin",
     "valkey-developer-resources",
     "valkey-doc",
@@ -16,6 +17,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "4ba0d993a0",
+      "message": "Support ValkeyStaticMasterReplicaConfiguration with Valkey GLIDE (#122)",
+      "date": "2026-12-04",
+      "repo": "spring-data-valkey",
+      "pr_url": "https://github.com/valkey-io/spring-data-valkey/pull/122",
+      "commit_url": "https://github.com/valkey-io/spring-data-valkey/commit/4ba0d993a063a194ca1ce05960a77e2305b0919b"
+    },
     {
       "sha": "859e328468",
       "message": "test(cursor): Fix race in DestructionObeysBackgroundCleanupSetting (#1511)",

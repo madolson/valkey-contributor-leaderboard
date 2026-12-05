@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 503,
-  "commit_count": 149,
-  "review_count": 354,
+  "score": 506,
+  "commit_count": 150,
+  "review_count": 356,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -34,6 +34,14 @@
       "repo": "valkey-ci-agent",
       "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/181",
       "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/cfeb0907e00105cd7882f854f873b8e7ca24a5bb"
+    },
+    {
+      "sha": "7d9c94ba8f",
+      "message": "Reorder Dockerfile to make layers cache friendly(#188)",
+      "date": "2026-12-04",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/188",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/7d9c94ba8f16a456fa8b614343926065259d7f45"
     },
     {
       "sha": "02c3eebc73",
@@ -1213,6 +1221,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "def339eb4e",
+      "message": "Deflake the export client buffer tests in cluster-migrateslots.tcl (#5753)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5753",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/def339eb4ea1c95560f9791575f862691d067735"
+    },
+    {
+      "sha": "1f763fc86d",
+      "message": "Add NOTICE log for CLUSTER REPLICATE user requests (#5745)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5745",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1f763fc86db630b51995086c6f73d6c719c13df6"
+    },
     {
       "sha": "73ef32179a",
       "message": "Skip the pending channel reply defrag test in log-req-res mode (#5655)",

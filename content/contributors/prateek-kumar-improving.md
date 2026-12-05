@@ -2,9 +2,9 @@
   "title": "prateek-kumar-improving",
   "login": "prateek-kumar-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/178204713?v=4",
-  "score": 532,
+  "score": 533,
   "commit_count": 171,
-  "review_count": 361,
+  "review_count": 362,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -1383,6 +1383,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "296f93d0eb",
+      "message": "test(core): fix flaky test_server_assisted_nil_invalidation_flushes_cache (#7906)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7906",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/296f93d0ebfc20525ba4392dc8b16462ef3a3377"
+    },
     {
       "sha": "74c6d00f70",
       "message": "docs: remove the experimental label from compression (#499)",

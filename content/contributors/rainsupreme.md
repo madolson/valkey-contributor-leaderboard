@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 232,
+  "score": 237,
   "commit_count": 52,
-  "review_count": 180,
+  "review_count": 185,
   "repos": [
     "valkey",
     "valkey-container",
@@ -432,6 +432,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a808a77aa1",
+      "message": "Use batched hashtable lookup for hash TTL queries, GEOPOS and GEOHASH (#4638)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4638",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a808a77aa16305a17a50cce3dcdfa952abb7d8c9"
+    },
+    {
+      "sha": "a808a77aa1",
+      "message": "Use batched hashtable lookup for hash TTL queries, GEOPOS and GEOHASH (#4638)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4638",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a808a77aa16305a17a50cce3dcdfa952abb7d8c9"
+    },
+    {
+      "sha": "b32e91ebac",
+      "message": "Don't finalize a full sync that was cancelled while loading from disk (#5144)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5144",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b32e91ebac6da6f2ba87f1388afab840a33bde9c"
+    },
+    {
+      "sha": "dbabefa108",
+      "message": "Wait synchronously when a write inside EXEC hits an unforeseen key (#5113)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5113",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dbabefa1083e4683c0bfb8b26ed10905c20026ad"
+    },
+    {
+      "sha": "65b56fb71e",
+      "message": "Pin forkless save paths to the dir the save started in (#5106)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5106",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/65b56fb71ec36e5426d477ac33dd8d1f9b7d0f23"
+    },
     {
       "sha": "02c3eebc73",
       "message": "Make killAppendOnlyChild wait only for the AOF rewrite child (#5529)",

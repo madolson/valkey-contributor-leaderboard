@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 28,
-  "commit_count": 27,
+  "score": 29,
+  "commit_count": 28,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "7c23336890",
+      "message": "fix: wait for confirmed peers before assigning slots and merge split partitions (#747)",
+      "date": "2026-12-04",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/747",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/7c23336890bc927dbc89c23c7f12649eac8e0d3b"
+    },
     {
       "sha": "b1afc34226",
       "message": "feat: fail each shard back to its node-index 0 member (#617)",

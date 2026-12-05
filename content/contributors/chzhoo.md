@@ -2,13 +2,21 @@
   "title": "chzhoo",
   "login": "chzhoo",
   "avatar_url": "https://avatars.githubusercontent.com/u/198573582?v=4",
-  "score": 10,
-  "commit_count": 10,
+  "score": 11,
+  "commit_count": 11,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "a808a77aa1",
+      "message": "Use batched hashtable lookup for hash TTL queries, GEOPOS and GEOHASH (#4638)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4638",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a808a77aa16305a17a50cce3dcdfa952abb7d8c9"
+    },
     {
       "sha": "5c11f8cb99",
       "message": "Optimize HMGET, SMISMEMBER and ZMSCORE with batched hashtable lookup (#4017)",

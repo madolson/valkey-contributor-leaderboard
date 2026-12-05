@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 494,
+  "score": 498,
   "commit_count": 88,
-  "review_count": 406,
+  "review_count": 410,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d7db66cdc1",
+      "message": "perf(python): reduce memory overhead of Trio futures (#7823)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7823",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d7db66cdc1e7c7ddcc7122f1407a857d761e35fb"
+    },
+    {
+      "sha": "da3dd5ef53",
+      "message": "feat(core, ffi): per-command routes in non-atomic cluster batches (#7879)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7879",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/da3dd5ef53d7791cdce1ac8c61d45c3cd9390d6a"
+    },
+    {
+      "sha": "7f9da35a81",
+      "message": "docs: Java, Python, Node.js and Go partial results for cluster INFO (#407)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/407",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7f9da35a8124aad433817fa5b621dc207e57c667"
+    },
+    {
+      "sha": "f4cd485062",
+      "message": "fix(php): restore the core's TCP_NODELAY and IAM refresh interval defaults (#481)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/481",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/f4cd485062b6ac368b2b72101fc59efa09a4b7d8"
+    },
     {
       "sha": "098f4a1ebe",
       "message": "ci(ruby): run valkey-search 1.3 module tests in CI (#462)",

@@ -3070,5 +3070,9 @@
   "TastyHeadphones": {
     "name": "",
     "company": ""
+  },
+  "mbor-vendor": {
+    "name": "Maryna Boryshkevych",
+    "company": "Bit-Quill"
   }
 }

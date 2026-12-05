@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 361,
+  "score": 362,
   "commit_count": 98,
-  "review_count": 263,
+  "review_count": 264,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "15de98769d",
+      "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4962",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/15de98769d64830f5559fb747434581085424f53"
+    },
     {
       "sha": "50110639f6",
       "message": "Fix crash in VM_GetClientInfoById for a client without a connection (#5713)",

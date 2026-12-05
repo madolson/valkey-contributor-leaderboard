@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1152,
-  "commit_count": 319,
-  "review_count": 833,
+  "score": 1157,
+  "commit_count": 322,
+  "review_count": 835,
   "repos": [
     ".github",
     "assets",
@@ -23,6 +23,30 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "b32e91ebac",
+      "message": "Don't finalize a full sync that was cancelled while loading from disk (#5144)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5144",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b32e91ebac6da6f2ba87f1388afab840a33bde9c"
+    },
+    {
+      "sha": "dbabefa108",
+      "message": "Wait synchronously when a write inside EXEC hits an unforeseen key (#5113)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5113",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dbabefa1083e4683c0bfb8b26ed10905c20026ad"
+    },
+    {
+      "sha": "65b56fb71e",
+      "message": "Pin forkless save paths to the dir the save started in (#5106)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5106",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/65b56fb71ec36e5426d477ac33dd8d1f9b7d0f23"
+    },
     {
       "sha": "ebfdf0af25",
       "message": "Keep slot imports loaded during a swapdb full sync (#5143)",
@@ -2577,6 +2601,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "15de98769d",
+      "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4962",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/15de98769d64830f5559fb747434581085424f53"
+    },
+    {
+      "sha": "a4064a4147",
+      "message": "Deflake \"evict clients in right order (large to small)\" (#5664)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5664",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a4064a4147ab7a2b6a8f44ef7424b60434f5940e"
+    },
     {
       "sha": "73dd977086",
       "message": "Fix slot-stats.tcl aborting when a test is skipped, and close leaked clients (#5371)",

@@ -2,9 +2,9 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 51,
+  "score": 52,
   "commit_count": 27,
-  "review_count": 24,
+  "review_count": 25,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -229,6 +229,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "91ec650a28",
+      "message": "Document Path Hash for Valkey 9.2 (#538)",
+      "date": "2026-12-04",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/538",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/91ec650a281ca112f6272eba546ce1feb9422c49"
+    },
     {
       "sha": "b8b793850e",
       "message": "Remove the INFO hotkeys section (#547)",

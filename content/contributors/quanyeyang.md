@@ -2,14 +2,22 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 26,
-  "commit_count": 19,
+  "score": 27,
+  "commit_count": 20,
   "review_count": 7,
   "repos": [
     "libvalkey",
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "cbade29600",
+      "message": "Fix missing and incorrect options in valkey-cli help (#4857)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4857",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cbade296000da534e3dc80fc509437bc3d190b70"
+    },
     {
       "sha": "c0e9bcc3e9",
       "message": "Fix AOF/slot-migration dropping deleted stream PEL entries (#4973)",

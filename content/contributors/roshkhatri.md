@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 491,
+  "score": 493,
   "commit_count": 178,
-  "review_count": 313,
+  "review_count": 315,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1447,6 +1447,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7d9c94ba8f",
+      "message": "Reorder Dockerfile to make layers cache friendly(#188)",
+      "date": "2026-12-04",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/188",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/7d9c94ba8f16a456fa8b614343926065259d7f45"
+    },
+    {
+      "sha": "aca3618871",
+      "message": "Add set command scenarios with server-side throughput (#101)",
+      "date": "2026-12-04",
+      "repo": "valkey-perf-benchmark",
+      "pr_url": "https://github.com/valkey-io/valkey-perf-benchmark/pull/101",
+      "commit_url": "https://github.com/valkey-io/valkey-perf-benchmark/commit/aca36188713e199076782fdded3163655a041bc9"
+    },
     {
       "sha": "3ec264367d",
       "message": "Add Alpine Linux (APK) packages with OpenRC support (#74)",

@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 266,
+  "score": 267,
   "commit_count": 95,
-  "review_count": 171,
+  "review_count": 172,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -775,6 +775,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7c23336890",
+      "message": "fix: wait for confirmed peers before assigning slots and merge split partitions (#747)",
+      "date": "2026-12-04",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/747",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/7c23336890bc927dbc89c23c7f12649eac8e0d3b"
+    },
     {
       "sha": "264923c44c",
       "message": "feat: keep an unreachable primary's slots and report NodesUnreachable (#689)",

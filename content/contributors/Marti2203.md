@@ -2,13 +2,21 @@
   "title": "Marti2203",
   "login": "Marti2203",
   "avatar_url": "https://avatars.githubusercontent.com/u/7456946?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "b325fa75ad",
+      "message": "Keep accepting legacy negative stream IDs from AOF and primaries (#5059)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5059",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b325fa75adb3c80dd4c70ce585ba6d3ed59943e1"
+    },
     {
       "sha": "cab2e74f60",
       "message": "Keep HELLO AUTH without protover out of valkey-cli history (#5463)",

@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 379,
-  "commit_count": 113,
-  "review_count": 266,
+  "score": 384,
+  "commit_count": 117,
+  "review_count": 267,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -14,6 +14,38 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "0b2d026b76",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#701)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/701",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0b2d026b7686831e77e675ea6e95f472b91bcaae"
+    },
+    {
+      "sha": "2adc528492",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#510)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/510",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2adc528492ab2109246bb962c812d21fd85be481"
+    },
+    {
+      "sha": "ee433840c8",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#7998)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7998",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ee433840c8ba39411f7c5ca98158fb20a1017065"
+    },
+    {
+      "sha": "1376320952",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#466)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/466",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/13763209527400235bc3fd4dfc8458c63f5d3f81"
+    },
     {
       "sha": "639bf7783f",
       "message": "docs: update pool and scope limitations for 2.7 (#405)",
@@ -920,6 +952,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4ba0d993a0",
+      "message": "Support ValkeyStaticMasterReplicaConfiguration with Valkey GLIDE (#122)",
+      "date": "2026-12-04",
+      "repo": "spring-data-valkey",
+      "pr_url": "https://github.com/valkey-io/spring-data-valkey/pull/122",
+      "commit_url": "https://github.com/valkey-io/spring-data-valkey/commit/4ba0d993a063a194ca1ce05960a77e2305b0919b"
+    },
     {
       "sha": "f6bb2b4975",
       "message": "feat: return per-node info results from a dedicated infoWithPartialResults, as NodeResult entries in Java (Reply or Failure, with match) and Go (#7948)",

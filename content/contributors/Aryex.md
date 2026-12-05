@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 423,
-  "commit_count": 169,
-  "review_count": 254,
+  "score": 429,
+  "commit_count": 171,
+  "review_count": 258,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "04a2874435",
+      "message": "docs: correct compression docs and note incompatible commands (#688)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/688",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/04a2874435501a2db9a67f77fae5e71f8d41e63f"
+    },
+    {
+      "sha": "7f9da35a81",
+      "message": "docs: Java, Python, Node.js and Go partial results for cluster INFO (#407)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/407",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7f9da35a8124aad433817fa5b621dc207e57c667"
+    },
     {
       "sha": "098f4a1ebe",
       "message": "ci(ruby): run valkey-search 1.3 module tests in CI (#462)",
@@ -1370,6 +1386,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ee433840c8",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#7998)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7998",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ee433840c8ba39411f7c5ca98158fb20a1017065"
+    },
+    {
+      "sha": "aef0a74cd2",
+      "message": "chore(deps): bump valkey-glide to bf03c7f22 (#508)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/508",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/aef0a74cd28c8ab5070abf983aba044200485aea"
+    },
+    {
+      "sha": "30b4786a5e",
+      "message": "test(ruby): make test_wait independent of replica count (#458)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/458",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/30b4786a5e7b02f598f7fac0fd6c149728e663db"
+    },
+    {
+      "sha": "1376320952",
+      "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#466)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/466",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/13763209527400235bc3fd4dfc8458c63f5d3f81"
+    },
     {
       "sha": "b931367e48",
       "message": "refactor(search): remove options valkey-search ignores from the typed APIs (#7942)",

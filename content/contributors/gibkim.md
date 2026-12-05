@@ -2,14 +2,22 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-glide",
     "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "d7db66cdc1",
+      "message": "perf(python): reduce memory overhead of Trio futures (#7823)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7823",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d7db66cdc1e7c7ddcc7122f1407a857d761e35fb"
+    },
     {
       "sha": "7aff6251c5",
       "message": "docs: explain standalone read-only mode (#401)",

@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 445,
+  "score": 446,
   "commit_count": 249,
-  "review_count": 196,
+  "review_count": 197,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2009,6 +2009,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "04a2874435",
+      "message": "docs: correct compression docs and note incompatible commands (#688)",
+      "date": "2026-12-04",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/688",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/04a2874435501a2db9a67f77fae5e71f8d41e63f"
+    },
     {
       "sha": "b183aa418c",
       "message": "fix(search): run ServerModules tests against module servers and parse nested FT.INFO (#691)",

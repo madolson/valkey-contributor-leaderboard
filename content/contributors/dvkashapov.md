@@ -2,9 +2,9 @@
   "title": "dvkashapov",
   "login": "dvkashapov",
   "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
-  "score": 138,
+  "score": 141,
   "commit_count": 27,
-  "review_count": 111,
+  "review_count": 114,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -232,6 +232,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1518fca5a8",
+      "message": "Skip even more debug tests from upstream (#40)",
+      "date": "2026-12-04",
+      "repo": "valkey-lua5.5",
+      "pr_url": "https://github.com/valkey-io/valkey-lua5.5/pull/40",
+      "commit_url": "https://github.com/valkey-io/valkey-lua5.5/commit/1518fca5a87db3135f72f75e9fae05a7f8eb81da"
+    },
+    {
+      "sha": "544609bd7c",
+      "message": "Skip even more debug tests from upstream (#96)",
+      "date": "2026-12-04",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/96",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/544609bd7c005fca6a955dd5bdb2f000a1936128"
+    },
+    {
+      "sha": "a79ecfafbe",
+      "message": "Skip even more debug tests from upstream",
+      "date": "2026-12-04",
+      "repo": "valkey-luau",
+      "pr_url": "https://github.com/valkey-io/valkey-luau/pull/44",
+      "commit_url": "https://github.com/valkey-io/valkey-luau/commit/a79ecfafbefd7466ea9656a1bfc2269b61524295"
+    },
     {
       "sha": "6f722fe06f",
       "message": "Allow EXEC without conditions from a database the user cannot access (#4889)",

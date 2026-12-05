@@ -2,15 +2,23 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 124,
-  "commit_count": 53,
-  "review_count": 71,
+  "score": 127,
+  "commit_count": 54,
+  "review_count": 73,
   "repos": [
     "valkey",
     "valkey-container",
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "15de98769d",
+      "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4962",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/15de98769d64830f5559fb747434581085424f53"
+    },
     {
       "sha": "73dd977086",
       "message": "Fix slot-stats.tcl aborting when a test is skipped, and close leaked clients (#5371)",
@@ -437,6 +445,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cbade29600",
+      "message": "Fix missing and incorrect options in valkey-cli help (#4857)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4857",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cbade296000da534e3dc80fc509437bc3d190b70"
+    },
+    {
+      "sha": "b325fa75ad",
+      "message": "Keep accepting legacy negative stream IDs from AOF and primaries (#5059)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5059",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b325fa75adb3c80dd4c70ce585ba6d3ed59943e1"
+    },
     {
       "sha": "73ef32179a",
       "message": "Skip the pending channel reply defrag test in log-req-res mode (#5655)",

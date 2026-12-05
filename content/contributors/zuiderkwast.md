@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1348,
-  "commit_count": 161,
-  "review_count": 1187,
+  "score": 1352,
+  "commit_count": 162,
+  "review_count": 1190,
   "repos": [
     "libvalkey",
     "valkey",
@@ -20,6 +20,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "def339eb4e",
+      "message": "Deflake the export client buffer tests in cluster-migrateslots.tcl (#5753)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5753",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/def339eb4ea1c95560f9791575f862691d067735"
+    },
     {
       "sha": "6934449486",
       "message": "Add space above h2 headings in the docs content (#736)",
@@ -1310,6 +1318,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cbade29600",
+      "message": "Fix missing and incorrect options in valkey-cli help (#4857)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4857",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cbade296000da534e3dc80fc509437bc3d190b70"
+    },
+    {
+      "sha": "b325fa75ad",
+      "message": "Keep accepting legacy negative stream IDs from AOF and primaries (#5059)",
+      "date": "2026-12-04",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5059",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b325fa75adb3c80dd4c70ce585ba6d3ed59943e1"
+    },
+    {
+      "sha": "91ec650a28",
+      "message": "Document Path Hash for Valkey 9.2 (#538)",
+      "date": "2026-12-04",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/538",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/91ec650a281ca112f6272eba546ce1feb9422c49"
+    },
     {
       "sha": "96eb04489d",
       "message": "Sismember nit fix (#580)",
