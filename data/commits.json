@@ -227700,6 +227700,125 @@
       "repo": "valkey-proxy",
       "reviewed": false,
       "pr_url": ""
+    },
+    {
+      "sha": "82fdc03670bdf29421265036415c147fe0c39f81",
+      "author_login": "shanezx-sc",
+      "author_id": 190666548,
+      "avatar_url": "https://avatars.githubusercontent.com/u/190666548?v=4",
+      "message": "Index live slot migrations to avoid scanning finished history on writes (#5190)",
+      "date": "2026-12-05T09:47:17Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "murphyjacob4",
+          "date": "2026-12-05T00:37:52Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5190"
+    },
+    {
+      "sha": "f6203db3556d06771c53aff61b9d6275d7f71de5",
+      "author_login": "Baraa-Hasheesh",
+      "author_id": 202973079,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
+      "message": "Fix flaky forkless sync fallback test: reset delay before replica retry (#5670)",
+      "date": "2026-12-05T09:24:21Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "xdk-amz",
+          "date": "2026-11-30T23:31:37Z"
+        },
+        {
+          "login": "zuiderkwast",
+          "date": "2026-12-05T09:23:41Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5670"
+    },
+    {
+      "sha": "55f2446dec06e8cb0a1153de3f9b4e3d1f1e4ebf",
+      "author_login": "Jonathan-Improving",
+      "author_id": 235582407,
+      "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
+      "message": "docs(ruby): describe the shared module-server CI action (#465)",
+      "date": "2026-12-05T23:35:31Z",
+      "repo": "valkey-glide-ruby",
+      "reviewed": [
+        {
+          "login": "Aryex",
+          "date": "2026-12-04T16:23:22Z"
+        },
+        {
+          "login": "Aryex",
+          "date": "2026-12-04T16:29:13Z"
+        },
+        {
+          "login": "yipin-chen",
+          "date": "2026-12-04T16:47:01Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/465"
+    },
+    {
+      "sha": "37d4210032247ff0a204c6377a6347002df4cfa4",
+      "author_login": "xgbtxy",
+      "author_id": 115146404,
+      "avatar_url": "https://avatars.githubusercontent.com/u/115146404?v=4",
+      "message": "fix(om): strip json tag options when parsing struct schema (#236)",
+      "date": "2026-12-06T03:17:22Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-06T03:11:06Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/236"
+    },
+    {
+      "sha": "d1c0e313ce2914500ee2f7817151d349f3eb80e3",
+      "author_login": "xgbtxy",
+      "author_id": 115146404,
+      "avatar_url": "https://avatars.githubusercontent.com/u/115146404?v=4",
+      "message": "fix(valkeylock): guard prefix and slot bounds in onInvalidations (#235)",
+      "date": "2026-12-06T01:08:37Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-06T00:57:02Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/235"
+    },
+    {
+      "sha": "aceda027b7917baa5b1e42af7b56484d114bce1a",
+      "author_login": "adam-fowler",
+      "author_id": 9382567,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
+      "message": "Use libedit for ValkeyCLI input (so we have history) (#420)",
+      "date": "2026-12-05T10:24:53Z",
+      "repo": "valkey-swift",
+      "reviewed": [
+        {
+          "login": "nilanshu-sharma",
+          "date": "2026-11-29T19:44:38Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/420"
+    },
+    {
+      "sha": "7bdb6d93908f36c049a63fc7154aca88696b527c",
+      "author_login": "adam-fowler",
+      "author_id": 9382567,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
+      "message": "Fix VerifyReplicas (#424)",
+      "date": "2026-12-05T10:13:06Z",
+      "repo": "valkey-swift",
+      "reviewed": false,
+      "pr_url": ""
     }
   ]
 }

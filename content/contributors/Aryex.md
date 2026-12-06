@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 429,
+  "score": 431,
   "commit_count": 171,
-  "review_count": 258,
+  "review_count": 260,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1386,6 +1386,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "55f2446dec",
+      "message": "docs(ruby): describe the shared module-server CI action (#465)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/465",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/55f2446dec06e8cb0a1153de3f9b4e3d1f1e4ebf"
+    },
+    {
+      "sha": "55f2446dec",
+      "message": "docs(ruby): describe the shared module-server CI action (#465)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/465",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/55f2446dec06e8cb0a1153de3f9b4e3d1f1e4ebf"
+    },
     {
       "sha": "ee433840c8",
       "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#7998)",

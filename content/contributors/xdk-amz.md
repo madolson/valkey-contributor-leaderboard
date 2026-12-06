@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 48,
+  "score": 49,
   "commit_count": 9,
-  "review_count": 39,
+  "review_count": 40,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -87,6 +87,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f6203db355",
+      "message": "Fix flaky forkless sync fallback test: reset delay before replica retry (#5670)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5670",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f6203db3556d06771c53aff61b9d6275d7f71de5"
+    },
     {
       "sha": "05a46f48a2",
       "message": "Pick up a labelled issue within five minutes (#182)",

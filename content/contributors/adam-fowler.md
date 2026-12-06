@@ -2,8 +2,8 @@
   "title": "adam-fowler",
   "login": "adam-fowler",
   "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
-  "score": 187,
-  "commit_count": 144,
+  "score": 188,
+  "commit_count": 145,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-swift"
   ],
   "commit_list": [
+    {
+      "sha": "aceda027b7",
+      "message": "Use libedit for ValkeyCLI input (so we have history) (#420)",
+      "date": "2026-12-05",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/420",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/aceda027b7917baa5b1e42af7b56484d114bce1a"
+    },
     {
       "sha": "c1163576bd",
       "message": "Make ValkeySentinelClient.getSentinelClients cancellable (#421)",

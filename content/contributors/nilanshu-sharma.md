@@ -2,9 +2,9 @@
   "title": "nilanshu-sharma",
   "login": "nilanshu-sharma",
   "avatar_url": "https://avatars.githubusercontent.com/u/220134298?v=4",
-  "score": 130,
+  "score": 131,
   "commit_count": 15,
-  "review_count": 115,
+  "review_count": 116,
   "repos": [
     "valkey",
     "valkey-swift"
@@ -132,6 +132,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aceda027b7",
+      "message": "Use libedit for ValkeyCLI input (so we have history) (#420)",
+      "date": "2026-12-05",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/420",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/aceda027b7917baa5b1e42af7b56484d114bce1a"
+    },
     {
       "sha": "c1163576bd",
       "message": "Make ValkeySentinelClient.getSentinelClients cancellable (#421)",

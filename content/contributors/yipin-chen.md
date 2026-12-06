@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1013,
+  "score": 1014,
   "commit_count": 45,
-  "review_count": 968,
+  "review_count": 969,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -384,6 +384,14 @@
       "repo": "valkey-glide-csharp",
       "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/701",
       "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0b2d026b7686831e77e675ea6e95f472b91bcaae"
+    },
+    {
+      "sha": "55f2446dec",
+      "message": "docs(ruby): describe the shared module-server CI action (#465)",
+      "date": "2026-12-05",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/465",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/55f2446dec06e8cb0a1153de3f9b4e3d1f1e4ebf"
     },
     {
       "sha": "04a2874435",

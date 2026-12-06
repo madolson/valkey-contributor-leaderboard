@@ -2,8 +2,8 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 127,
-  "commit_count": 54,
+  "score": 128,
+  "commit_count": 55,
   "review_count": 73,
   "repos": [
     "valkey",
@@ -18,6 +18,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/4962",
       "commit_url": "https://github.com/valkey-io/valkey/commit/15de98769d64830f5559fb747434581085424f53"
+    },
+    {
+      "sha": "f6203db355",
+      "message": "Fix flaky forkless sync fallback test: reset delay before replica retry (#5670)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5670",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f6203db3556d06771c53aff61b9d6275d7f71de5"
     },
     {
       "sha": "73dd977086",

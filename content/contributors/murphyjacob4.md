@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 164,
+  "score": 165,
   "commit_count": 50,
-  "review_count": 114,
+  "review_count": 115,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -414,6 +414,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "82fdc03670",
+      "message": "Index live slot migrations to avoid scanning finished history on writes (#5190)",
+      "date": "2026-12-05",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5190",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/82fdc03670bdf29421265036415c147fe0c39f81"
+    },
     {
       "sha": "4b41ec7fd6",
       "message": "Fix stale config name in forkless BGSAVE snapshot test (#5705)",
