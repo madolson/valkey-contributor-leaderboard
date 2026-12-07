@@ -2,9 +2,9 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 52,
+  "score": 53,
   "commit_count": 27,
-  "review_count": 25,
+  "review_count": 26,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -229,6 +229,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2eba7b627c",
+      "message": "Turn the blog post issue template into a form with blog type, audience, content, and takeaways (#784)",
+      "date": "2026-12-07",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/784",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/2eba7b627c45270c0837f440507ab522cbfb7dbd"
+    },
     {
       "sha": "91ec650a28",
       "message": "Document Path Hash for Valkey 9.2 (#538)",

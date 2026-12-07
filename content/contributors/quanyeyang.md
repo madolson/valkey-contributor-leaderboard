@@ -2,14 +2,22 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 27,
-  "commit_count": 20,
+  "score": 28,
+  "commit_count": 21,
   "review_count": 7,
   "repos": [
     "libvalkey",
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "2b08b68386",
+      "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4961",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2b08b683860aee598eecb814e7d6b10ab44c68c7"
+    },
     {
       "sha": "cbade29600",
       "message": "Fix missing and incorrect options in valkey-cli help (#4857)",

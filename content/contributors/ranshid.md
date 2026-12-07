@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 362,
+  "score": 363,
   "commit_count": 98,
-  "review_count": 264,
+  "review_count": 265,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9eba2f6a3b",
+      "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",
+      "date": "2026-12-06",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5624",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9eba2f6a3b8188f2e9fe39cc2b4d2bd8bbaf4862"
+    },
     {
       "sha": "15de98769d",
       "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",

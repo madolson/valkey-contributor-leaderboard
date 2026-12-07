@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 49,
+  "score": 51,
   "commit_count": 9,
-  "review_count": 40,
+  "review_count": 42,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2b08b68386",
+      "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4961",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2b08b683860aee598eecb814e7d6b10ab44c68c7"
+    },
+    {
+      "sha": "9eba2f6a3b",
+      "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",
+      "date": "2026-12-06",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5624",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9eba2f6a3b8188f2e9fe39cc2b4d2bd8bbaf4862"
+    },
     {
       "sha": "f6203db355",
       "message": "Fix flaky forkless sync fallback test: reset delay before replica retry (#5670)",

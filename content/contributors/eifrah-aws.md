@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 224,
-  "commit_count": 98,
+  "score": 225,
+  "commit_count": 99,
   "review_count": 126,
   "repos": [
     "valkey",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "9eba2f6a3b",
+      "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",
+      "date": "2026-12-06",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5624",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9eba2f6a3b8188f2e9fe39cc2b4d2bd8bbaf4862"
+    },
     {
       "sha": "73ef32179a",
       "message": "Skip the pending channel reply defrag test in log-req-res mode (#5655)",

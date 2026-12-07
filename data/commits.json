@@ -227819,6 +227819,82 @@
       "repo": "valkey-swift",
       "reviewed": false,
       "pr_url": ""
+    },
+    {
+      "sha": "2b08b683860aee598eecb814e7d6b10ab44c68c7",
+      "author_login": "quanyeyang",
+      "author_id": 155656201,
+      "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
+      "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",
+      "date": "2026-12-07T06:08:52Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "xdk-amz",
+          "date": "2026-12-02T21:50:51Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-12-07T06:08:23Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4961"
+    },
+    {
+      "sha": "ce330c3c279026501280398b8811fbf681a784b7",
+      "author_login": "charsyam",
+      "author_id": 439301,
+      "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
+      "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",
+      "date": "2026-12-07T06:08:44Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-10-20T05:08:34Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-12-07T06:08:22Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4947"
+    },
+    {
+      "sha": "9eba2f6a3b8188f2e9fe39cc2b4d2bd8bbaf4862",
+      "author_login": "eifrah-aws",
+      "author_id": 170855270,
+      "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
+      "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",
+      "date": "2026-12-06T10:54:16Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "xdk-amz",
+          "date": "2026-12-02T21:57:40Z"
+        },
+        {
+          "login": "ranshid",
+          "date": "2026-12-06T10:54:03Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5624"
+    },
+    {
+      "sha": "2eba7b627c45270c0837f440507ab522cbfb7dbd",
+      "author_login": "madolson",
+      "author_id": 34459052,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
+      "message": "Turn the blog post issue template into a form with blog type, audience, content, and takeaways (#784)",
+      "date": "2026-12-07T05:14:06Z",
+      "repo": "valkey-io.github.io",
+      "reviewed": [
+        {
+          "login": "Andriciuc",
+          "date": "2026-11-24T09:36:10Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/784"
     }
   ]
 }

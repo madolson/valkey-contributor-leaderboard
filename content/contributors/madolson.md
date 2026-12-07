@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1157,
-  "commit_count": 322,
-  "review_count": 835,
+  "score": 1160,
+  "commit_count": 323,
+  "review_count": 837,
   "repos": [
     ".github",
     "assets",
@@ -23,6 +23,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "2eba7b627c",
+      "message": "Turn the blog post issue template into a form with blog type, audience, content, and takeaways (#784)",
+      "date": "2026-12-07",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/784",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/2eba7b627c45270c0837f440507ab522cbfb7dbd"
+    },
     {
       "sha": "b32e91ebac",
       "message": "Don't finalize a full sync that was cancelled while loading from disk (#5144)",
@@ -2601,6 +2609,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2b08b68386",
+      "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4961",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2b08b683860aee598eecb814e7d6b10ab44c68c7"
+    },
+    {
+      "sha": "ce330c3c27",
+      "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4947",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ce330c3c279026501280398b8811fbf681a784b7"
+    },
     {
       "sha": "15de98769d",
       "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",

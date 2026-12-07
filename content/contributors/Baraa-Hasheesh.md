@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 128,
+  "score": 129,
   "commit_count": 55,
-  "review_count": 73,
+  "review_count": 74,
   "repos": [
     "valkey",
     "valkey-container",
@@ -453,6 +453,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ce330c3c27",
+      "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4947",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ce330c3c279026501280398b8811fbf681a784b7"
+    },
     {
       "sha": "cbade29600",
       "message": "Fix missing and incorrect options in valkey-cli help (#4857)",

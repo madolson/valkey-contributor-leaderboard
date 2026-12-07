@@ -2,13 +2,21 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 23,
-  "commit_count": 15,
+  "score": 24,
+  "commit_count": 16,
   "review_count": 8,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "ce330c3c27",
+      "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4947",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ce330c3c279026501280398b8811fbf681a784b7"
+    },
     {
       "sha": "faec379ecd",
       "message": "Fix GEOSEARCH repeated BYPOLYGON memory leak (#4995)",
