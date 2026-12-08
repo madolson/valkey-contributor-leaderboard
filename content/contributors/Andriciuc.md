@@ -2,15 +2,31 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 53,
-  "commit_count": 27,
-  "review_count": 26,
+  "score": 56,
+  "commit_count": 29,
+  "review_count": 27,
   "repos": [
     "valkey",
     "valkey-doc",
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "2c8cda4917",
+      "message": "Document priority clients and reserved connections (#566)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/566",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/2c8cda491714dbc5ce4b8c3d52578f63d919e5dd"
+    },
+    {
+      "sha": "6a8a1b6b3a",
+      "message": "Update wordlist 12/07/2026 (#582)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/582",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/6a8a1b6b3afd1d68c4e13aa9fe2ea2886b26c853"
+    },
     {
       "sha": "96eb04489d",
       "message": "Sismember nit fix (#580)",
@@ -236,6 +252,14 @@
       "repo": "valkey-io.github.io",
       "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/784",
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/2eba7b627c45270c0837f440507ab522cbfb7dbd"
+    },
+    {
+      "sha": "086d863fea",
+      "message": "Document new 9.2 fields in CLUSTER INFO (#545)",
+      "date": "2026-12-07",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/545",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/086d863fea69aff4edeefd4f954417d8d6a30f3c"
     },
     {
       "sha": "91ec650a28",

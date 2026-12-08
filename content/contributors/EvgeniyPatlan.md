@@ -2,8 +2,8 @@
   "title": "EvgeniyPatlan",
   "login": "EvgeniyPatlan",
   "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
-  "score": 16,
-  "commit_count": 11,
+  "score": 17,
+  "commit_count": 12,
   "review_count": 5,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "24f10185df",
+      "message": "deb: set Suite in the flat repository Release file (#83)",
+      "date": "2026-12-07",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/83",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/24f10185dffc4f02e1c03c2e3b5189ce71c6fe63"
+    },
     {
       "sha": "3ec264367d",
       "message": "Add Alpine Linux (APK) packages with OpenRC support (#74)",

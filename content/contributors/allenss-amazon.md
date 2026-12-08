@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 388,
+  "score": 391,
   "commit_count": 113,
-  "review_count": 275,
+  "review_count": 278,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -919,6 +919,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "db26a22af3",
+      "message": "Keep integration test ports below the ephemeral range (#1807)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1807",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/db26a22af3293bf4b7de4612ee366d322f9f9cfb"
+    },
+    {
+      "sha": "ed488f17b3",
+      "message": "fix(coordinator): defer metadata reconciliation while writes are paused (#1802)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1802",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ed488f17b3c9ebb05b2c78a38c0aaeede7d5ffaf"
+    },
+    {
+      "sha": "40b1900f5f",
+      "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1778",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/40b1900f5f3b4f6f9408c04e650de19bc680f08e"
+    },
     {
       "sha": "42b3714062",
       "message": "fix(search): honor RETURN AS alias for KNN distance field (#1773)",

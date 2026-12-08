@@ -2,9 +2,9 @@
   "title": "KarthikSubbarao",
   "login": "KarthikSubbarao",
   "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
-  "score": 356,
+  "score": 357,
   "commit_count": 145,
-  "review_count": 211,
+  "review_count": 212,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1180,6 +1180,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e5358570e7",
+      "message": "Opt in to forkless save on Valkey 9.2 (#129)",
+      "date": "2026-12-07",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/129",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/e5358570e7e870c0b8d8337ccf7a7d5eb592978c"
+    },
     {
       "sha": "e8e4f1d1b5",
       "message": "Fix clippy::needless_bool in BloomObject::validate_size (#128)",

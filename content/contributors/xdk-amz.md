@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 51,
+  "score": 53,
   "commit_count": 9,
-  "review_count": 42,
+  "review_count": 44,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9453530d41",
+      "message": "Keep a selector's databases when a db= list is rejected (#5649)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5649",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9453530d41c7b30c7a8302f0bf48367bdc278938"
+    },
+    {
+      "sha": "b28150832d",
+      "message": "Batch Path Hash fields during AOF rewrite (#5342)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5342",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b28150832d0f3891e6e86c12470554e0d6ef2efe"
+    },
     {
       "sha": "2b08b68386",
       "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",

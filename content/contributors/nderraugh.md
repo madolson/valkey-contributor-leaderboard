@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 149,
+  "score": 151,
   "commit_count": 45,
-  "review_count": 104,
+  "review_count": 106,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -375,6 +375,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "07d93c7a17",
+      "message": "test(python): use the harness standalone server in free-threading tests (#7909)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7909",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/07d93c7a17b18935e7c2e5b838a8ea2ce205d308"
+    },
+    {
+      "sha": "000b8deca6",
+      "message": "fix(deps): bump serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (#8043)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8043",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/000b8deca679b23a473584be0066703ebd77c837"
+    },
     {
       "sha": "da3dd5ef53",
       "message": "feat(core, ffi): per-command routes in non-atomic cluster batches (#7879)",

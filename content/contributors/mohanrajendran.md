@@ -2,14 +2,22 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 39,
-  "commit_count": 16,
+  "score": 40,
+  "commit_count": 17,
   "review_count": 23,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "40b1900f5f",
+      "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1778",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/40b1900f5f3b4f6f9408c04e650de19bc680f08e"
+    },
     {
       "sha": "6597ebbc22",
       "message": "fix: give DB 0 names with a numeric hash tag their own metadata id (#1746)",

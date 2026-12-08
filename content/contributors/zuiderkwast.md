@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1353,
+  "score": 1354,
   "commit_count": 162,
-  "review_count": 1191,
+  "review_count": 1192,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1318,6 +1318,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d146294ff3",
+      "message": "Document post-quantum key exchange in the TLS topic (#577)",
+      "date": "2026-12-07",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/577",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/d146294ff3def9561591678d3efa4b619d37e02e"
+    },
     {
       "sha": "f6203db355",
       "message": "Fix flaky forkless sync fallback test: reset delay before replica retry (#5670)",

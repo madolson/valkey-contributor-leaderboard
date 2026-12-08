@@ -2,8 +2,8 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 237,
-  "commit_count": 52,
+  "score": 238,
+  "commit_count": 53,
   "review_count": 185,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-skills"
   ],
   "commit_list": [
+    {
+      "sha": "6abc88aad8",
+      "message": "Add a flaky-test checklist to tests/README.md (#4895)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4895",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6abc88aad8dd50735874806a55459c6cf0076dd1"
+    },
     {
       "sha": "46737733f0",
       "message": "Fix 9.2 release blog and download page accuracy (#792)",

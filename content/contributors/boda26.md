@@ -2,9 +2,9 @@
   "title": "boda26",
   "login": "boda26",
   "avatar_url": "https://avatars.githubusercontent.com/u/54991825?v=4",
-  "score": 100,
+  "score": 102,
   "commit_count": 60,
-  "review_count": 40,
+  "review_count": 42,
   "repos": [
     "valkey-perf-benchmark",
     "valkey-search"
@@ -492,6 +492,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "40b1900f5f",
+      "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1778",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/40b1900f5f3b4f6f9408c04e650de19bc680f08e"
+    },
+    {
+      "sha": "40b1900f5f",
+      "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1778",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/40b1900f5f3b4f6f9408c04e650de19bc680f08e"
+    },
     {
       "sha": "d46a7541c0",
       "message": "Make the cluster compatibility generator work on Docker Desktop (#1655)",

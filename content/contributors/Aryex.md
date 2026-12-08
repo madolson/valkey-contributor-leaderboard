@@ -1387,6 +1387,38 @@
   ],
   "review_list": [
     {
+      "sha": "9c7f9aec48",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe to 296f93d0ebfc20525ba4392dc8b16462ef3a3377 (#474)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/474",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/9c7f9aec48c9ded570f6d6380d5b5ee4a5cdeac9"
+    },
+    {
+      "sha": "15cb9d15fc",
+      "message": "chore(deps): Bump ruby/setup-ruby from 1.344.0 to 1.345.0 in the minor-updates group (#473)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/473",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/15cb9d15fc30ed07a64d5640baee32dbe290912b"
+    },
+    {
+      "sha": "74285fb81e",
+      "message": "chore(deps): Bump valkey-glide from `68769f0` to `ce26538` (#476)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/476",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/74285fb81ebb95356218cc75a6b975d8d4a6f0a1"
+    },
+    {
+      "sha": "9913295b9c",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/git-secrets-scan.yml from 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe to 296f93d0ebfc20525ba4392dc8b16462ef3a3377 (#475)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/475",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/9913295b9ca5f9b1a96b52ae02e333cab23c7b24"
+    },
+    {
       "sha": "55f2446dec",
       "message": "docs(ruby): describe the shared module-server CI action (#465)",
       "date": "2026-12-05",

@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 384,
+  "score": 385,
   "commit_count": 117,
-  "review_count": 267,
+  "review_count": 268,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -952,6 +952,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "000b8deca6",
+      "message": "fix(deps): bump serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (#8043)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8043",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/000b8deca679b23a473584be0066703ebd77c837"
+    },
     {
       "sha": "4ba0d993a0",
       "message": "Support ValkeyStaticMasterReplicaConfiguration with Valkey GLIDE (#122)",

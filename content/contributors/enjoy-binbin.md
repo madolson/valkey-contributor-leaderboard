@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1056,
-  "commit_count": 404,
+  "score": 1058,
+  "commit_count": 406,
   "review_count": 652,
   "repos": [
     "valkey",
@@ -14,6 +14,22 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "b506b5fae1",
+      "message": "Document cluster-replica-no-failover if-empty in cluster-spec (#544)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/544",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/b506b5fae1e12600d9ff639bdc12813b2df6956e"
+    },
+    {
+      "sha": "086d863fea",
+      "message": "Document new 9.2 fields in CLUSTER INFO (#545)",
+      "date": "2026-12-07",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/545",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/086d863fea69aff4edeefd4f954417d8d6a30f3c"
+    },
     {
       "sha": "1f763fc86d",
       "message": "Add NOTICE log for CLUSTER REPLICATE user requests (#5745)",

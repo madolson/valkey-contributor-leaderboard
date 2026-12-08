@@ -2,14 +2,22 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 2,
+  "score": 3,
   "commit_count": 0,
-  "review_count": 2,
+  "review_count": 3,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "07d93c7a17",
+      "message": "test(python): use the harness standalone server in free-threading tests (#7909)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7909",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/07d93c7a17b18935e7c2e5b838a8ea2ce205d308"
+    },
     {
       "sha": "296f93d0eb",
       "message": "test(core): fix flaky test_server_assisted_nil_invalidation_flushes_cache (#7906)",

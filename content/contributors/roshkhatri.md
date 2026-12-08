@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 493,
+  "score": 495,
   "commit_count": 178,
-  "review_count": 315,
+  "review_count": 317,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1447,6 +1447,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2181791da9",
+      "message": "Wait for replica online before FAILOVER in expire test (#5795)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5795",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2181791da91a7583617da49f35d531f0bc9fd2c1"
+    },
+    {
+      "sha": "1476694ea6",
+      "message": "fix: remove duplicated words and correct grammar in comments (#4147)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4147",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1476694ea693e5488672f1618e78a54315733647"
+    },
+    {
+      "sha": "24f10185df",
+      "message": "deb: set Suite in the flat repository Release file (#83)",
+      "date": "2026-12-07",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/83",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/24f10185dffc4f02e1c03c2e3b5189ce71c6fe63"
+    },
     {
       "sha": "7d9c94ba8f",
       "message": "Reorder Dockerfile to make layers cache friendly(#188)",

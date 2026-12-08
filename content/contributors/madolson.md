@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1160,
-  "commit_count": 323,
-  "review_count": 837,
+  "score": 1172,
+  "commit_count": 324,
+  "review_count": 848,
   "repos": [
     ".github",
     "assets",
@@ -30,6 +30,14 @@
       "repo": "valkey-io.github.io",
       "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/784",
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/2eba7b627c45270c0837f440507ab522cbfb7dbd"
+    },
+    {
+      "sha": "d146294ff3",
+      "message": "Document post-quantum key exchange in the TLS topic (#577)",
+      "date": "2026-12-07",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/577",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/d146294ff3def9561591678d3efa4b619d37e02e"
     },
     {
       "sha": "b32e91ebac",
@@ -2610,6 +2618,78 @@
   ],
   "review_list": [
     {
+      "sha": "9453530d41",
+      "message": "Keep a selector's databases when a db= list is rejected (#5649)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5649",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9453530d41c7b30c7a8302f0bf48367bdc278938"
+    },
+    {
+      "sha": "b28150832d",
+      "message": "Batch Path Hash fields during AOF rewrite (#5342)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5342",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b28150832d0f3891e6e86c12470554e0d6ef2efe"
+    },
+    {
+      "sha": "14cc4fe50f",
+      "message": "Fix crash when disabling prefetching with I/O threads enabled (#4803)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4803",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/14cc4fe50f980710f43caef1bfd050e41add06f8"
+    },
+    {
+      "sha": "05b1a68e71",
+      "message": "Fix protocol error log truncating the query buffer at null bytes (#4792)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4792",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/05b1a68e7185aef99ab4d380662aa592109e8b6c"
+    },
+    {
+      "sha": "74d76a2cbb",
+      "message": "Reject bulk lengths that would overflow the bulk-size arithmetic (#4636)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4636",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/74d76a2cbb04289d282dde237f882e811fcf971e"
+    },
+    {
+      "sha": "1476694ea6",
+      "message": "fix: remove duplicated words and correct grammar in comments (#4147)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4147",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1476694ea693e5488672f1618e78a54315733647"
+    },
+    {
+      "sha": "2c8cda4917",
+      "message": "Document priority clients and reserved connections (#566)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/566",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/2c8cda491714dbc5ce4b8c3d52578f63d919e5dd"
+    },
+    {
+      "sha": "b506b5fae1",
+      "message": "Document cluster-replica-no-failover if-empty in cluster-spec (#544)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/544",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/b506b5fae1e12600d9ff639bdc12813b2df6956e"
+    },
+    {
+      "sha": "6a8a1b6b3a",
+      "message": "Update wordlist 12/07/2026 (#582)",
+      "date": "2026-12-08",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/582",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/6a8a1b6b3afd1d68c4e13aa9fe2ea2886b26c853"
+    },
+    {
       "sha": "2b08b68386",
       "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",
       "date": "2026-12-07",
@@ -2624,6 +2704,30 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/4947",
       "commit_url": "https://github.com/valkey-io/valkey/commit/ce330c3c279026501280398b8811fbf681a784b7"
+    },
+    {
+      "sha": "2aa2c4a7aa",
+      "message": "Wait for PING reply write before marking client in stale argc test (#5696)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5696",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2aa2c4a7aa0f6851864efa8ce044d32b9628ad03"
+    },
+    {
+      "sha": "2e7b1c8926",
+      "message": "Add tls-groups to control TLS named groups (#4502)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4502",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2e7b1c89266eed7d907f627a77305b99696f4139"
+    },
+    {
+      "sha": "6abc88aad8",
+      "message": "Add a flaky-test checklist to tests/README.md (#4895)",
+      "date": "2026-12-07",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4895",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6abc88aad8dd50735874806a55459c6cf0076dd1"
     },
     {
       "sha": "15de98769d",

@@ -2,9 +2,9 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 20,
+  "score": 21,
   "commit_count": 20,
-  "review_count": 0,
+  "review_count": 1,
   "repos": [
     "valkey",
     "valkey-admin",
@@ -173,5 +173,14 @@
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/cd26f4d1dae82d7b110f9ea0b1aff7208695276c"
     }
   ],
-  "review_list": []
+  "review_list": [
+    {
+      "sha": "05b1a68e71",
+      "message": "Fix protocol error log truncating the query buffer at null bytes (#4792)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4792",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/05b1a68e7185aef99ab4d380662aa592109e8b6c"
+    }
+  ]
 }

@@ -2,13 +2,21 @@
   "title": "nassery318",
   "login": "nassery318",
   "avatar_url": "https://avatars.githubusercontent.com/u/86083902?v=4",
-  "score": 173,
-  "commit_count": 126,
+  "score": 174,
+  "commit_count": 127,
   "review_count": 47,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "fff306db9a",
+      "message": "Add command logs to the MCP server (#616)",
+      "date": "2026-12-07",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/616",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/fff306db9ad524983081b6ebd7396ad0f675eaa3"
+    },
     {
       "sha": "3466fb7b05",
       "message": "Reset the MCP user in the read-only ACL rule (#610)",

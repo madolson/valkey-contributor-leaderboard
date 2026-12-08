@@ -2,8 +2,8 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 126,
-  "commit_count": 67,
+  "score": 127,
+  "commit_count": 68,
   "review_count": 59,
   "repos": [
     "valkey",
@@ -17,6 +17,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "e5358570e7",
+      "message": "Opt in to forkless save on Valkey 9.2 (#129)",
+      "date": "2026-12-07",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/129",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/e5358570e7e870c0b8d8337ccf7a7d5eb592978c"
+    },
     {
       "sha": "085aeb9512",
       "message": "Making PR's run unstable and latest only, adding a daily job for all versions (#101)",

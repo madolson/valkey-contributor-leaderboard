@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 157,
+  "score": 158,
   "commit_count": 82,
-  "review_count": 75,
+  "review_count": 76,
   "repos": [
     "valkey-admin"
   ],
@@ -667,6 +667,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fff306db9a",
+      "message": "Add command logs to the MCP server (#616)",
+      "date": "2026-12-07",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/616",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/fff306db9ad524983081b6ebd7396ad0f675eaa3"
+    },
     {
       "sha": "3466fb7b05",
       "message": "Reset the MCP user in the read-only ACL rule (#610)",

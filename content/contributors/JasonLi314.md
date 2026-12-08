@@ -2,13 +2,21 @@
   "title": "JasonLi314",
   "login": "JasonLi314",
   "avatar_url": "https://avatars.githubusercontent.com/u/47095666?v=4",
-  "score": 14,
-  "commit_count": 11,
+  "score": 15,
+  "commit_count": 12,
   "review_count": 3,
   "repos": [
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "ed488f17b3",
+      "message": "fix(coordinator): defer metadata reconciliation while writes are paused (#1802)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1802",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ed488f17b3c9ebb05b2c78a38c0aaeede7d5ffaf"
+    },
     {
       "sha": "068a0a8458",
       "message": "test: cover FT.HYBRID LOAD projection on JSON indexes (#1700)",

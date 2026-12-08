@@ -2,13 +2,21 @@
   "title": "chzhoo",
   "login": "chzhoo",
   "avatar_url": "https://avatars.githubusercontent.com/u/198573582?v=4",
-  "score": 11,
-  "commit_count": 11,
+  "score": 12,
+  "commit_count": 12,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "14cc4fe50f",
+      "message": "Fix crash when disabling prefetching with I/O threads enabled (#4803)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4803",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/14cc4fe50f980710f43caef1bfd050e41add06f8"
+    },
     {
       "sha": "a808a77aa1",
       "message": "Use batched hashtable lookup for hash TTL queries, GEOPOS and GEOHASH (#4638)",

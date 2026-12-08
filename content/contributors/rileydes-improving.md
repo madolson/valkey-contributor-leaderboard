@@ -2,14 +2,22 @@
   "title": "rileydes-improving",
   "login": "rileydes-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey-developer-resources",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "db26a22af3",
+      "message": "Keep integration test ports below the ephemeral range (#1807)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1807",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/db26a22af3293bf4b7de4612ee366d322f9f9cfb"
+    },
     {
       "sha": "03aed0fa7b",
       "message": "Keep TAG membership on case-only updates (#1649)",

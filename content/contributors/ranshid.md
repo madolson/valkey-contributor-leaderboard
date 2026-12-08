@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 363,
+  "score": 364,
   "commit_count": 98,
-  "review_count": 265,
+  "review_count": 266,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1476694ea6",
+      "message": "fix: remove duplicated words and correct grammar in comments (#4147)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4147",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1476694ea693e5488672f1618e78a54315733647"
+    },
     {
       "sha": "9eba2f6a3b",
       "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",

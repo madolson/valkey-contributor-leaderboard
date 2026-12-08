@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 29,
+  "score": 30,
   "commit_count": 5,
-  "review_count": 24,
+  "review_count": 25,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f2e6f451ec",
+      "message": "Fix routing parity for full-length keys (#79)",
+      "date": "2026-12-07",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/79",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/f2e6f451ec803a5ec19ff7d637efa0f0cf678e33"
+    },
     {
       "sha": "f8f8a43f67",
       "message": "Check the backend ACL before answering CLIENT LIST (#39)",

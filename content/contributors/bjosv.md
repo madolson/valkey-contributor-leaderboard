@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 348,
+  "score": 349,
   "commit_count": 148,
-  "review_count": 200,
+  "review_count": 201,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1199,6 +1199,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1e541de734",
+      "message": "fix: harden the metrics exporter sidecar (#787)",
+      "date": "2026-12-07",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/787",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/1e541de7340a284e4e6397d77eb259d1e9ec7a47"
+    },
     {
       "sha": "228848a855",
       "message": "docs: issue the mTLS quick-start certificate for the name the operator verifies (#772)",

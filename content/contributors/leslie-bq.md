@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 87,
+  "score": 88,
   "commit_count": 20,
-  "review_count": 67,
+  "review_count": 68,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -175,6 +175,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e75d98a97f",
+      "message": "test(php): give testMonitorCallbackReturnExits room for other traffic (#516)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/516",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e75d98a97f312afa44fa500b6563073f985ebb65"
+    },
+    {
+      "sha": "ae0b71ef64",
+      "message": "ci(deps): bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#521)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/521",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ae0b71ef643c663c598cb23030f4b8a9e1a30c9d"
+    },
     {
       "sha": "0b2d026b76",
       "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#701)",

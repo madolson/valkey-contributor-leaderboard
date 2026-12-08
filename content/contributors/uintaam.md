@@ -2,14 +2,38 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 47,
-  "commit_count": 47,
+  "score": 50,
+  "commit_count": 50,
   "review_count": 0,
   "repos": [
     "valkey-glide",
     "valkey-glide-php"
   ],
   "commit_list": [
+    {
+      "sha": "38e8c628b1",
+      "message": "build: pass --locked to the cargo builds of the FFI library (#486)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/486",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/38e8c628b11267ba38242d4c7eeb575891659a17"
+    },
+    {
+      "sha": "a0a55fa70c",
+      "message": "feat(php): let ValkeyGlideCluster set the periodic checks interval (#479)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/479",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a0a55fa70cb80d96aac1d0df275b9a5cb1d3fec3"
+    },
+    {
+      "sha": "e75d98a97f",
+      "message": "test(php): give testMonitorCallbackReturnExits room for other traffic (#516)",
+      "date": "2026-12-07",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/516",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e75d98a97f312afa44fa500b6563073f985ebb65"
+    },
     {
       "sha": "da3dd5ef53",
       "message": "feat(core, ffi): per-command routes in non-atomic cluster batches (#7879)",

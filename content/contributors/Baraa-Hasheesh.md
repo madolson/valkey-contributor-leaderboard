@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 129,
+  "score": 131,
   "commit_count": 55,
-  "review_count": 74,
+  "review_count": 76,
   "repos": [
     "valkey",
     "valkey-container",
@@ -453,6 +453,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "14cc4fe50f",
+      "message": "Fix crash when disabling prefetching with I/O threads enabled (#4803)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4803",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/14cc4fe50f980710f43caef1bfd050e41add06f8"
+    },
+    {
+      "sha": "74d76a2cbb",
+      "message": "Reject bulk lengths that would overflow the bulk-size arithmetic (#4636)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4636",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/74d76a2cbb04289d282dde237f882e811fcf971e"
+    },
     {
       "sha": "ce330c3c27",
       "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",

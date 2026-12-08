@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 29,
-  "commit_count": 28,
+  "score": 30,
+  "commit_count": 29,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "db49e2d9a4",
+      "message": "fix: attach and sync scale-out replicas before migrating slots (#745)",
+      "date": "2026-12-07",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/745",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/db49e2d9a4e6aa7a768be44c205c9da77fe5e2c6"
+    },
     {
       "sha": "7c23336890",
       "message": "fix: wait for confirmed peers before assigning slots and merge split partitions (#747)",

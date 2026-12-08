@@ -2,13 +2,21 @@
   "title": "PoisonGodv",
   "login": "PoisonGodv",
   "avatar_url": "https://avatars.githubusercontent.com/u/85426738?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "b28150832d",
+      "message": "Batch Path Hash fields during AOF rewrite (#5342)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5342",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b28150832d0f3891e6e86c12470554e0d6ef2efe"
+    },
     {
       "sha": "40cb4a8a4f",
       "message": "Assert defrag ran during AOF loading instead of an absolute hit count (#5427)",
