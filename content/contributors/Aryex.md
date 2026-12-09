@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 431,
+  "score": 433,
   "commit_count": 171,
-  "review_count": 260,
+  "review_count": 262,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1386,6 +1386,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d2dea6b4d6",
+      "message": "test(python): fix flaky test_sync_inflight_request_limit race (#7400)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d2dea6b4d6067027da48e67601cd9a25c7fe8473"
+    },
+    {
+      "sha": "ce72998ff2",
+      "message": "fix(cluster): report scan errors and keep the cursor resumable (#527)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/527",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ce72998ff2062c0f5b2353167a9189e8395e80c0"
+    },
     {
       "sha": "9c7f9aec48",
       "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from 0682f238f8bfc6d0ba1fe52eed758c4faf1f86fe to 296f93d0ebfc20525ba4392dc8b16462ef3a3377 (#474)",

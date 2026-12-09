@@ -2,13 +2,21 @@
   "title": "niukanen1",
   "login": "niukanen1",
   "avatar_url": "https://avatars.githubusercontent.com/u/57656076?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "5b5546c03f",
+      "message": "fix: compare persistence.size quantities for an integer stored size (#788)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/788",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5b5546c03f266dc66f9e270d81c546cd5c914803"
+    },
     {
       "sha": "7c1873ec6c",
       "message": "fix: require slot assignment before the primary handoff wipes the data dir (#654)",

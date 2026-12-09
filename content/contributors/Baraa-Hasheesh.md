@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 131,
+  "score": 132,
   "commit_count": 55,
-  "review_count": 76,
+  "review_count": 77,
   "repos": [
     "valkey",
     "valkey-container",
@@ -468,6 +468,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/4636",
       "commit_url": "https://github.com/valkey-io/valkey/commit/74d76a2cbb04289d282dde237f882e811fcf971e"
+    },
+    {
+      "sha": "f249154ced",
+      "message": "Find kill and env through PATH in the test suite (#5634)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5634",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f249154ced8b587bc0d49691d683e5ab0147621f"
     },
     {
       "sha": "ce330c3c27",

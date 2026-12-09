@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 179,
-  "commit_count": 48,
-  "review_count": 131,
+  "score": 184,
+  "commit_count": 49,
+  "review_count": 135,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "cf8740c20b",
+      "message": "Require GCC 13 (#1657)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1657",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/cf8740c20b561f7a8d8c223929836e9677288014"
+    },
     {
       "sha": "264e85397d",
       "message": "Avoid TAG copies for case-sensitive updates (#1786)",
@@ -398,6 +406,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e528b35de4",
+      "message": "Catch uninitialized variables: member-init clang-tidy gate and pattern stack init (#1789)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1789",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/e528b35de4e9e881fbd6b65ce14e842b4095e2bf"
+    },
+    {
+      "sha": "c63f4b68ab",
+      "message": "chore(utils): remove the unused LRU utility (#1805)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1805",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c63f4b68ab769afd6f444ba86393c4044fa1fd44"
+    },
+    {
+      "sha": "c507f3eda4",
+      "message": "test(thread-pool): fix flaky ThreadPoolTest.TestCPUUsage (#1760)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1760",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c507f3eda4852f5c640e6a83916b5fd874657c6a"
+    },
+    {
+      "sha": "6c8f27238e",
+      "message": "Remove obsolete TSAN source patches for valkey-server (#1785)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1785",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6c8f27238e4a6dd49005aa0d577fd8149e811d06"
+    },
     {
       "sha": "aae4c47342",
       "message": "Add run-search-benchmark-cluster-mode label (#1780)",

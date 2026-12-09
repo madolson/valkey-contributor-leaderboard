@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1172,
-  "commit_count": 324,
-  "review_count": 848,
+  "score": 1194,
+  "commit_count": 327,
+  "review_count": 867,
   "repos": [
     ".github",
     "assets",
@@ -23,6 +23,30 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "09991e12f1",
+      "message": "Move core documentation from valkey-doc into docs/ (#5797)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5797",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/09991e12f1638962684bb6baf395d4b11e28a994"
+    },
+    {
+      "sha": "b369a62263",
+      "message": "Render draft posts in PR previews (#823)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/823",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/b369a622639cdeb0e903c08ff2c0c98c25664c15"
+    },
+    {
+      "sha": "1e037e341e",
+      "message": "Skip tags on unstable commits in the module API doc generator (#5796)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5796",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1e037e341e4552504fb0a8725a6caa9421eba6f7"
+    },
     {
       "sha": "2eba7b627c",
       "message": "Turn the blog post issue template into a form with blog type, audience, content, and takeaways (#784)",
@@ -2618,6 +2642,22 @@
   ],
   "review_list": [
     {
+      "sha": "c436cab4af",
+      "message": "Fix timers when the clock jumps backwards (#5203)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5203",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c436cab4af62d73be3b8ff4ddf8e13ca08a65788"
+    },
+    {
+      "sha": "bd38ecdb63",
+      "message": "Add ValkeyConf China Shanghai 2026 event page (#826)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/826",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/bd38ecdb637e3bf055fc1302d3f0d23626afcb6f"
+    },
+    {
       "sha": "9453530d41",
       "message": "Keep a selector's databases when a db= list is rejected (#5649)",
       "date": "2026-12-08",
@@ -2688,6 +2728,142 @@
       "repo": "valkey-doc",
       "pr_url": "https://github.com/valkey-io/valkey-doc/pull/582",
       "commit_url": "https://github.com/valkey-io/valkey-doc/commit/6a8a1b6b3afd1d68c4e13aa9fe2ea2886b26c853"
+    },
+    {
+      "sha": "06ac516cb8",
+      "message": "Prevent startup INCR AOF reuse/collision after AOF-off rewrite (#5811)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5811",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/06ac516cb878b657bc866554b7391608e83fc25a"
+    },
+    {
+      "sha": "ee77717253",
+      "message": "Defer IO-thread write offload in processClientIOWriteDone when appendfsync is always (#5803)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5803",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ee7771725357d8889c6639fa3c6c58c33773e071"
+    },
+    {
+      "sha": "1aa3ecb804",
+      "message": "Fix recursive SIGSEGV when logging OBJ_ENCODING_INT client argv (#5802)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5802",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1aa3ecb804c3a1ae9b5593aec41286210246f311"
+    },
+    {
+      "sha": "4f651a88f5",
+      "message": "Fsync truncated AOF on load and never mutate non-final files (#5812)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5812",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4f651a88f5b47de0ef19ada89426c1af1dfd3525"
+    },
+    {
+      "sha": "20dc8206d5",
+      "message": "Fix event loop busy-spin when slot migration target disconnects (#5808)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5808",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/20dc8206d5c42ee96684f0efb0cf98bc2b3dd0cb"
+    },
+    {
+      "sha": "c027d14f4e",
+      "message": "Fail closed on non-ENOENT stat/fstat errors during AOF startup (#5810)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5810",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c027d14f4e81e4b0389fea7f3b18e5d5b882b3a4"
+    },
+    {
+      "sha": "2e072a8130",
+      "message": "Preserve expired hash fields during replica RESP AOF rewrite (#5809)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5809",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2e072a8130fbab69609ee2d822f8dcbf6c88d832"
+    },
+    {
+      "sha": "d2066cb1b9",
+      "message": "Preserve importing slots and keys during RESP AOF rewrite (#5804)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5804",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d2066cb1b910bb7a934adf30c217002d2f033c2a"
+    },
+    {
+      "sha": "9c977542fc",
+      "message": "Disallow CLUSTER REPLICATE inside scripts (CVE-2026-125947) (#5824)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5824",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9c977542fce622ebecd698c4698a718fec1601f8"
+    },
+    {
+      "sha": "3e73f81375",
+      "message": "Reject hash payloads that repeat an already-expired field (CVE-2026-125940) (#5822)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5822",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3e73f81375532863d34637815fc3b9aeac840040"
+    },
+    {
+      "sha": "e60e71e214",
+      "message": "Reject a negative HSETEX field count (CVE-2026-125946) (#5821)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5821",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e60e71e2141d88f9409b920cf6330fce5fb8b335"
+    },
+    {
+      "sha": "c0ddbd42de",
+      "message": "Fix sdssplitargs heap overflow on arguments longer than 4 GiB (CVE-2026-125941) (#5823)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5823",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0ddbd42de11131f5a4a2be30b824776b6f67962"
+    },
+    {
+      "sha": "05adf22b7f",
+      "message": "Pop the compile error in the Lua debugger's eval command (CVE-2026-125943) (#5825)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5825",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/05adf22b7f56311e0b93de99f03d5caf1035b4a8"
+    },
+    {
+      "sha": "27667f0cd2",
+      "message": "Only switch primaries from Pub/Sub hellos to promoted known replicas (CVE-2026-125944) (#5826)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5826",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/27667f0cd2dc088a16adc7bba5fd8b5fd5dc14cb"
+    },
+    {
+      "sha": "3634c15296",
+      "message": "Quote Sentinel addresses that would not read back as one config argument (CVE-2026-125945) (#5827)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5827",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3634c152965d50944075fb9949d7d454d4e2082e"
+    },
+    {
+      "sha": "e53c261690",
+      "message": "Add test for forked debugging session after the enabling client disconnects (CVE-2026-125939) (#5828)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5828",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e53c261690d7f1c9ef2401ae0f102bdf5691cc7b"
+    },
+    {
+      "sha": "eceb0a675e",
+      "message": "Add Broadcom as a participant (#817)",
+      "date": "2026-12-08",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/817",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/eceb0a675e73556863ac67daa2fc2b8665a18eaa"
     },
     {
       "sha": "2b08b68386",

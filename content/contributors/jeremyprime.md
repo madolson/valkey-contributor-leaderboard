@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 385,
+  "score": 393,
   "commit_count": 117,
-  "review_count": 268,
+  "review_count": 276,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -952,6 +952,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "52cb748054",
+      "message": "fix(core): skip non-covered slots in cluster scan in linear time (#7961)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7961",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/52cb74805495c8b7a3f7c60ac1585041e0cccbc0"
+    },
+    {
+      "sha": "81ee3a8064",
+      "message": "ci(protoc): retry setup-protoc on transient GitHub server error (#7797)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7797",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/81ee3a8064c39a11b912f0bc8f25b0ceb4b26dfe"
+    },
+    {
+      "sha": "4dfd56b563",
+      "message": "test(core): retry reconnect pipelines until no entry is a server error (#7932)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7932",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4dfd56b5636f8c14d5cc95286023900b0261f04d"
+    },
+    {
+      "sha": "22c86ccf46",
+      "message": "test(java): deflake config_reset_stat via command-scoped counter (#7928)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7928",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/22c86ccf46ae6fb6335cbb5a7edbdaf614541722"
+    },
+    {
+      "sha": "4ac644c3bc",
+      "message": "test(python): flush functions before the FUNCTION LIST count test (#7920)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7920",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ac644c3bc2180ed14fdaebf773f8c39df500bf3"
+    },
+    {
+      "sha": "1e7fc88d5e",
+      "message": "test(java): fix flaky migrate and object-encoding stream tests (#7927)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7927",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1e7fc88d5ea0bd7be6a80481dba350abbb3b98e9"
+    },
+    {
+      "sha": "33b59cb83b",
+      "message": "test(core): wait for pubsub subscriptions to move after failover and slot migration (#7900)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7900",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/33b59cb83bf193bea8cad980243eabf2e8fae3ef"
+    },
+    {
+      "sha": "d2dea6b4d6",
+      "message": "test(python): fix flaky test_sync_inflight_request_limit race (#7400)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d2dea6b4d6067027da48e67601cd9a25c7fe8473"
+    },
     {
       "sha": "000b8deca6",
       "message": "fix(deps): bump serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (#8043)",

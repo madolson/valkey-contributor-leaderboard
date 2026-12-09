@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 269,
+  "score": 273,
   "commit_count": 96,
-  "review_count": 173,
+  "review_count": 177,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -783,6 +783,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ca6472d9a9",
+      "message": "test(e2e): check the operator's metrics once a cluster is Ready (#727)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/727",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/ca6472d9a94f14f058067853c6b89df72c7e1a31"
+    },
+    {
+      "sha": "478bcddf10",
+      "message": "fix: failover is complete only once the target owns slots (#790)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/790",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/478bcddf10fd79a13b763efbfac991e2916a5f27"
+    },
+    {
+      "sha": "5b5546c03f",
+      "message": "fix: compare persistence.size quantities for an integer stored size (#788)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/788",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5b5546c03f266dc66f9e270d81c546cd5c914803"
+    },
+    {
+      "sha": "4125bbac8e",
+      "message": "fix: stop an unschedulable pod from deadlocking its shard's roll (#773)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/773",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/4125bbac8e18962bfea4953fbf6995038662207e"
+    },
     {
       "sha": "db49e2d9a4",
       "message": "fix: attach and sync scale-out replicas before migrating slots (#745)",

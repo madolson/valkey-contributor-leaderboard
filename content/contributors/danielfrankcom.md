@@ -2,9 +2,9 @@
   "title": "danielfrankcom",
   "login": "danielfrankcom",
   "avatar_url": "https://avatars.githubusercontent.com/u/15225573?v=4",
-  "score": 11,
+  "score": 12,
   "commit_count": 11,
-  "review_count": 0,
+  "review_count": 1,
   "repos": [
     "spring-data-valkey",
     "valkey",
@@ -103,5 +103,14 @@
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0005ac39ceb34929ed77a692da854bfcf5a044e6"
     }
   ],
-  "review_list": []
+  "review_list": [
+    {
+      "sha": "b369a62263",
+      "message": "Render draft posts in PR previews (#823)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/823",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/b369a622639cdeb0e903c08ff2c0c98c25664c15"
+    }
+  ]
 }

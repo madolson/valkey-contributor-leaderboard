@@ -2,8 +2,8 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 88,
-  "commit_count": 20,
+  "score": 90,
+  "commit_count": 22,
   "review_count": 68,
   "repos": [
     "valkey-glide",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "52db7a6cd6",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#514)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/514",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/52db7a6cd6bc51865107a26fd0832a49afb9335d"
+    },
+    {
+      "sha": "ce72998ff2",
+      "message": "fix(cluster): report scan errors and keep the cursor resumable (#527)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/527",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ce72998ff2062c0f5b2353167a9189e8395e80c0"
+    },
     {
       "sha": "1d792e6c0c",
       "message": "ci: fix flaky tests, fix PHP setup and Composer on macOS, add nightly Packagist version input (#511)",

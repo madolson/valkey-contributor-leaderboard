@@ -2,14 +2,22 @@
   "title": "lukepalmer",
   "login": "lukepalmer",
   "avatar_url": "https://avatars.githubusercontent.com/u/4999425?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey",
     "valkey-doc"
   ],
   "commit_list": [
+    {
+      "sha": "f249154ced",
+      "message": "Find kill and env through PATH in the test suite (#5634)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5634",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f249154ced8b587bc0d49691d683e5ab0147621f"
+    },
     {
       "sha": "a4064a4147",
       "message": "Deflake \"evict clients in right order (large to small)\" (#5664)",

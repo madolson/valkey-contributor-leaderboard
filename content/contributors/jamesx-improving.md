@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 500,
+  "score": 501,
   "commit_count": 88,
-  "review_count": 412,
+  "review_count": 413,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0a56675d3a",
+      "message": "fix(java): guard `GLIDE_TOKIO_WORKER_THREADS` parsing against zero and overflow (#7774)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7774",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0a56675d3a2e2b3fc7e87eac968c99a953c57660"
+    },
     {
       "sha": "38e8c628b1",
       "message": "build: pass --locked to the cargo builds of the FFI library (#486)",

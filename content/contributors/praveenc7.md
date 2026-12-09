@@ -2,14 +2,30 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 12,
-  "commit_count": 12,
+  "score": 14,
+  "commit_count": 14,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "ca6472d9a9",
+      "message": "test(e2e): check the operator's metrics once a cluster is Ready (#727)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/727",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/ca6472d9a94f14f058067853c6b89df72c7e1a31"
+    },
+    {
+      "sha": "4125bbac8e",
+      "message": "fix: stop an unschedulable pod from deadlocking its shard's roll (#773)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/773",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/4125bbac8e18962bfea4953fbf6995038662207e"
+    },
     {
       "sha": "228848a855",
       "message": "docs: issue the mTLS quick-start certificate for the name the operator verifies (#772)",

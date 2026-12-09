@@ -3094,5 +3094,9 @@
   "qianlong-ql": {
     "name": "",
     "company": "Alibaba"
+  },
+  "ctrox": {
+    "name": "Cyrill Troxler",
+    "company": "laravel"
   }
 }

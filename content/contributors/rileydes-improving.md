@@ -2,8 +2,8 @@
   "title": "rileydes-improving",
   "login": "rileydes-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-  "score": 6,
-  "commit_count": 6,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey-developer-resources",
@@ -17,6 +17,14 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1807",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/db26a22af3293bf4b7de4612ee366d322f9f9cfb"
+    },
+    {
+      "sha": "6c8f27238e",
+      "message": "Remove obsolete TSAN source patches for valkey-server (#1785)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1785",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6c8f27238e4a6dd49005aa0d577fd8149e811d06"
     },
     {
       "sha": "03aed0fa7b",

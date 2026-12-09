@@ -2,9 +2,9 @@
   "title": "bogdanp05",
   "login": "bogdanp05",
   "avatar_url": "https://avatars.githubusercontent.com/u/7281856?v=4",
-  "score": 75,
+  "score": 76,
   "commit_count": 11,
-  "review_count": 64,
+  "review_count": 65,
   "repos": [
     "libvalkey-py",
     "one-time-for-planet",
@@ -111,6 +111,14 @@
       "repo": "valkey-py",
       "pr_url": "https://github.com/valkey-io/valkey-py/pull/401",
       "commit_url": "https://github.com/valkey-io/valkey-py/commit/685c4f655cc8206824d3ad05a31abdef9f322095"
+    },
+    {
+      "sha": "a9d74f5c52",
+      "message": "Add support for Path Hash commands (Valkey 9.2)",
+      "date": "2026-12-07",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/400",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/a9d74f5c5211dc02559f87017bcb4f258ae56a51"
     },
     {
       "sha": "00400c7737",

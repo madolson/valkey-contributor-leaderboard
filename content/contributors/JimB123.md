@@ -2,9 +2,9 @@
   "title": "JimB123",
   "login": "JimB123",
   "avatar_url": "https://avatars.githubusercontent.com/u/7267136?v=4",
-  "score": 124,
+  "score": 125,
   "commit_count": 34,
-  "review_count": 90,
+  "review_count": 91,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -285,6 +285,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f249154ced",
+      "message": "Find kill and env through PATH in the test suite (#5634)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5634",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f249154ced8b587bc0d49691d683e5ab0147621f"
+    },
     {
       "sha": "6c11c7fb22",
       "message": "Pause rehashing of path hash payloads during background iteration (#5112)",

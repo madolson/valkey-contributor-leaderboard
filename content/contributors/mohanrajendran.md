@@ -2,14 +2,22 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 40,
-  "commit_count": 17,
-  "review_count": 23,
+  "score": 42,
+  "commit_count": 18,
+  "review_count": 24,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "c63f4b68ab",
+      "message": "chore(utils): remove the unused LRU utility (#1805)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1805",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c63f4b68ab769afd6f444ba86393c4044fa1fd44"
+    },
     {
       "sha": "40b1900f5f",
       "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",
@@ -148,6 +156,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cf8740c20b",
+      "message": "Require GCC 13 (#1657)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1657",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/cf8740c20b561f7a8d8c223929836e9677288014"
+    },
     {
       "sha": "c33d8c3edb",
       "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",

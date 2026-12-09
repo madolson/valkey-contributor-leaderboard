@@ -2,8 +2,8 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 349,
-  "commit_count": 148,
+  "score": 350,
+  "commit_count": 149,
   "review_count": 201,
   "repos": [
     "libvalkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "478bcddf10",
+      "message": "fix: failover is complete only once the target owns slots (#790)",
+      "date": "2026-12-08",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/790",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/478bcddf10fd79a13b763efbfac991e2916a5f27"
+    },
     {
       "sha": "14a05d2df9",
       "message": "perf: share a scrape's peer strings through a per-scrape table (#722)",

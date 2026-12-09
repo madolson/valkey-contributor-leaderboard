@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 446,
+  "score": 447,
   "commit_count": 249,
-  "review_count": 197,
+  "review_count": 198,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2009,6 +2009,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "52db7a6cd6",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#514)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/514",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/52db7a6cd6bc51865107a26fd0832a49afb9335d"
+    },
+    {
+      "sha": "01a9e6a423",
+      "message": "build(deps-dev): bump handlebars from 4.7.9 to 4.7.10 in /node (#7318)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7318",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/01a9e6a4235fbc6658e8b4a67d80960daf636f5c"
+    },
     {
       "sha": "04a2874435",
       "message": "docs: correct compression docs and note incompatible commands (#688)",

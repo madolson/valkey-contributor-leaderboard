@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1014,
+  "score": 1018,
   "commit_count": 45,
-  "review_count": 969,
+  "review_count": 973,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4dfd56b563",
+      "message": "test(core): retry reconnect pipelines until no entry is a server error (#7932)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7932",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4dfd56b5636f8c14d5cc95286023900b0261f04d"
+    },
+    {
+      "sha": "22c86ccf46",
+      "message": "test(java): deflake config_reset_stat via command-scoped counter (#7928)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7928",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/22c86ccf46ae6fb6335cbb5a7edbdaf614541722"
+    },
+    {
+      "sha": "4ac644c3bc",
+      "message": "test(python): flush functions before the FUNCTION LIST count test (#7920)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7920",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4ac644c3bc2180ed14fdaebf773f8c39df500bf3"
+    },
+    {
+      "sha": "1e7fc88d5e",
+      "message": "test(java): fix flaky migrate and object-encoding stream tests (#7927)",
+      "date": "2026-12-08",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7927",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1e7fc88d5ea0bd7be6a80481dba350abbb3b98e9"
+    },
     {
       "sha": "0b2d026b76",
       "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#701)",

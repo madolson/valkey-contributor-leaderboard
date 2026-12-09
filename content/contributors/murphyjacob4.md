@@ -2,8 +2,8 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 165,
-  "commit_count": 50,
+  "score": 173,
+  "commit_count": 58,
   "review_count": 115,
   "repos": [
     "valkey",
@@ -12,6 +12,70 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "06ac516cb8",
+      "message": "Prevent startup INCR AOF reuse/collision after AOF-off rewrite (#5811)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5811",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/06ac516cb878b657bc866554b7391608e83fc25a"
+    },
+    {
+      "sha": "ee77717253",
+      "message": "Defer IO-thread write offload in processClientIOWriteDone when appendfsync is always (#5803)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5803",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/ee7771725357d8889c6639fa3c6c58c33773e071"
+    },
+    {
+      "sha": "1aa3ecb804",
+      "message": "Fix recursive SIGSEGV when logging OBJ_ENCODING_INT client argv (#5802)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5802",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1aa3ecb804c3a1ae9b5593aec41286210246f311"
+    },
+    {
+      "sha": "4f651a88f5",
+      "message": "Fsync truncated AOF on load and never mutate non-final files (#5812)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5812",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4f651a88f5b47de0ef19ada89426c1af1dfd3525"
+    },
+    {
+      "sha": "20dc8206d5",
+      "message": "Fix event loop busy-spin when slot migration target disconnects (#5808)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5808",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/20dc8206d5c42ee96684f0efb0cf98bc2b3dd0cb"
+    },
+    {
+      "sha": "c027d14f4e",
+      "message": "Fail closed on non-ENOENT stat/fstat errors during AOF startup (#5810)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5810",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c027d14f4e81e4b0389fea7f3b18e5d5b882b3a4"
+    },
+    {
+      "sha": "2e072a8130",
+      "message": "Preserve expired hash fields during replica RESP AOF rewrite (#5809)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5809",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2e072a8130fbab69609ee2d822f8dcbf6c88d832"
+    },
+    {
+      "sha": "d2066cb1b9",
+      "message": "Preserve importing slots and keys during RESP AOF rewrite (#5804)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5804",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d2066cb1b910bb7a934adf30c217002d2f033c2a"
+    },
     {
       "sha": "702a107516",
       "message": "Fix full sync loop after PSYNC to SYNC fallback (#5280)",

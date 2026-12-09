@@ -2,9 +2,9 @@
   "title": "boda26",
   "login": "boda26",
   "avatar_url": "https://avatars.githubusercontent.com/u/54991825?v=4",
-  "score": 102,
+  "score": 103,
   "commit_count": 60,
-  "review_count": 42,
+  "review_count": 43,
   "repos": [
     "valkey-perf-benchmark",
     "valkey-search"
@@ -492,6 +492,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cf8740c20b",
+      "message": "Require GCC 13 (#1657)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1657",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/cf8740c20b561f7a8d8c223929836e9677288014"
+    },
     {
       "sha": "40b1900f5f",
       "message": "fix(cancel): make cancel::TokenImpl thread-safe and count each cancel once (#1427) (#1778)",

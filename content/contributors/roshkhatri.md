@@ -2,8 +2,8 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 495,
-  "commit_count": 178,
+  "score": 503,
+  "commit_count": 186,
   "review_count": 317,
   "repos": [
     "valkey",
@@ -21,6 +21,70 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "9c977542fc",
+      "message": "Disallow CLUSTER REPLICATE inside scripts (CVE-2026-125947) (#5824)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5824",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9c977542fce622ebecd698c4698a718fec1601f8"
+    },
+    {
+      "sha": "3e73f81375",
+      "message": "Reject hash payloads that repeat an already-expired field (CVE-2026-125940) (#5822)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5822",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3e73f81375532863d34637815fc3b9aeac840040"
+    },
+    {
+      "sha": "e60e71e214",
+      "message": "Reject a negative HSETEX field count (CVE-2026-125946) (#5821)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5821",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e60e71e2141d88f9409b920cf6330fce5fb8b335"
+    },
+    {
+      "sha": "c0ddbd42de",
+      "message": "Fix sdssplitargs heap overflow on arguments longer than 4 GiB (CVE-2026-125941) (#5823)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5823",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0ddbd42de11131f5a4a2be30b824776b6f67962"
+    },
+    {
+      "sha": "05adf22b7f",
+      "message": "Pop the compile error in the Lua debugger's eval command (CVE-2026-125943) (#5825)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5825",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/05adf22b7f56311e0b93de99f03d5caf1035b4a8"
+    },
+    {
+      "sha": "27667f0cd2",
+      "message": "Only switch primaries from Pub/Sub hellos to promoted known replicas (CVE-2026-125944) (#5826)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5826",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/27667f0cd2dc088a16adc7bba5fd8b5fd5dc14cb"
+    },
+    {
+      "sha": "3634c15296",
+      "message": "Quote Sentinel addresses that would not read back as one config argument (CVE-2026-125945) (#5827)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5827",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3634c152965d50944075fb9949d7d454d4e2082e"
+    },
+    {
+      "sha": "e53c261690",
+      "message": "Add test for forked debugging session after the enabling client disconnects (CVE-2026-125939) (#5828)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5828",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e53c261690d7f1c9ef2401ae0f102bdf5691cc7b"
+    },
     {
       "sha": "050232bd87",
       "message": "Date the tiering commit dropdown by commit time (#108)",
@@ -1447,6 +1511,118 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8e6f10e126",
+      "message": "Automated Updates for Valkey Bundle (#136)",
+      "date": "2026-12-09",
+      "repo": "valkey-bundle",
+      "pr_url": "https://github.com/valkey-io/valkey-bundle/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bundle/commit/8e6f10e12677cdcb289afc3b7032b6c01cc1857a"
+    },
+    {
+      "sha": "64154d61a3",
+      "message": "Update to version 9.0.9 and unstable alpine to latest (#195)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/195",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/64154d61a3bc683414ce44314b08dcd2c682ba2c"
+    },
+    {
+      "sha": "8306682388",
+      "message": "Update versions.json and Dockerfiles for version 9.1.5 (#194)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/194",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/8306682388a8bfe008250c0455f58f8d6b4518f6"
+    },
+    {
+      "sha": "5b8e13d733",
+      "message": "Update versions.json and Dockerfiles for version 9.2.2 (#193)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/193",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/5b8e13d733314c3460c6b12130b18cf605f6e396"
+    },
+    {
+      "sha": "1538619038",
+      "message": "Update versions.json and Dockerfiles for version 8.1.13 (#192)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/192",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/15386190385481f31c163434a6b13c6d0ff77a38"
+    },
+    {
+      "sha": "a81fd2aabb",
+      "message": "Update versions.json and Dockerfiles for version 7.2.17 (#191)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/191",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/a81fd2aabb88d1f97c34971c2660d23ca88d48b4"
+    },
+    {
+      "sha": "cc09ba91bd",
+      "message": "Update versions.json and Dockerfiles for version 8.0.14 (#190)",
+      "date": "2026-12-09",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/190",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/cc09ba91bd5b40c46fe75992b660d54dd615c8df"
+    },
+    {
+      "sha": "8e60ae9a8f",
+      "message": "Update website for version 8.0.14 (#827)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/827",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/8e60ae9a8fce27066da54f54325a5455668cdbdf"
+    },
+    {
+      "sha": "05e2f60402",
+      "message": "Update website for version 7.2.17 (#828)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/828",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/05e2f604021576685e7cefa271dbde63bbc736b5"
+    },
+    {
+      "sha": "4f6a6c6bf4",
+      "message": "Update website for version 8.1.13 (#829)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/829",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/4f6a6c6bf49176b29d2446f88ca953700c7e2a9c"
+    },
+    {
+      "sha": "4f6a6c6bf4",
+      "message": "Update website for version 8.1.13 (#829)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/829",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/4f6a6c6bf49176b29d2446f88ca953700c7e2a9c"
+    },
+    {
+      "sha": "8c5cc179e0",
+      "message": "Update website for version 9.2.2 (#830)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/830",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/8c5cc179e00f026a74c014ca379ab0c713495d1e"
+    },
+    {
+      "sha": "fa48ef036b",
+      "message": "Update website for version 9.1.5 (#831)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/831",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/fa48ef036bf566f50ace35192e43b1436e84bf25"
+    },
+    {
+      "sha": "ad5ef545df",
+      "message": "Update website for version 9.0.9 (#832)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/832",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/ad5ef545dfeb40c87f6257bf5297480c32026f5f"
+    },
     {
       "sha": "2181791da9",
       "message": "Wait for replica online before FAILOVER in expire test (#5795)",

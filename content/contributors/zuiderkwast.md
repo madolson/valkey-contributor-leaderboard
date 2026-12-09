@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1354,
+  "score": 1356,
   "commit_count": 162,
-  "review_count": 1192,
+  "review_count": 1194,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1318,6 +1318,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "09991e12f1",
+      "message": "Move core documentation from valkey-doc into docs/ (#5797)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5797",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/09991e12f1638962684bb6baf395d4b11e28a994"
+    },
+    {
+      "sha": "1e037e341e",
+      "message": "Skip tags on unstable commits in the module API doc generator (#5796)",
+      "date": "2026-12-08",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5796",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1e037e341e4552504fb0a8725a6caa9421eba6f7"
+    },
     {
       "sha": "d146294ff3",
       "message": "Document post-quantum key exchange in the TLS topic (#577)",

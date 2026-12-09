@@ -2,8 +2,8 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 391,
-  "commit_count": 113,
+  "score": 393,
+  "commit_count": 115,
   "review_count": 278,
   "repos": [
     "valkey",
@@ -13,6 +13,22 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "e528b35de4",
+      "message": "Catch uninitialized variables: member-init clang-tidy gate and pattern stack init (#1789)",
+      "date": "2026-12-09",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1789",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/e528b35de4e9e881fbd6b65ce14e842b4095e2bf"
+    },
+    {
+      "sha": "c507f3eda4",
+      "message": "test(thread-pool): fix flaky ThreadPoolTest.TestCPUUsage (#1760)",
+      "date": "2026-12-08",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1760",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/c507f3eda4852f5c640e6a83916b5fd874657c6a"
+    },
     {
       "sha": "8fe95df384",
       "message": "Fix uninitialized reads and broken tests found by valgrind (#1793)",

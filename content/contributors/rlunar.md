@@ -2,9 +2,9 @@
   "title": "rlunar",
   "login": "rlunar",
   "avatar_url": "https://avatars.githubusercontent.com/u/2453805?v=4",
-  "score": 25,
-  "commit_count": 13,
-  "review_count": 12,
+  "score": 28,
+  "commit_count": 15,
+  "review_count": 13,
   "repos": [
     "valkey-bundle",
     "valkey-doc",
@@ -13,6 +13,22 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "bd38ecdb63",
+      "message": "Add ValkeyConf China Shanghai 2026 event page (#826)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/826",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/bd38ecdb637e3bf055fc1302d3f0d23626afcb6f"
+    },
+    {
+      "sha": "eceb0a675e",
+      "message": "Add Broadcom as a participant (#817)",
+      "date": "2026-12-08",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/817",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/eceb0a675e73556863ac67daa2fc2b8665a18eaa"
+    },
     {
       "sha": "f5825b5fd4",
       "message": "feat(php): add sharded pub/sub (SSUBSCRIBE, SUNSUBSCRIBE, SPUBLISH) to cluster client (#341)",
@@ -119,6 +135,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b369a62263",
+      "message": "Render draft posts in PR previews (#823)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/823",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/b369a622639cdeb0e903c08ff2c0c98c25664c15"
+    },
     {
       "sha": "8566895abc",
       "message": "Add ValkeyConf closing keynote blog (#711)",
