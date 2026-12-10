@@ -2,8 +2,8 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 151,
-  "commit_count": 45,
+  "score": 152,
+  "commit_count": 46,
   "review_count": 106,
   "repos": [
     "valkey-glide",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "f1fe61f6a1",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f1fe61f6a14bffbe20aa92370c90920e47ec856d"
+    },
     {
       "sha": "caa8cb14a0",
       "message": "ci(glide-rdma): add EFA hardware test for RDMA (#7741)",

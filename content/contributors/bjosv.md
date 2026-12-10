@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 350,
+  "score": 351,
   "commit_count": 149,
-  "review_count": 201,
+  "review_count": 202,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f7d2182a8c",
+      "message": "docs: document the operator's metrics and how to scrape them (#750)",
+      "date": "2026-12-09",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/750",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f7d2182a8cf0c71a377c39cfd3621637c065ea6a"
+    },
     {
       "sha": "1e541de734",
       "message": "fix: harden the metrics exporter sidecar (#787)",

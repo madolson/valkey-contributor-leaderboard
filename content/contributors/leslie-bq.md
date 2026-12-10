@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 90,
+  "score": 91,
   "commit_count": 22,
-  "review_count": 68,
+  "review_count": 69,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -191,6 +191,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "696639c2fa",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/471",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/696639c2faf503578cb49d77f292c1ac2f9b9776"
+    },
     {
       "sha": "e75d98a97f",
       "message": "test(php): give testMonitorCallbackReturnExits room for other traffic (#516)",

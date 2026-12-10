@@ -2,12 +2,13 @@
   "title": "soloestoy",
   "login": "soloestoy",
   "avatar_url": "https://avatars.githubusercontent.com/u/24804835?v=4",
-  "score": 61,
+  "score": 62,
   "commit_count": 21,
-  "review_count": 40,
+  "review_count": 41,
   "repos": [
     "valkey",
     "valkey-doc",
+    "valkey-io.github.io",
     "valkey-json"
   ],
   "commit_list": [
@@ -181,6 +182,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "93d86664b8",
+      "message": "Update the title information for Rong's presentation (#834)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/834",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/93d86664b8618411ae5a1489aacd68eff528d82c"
+    },
     {
       "sha": "7c053b3030",
       "message": "Strip every repeated LIMIT when rewriting XADD/XTRIM for propagation (#4893)",

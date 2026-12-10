@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 503,
+  "score": 505,
   "commit_count": 186,
-  "review_count": 317,
+  "review_count": 319,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1622,6 +1622,30 @@
       "repo": "valkey-io.github.io",
       "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/832",
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/ad5ef545dfeb40c87f6257bf5297480c32026f5f"
+    },
+    {
+      "sha": "2e5e183fea",
+      "message": "Update Valkey Bundle to 8.1.13, 9.0.9, 9.1.5 and 9.2.2 (#137)",
+      "date": "2026-12-09",
+      "repo": "valkey-bundle",
+      "pr_url": "https://github.com/valkey-io/valkey-bundle/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-bundle/commit/2e5e183fea1e5d1a232815bd807086b0722abbe6"
+    },
+    {
+      "sha": "e954c66d13",
+      "message": "feat: list the Linux packages on the website release page (#85)",
+      "date": "2026-12-09",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/85",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/e954c66d131da549cc7177acd2077a616e39db2f"
+    },
+    {
+      "sha": "4fa69badbb",
+      "message": "deb: link the bundled jemalloc so active defragmentation works (#84)",
+      "date": "2026-12-09",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/84",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/4fa69badbb7e5a2a85e88543b4565b013afca826"
     },
     {
       "sha": "2181791da9",

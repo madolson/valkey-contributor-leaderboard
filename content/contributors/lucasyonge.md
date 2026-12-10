@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 30,
+  "score": 31,
   "commit_count": 5,
-  "review_count": 25,
+  "review_count": 26,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c703c563ac",
+      "message": "Fix silent truncation of fan-out commands beyond 256 keys (#82)",
+      "date": "2026-12-09",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/82",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/c703c563acdbdefaec1ae3ebea46c47541db731b"
+    },
     {
       "sha": "f2e6f451ec",
       "message": "Fix routing parity for full-length keys (#79)",

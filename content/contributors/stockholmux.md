@@ -2,9 +2,9 @@
   "title": "stockholmux",
   "login": "stockholmux",
   "avatar_url": "https://avatars.githubusercontent.com/u/1152927?v=4",
-  "score": 177,
+  "score": 178,
   "commit_count": 23,
-  "review_count": 154,
+  "review_count": 155,
   "repos": [
     "valkey",
     "valkey-container",
@@ -200,6 +200,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d8ce67b2d1",
+      "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",
+      "date": "2026-12-10",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/822",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/d8ce67b2d1757be9631d6424c7fd5e84b03a3b9f"
+    },
     {
       "sha": "ea062c79a4",
       "message": "[BLOG POST] Rethinking Valkey ACLs with ACL Roles (#806)",

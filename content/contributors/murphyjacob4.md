@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 173,
+  "score": 176,
   "commit_count": 58,
-  "review_count": 115,
+  "review_count": 118,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -478,6 +478,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e0f56bca20",
+      "message": "Fix cluster replica erroneously applying writes to DB 0 after restart (#5424)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5424",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e0f56bca209b86899bb434ba7bdc18821fd050eb"
+    },
+    {
+      "sha": "418d7c82e0",
+      "message": "Set up replication state and restart AOF before dual-channel sync applies its buffered stream (#5423)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5423",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/418d7c82e0bff14eeda54db08eaee1f6c69a6ca5"
+    },
+    {
+      "sha": "5e7b7f02de",
+      "message": "Check a clean slot migration index once per event loop iteration (#5872)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5872",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5e7b7f02de251093321e43179ada9f47f032cdc9"
+    },
     {
       "sha": "82fdc03670",
       "message": "Index live slot migrations to avoid scanning finished history on writes (#5190)",

@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 9,
-  "commit_count": 9,
+  "score": 10,
+  "commit_count": 10,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "9a141c80cb",
+      "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7730",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a141c80cb510ac23875c7dd41b82084ffdcb099"
+    },
     {
       "sha": "135b5079fa",
       "message": "fix(dashboard): prevent time range race condition on CPU and memory metrics charts (#590) (#591)",

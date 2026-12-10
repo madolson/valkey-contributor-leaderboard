@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 433,
-  "commit_count": 171,
-  "review_count": 262,
+  "score": 437,
+  "commit_count": 173,
+  "review_count": 264,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "ec02c177a3",
+      "message": "test: add ClientTabs and ParamTabs coverage (#354)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/354",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/ec02c177a3497bf14e118013192279a3b6a52843"
+    },
+    {
+      "sha": "696639c2fa",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/471",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/696639c2faf503578cb49d77f292c1ac2f9b9776"
+    },
     {
       "sha": "04a2874435",
       "message": "docs: correct compression docs and note incompatible commands (#688)",
@@ -1386,6 +1402,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9a141c80cb",
+      "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7730",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a141c80cb510ac23875c7dd41b82084ffdcb099"
+    },
+    {
+      "sha": "bf5e9b225b",
+      "message": "docs: explain how many connections a cluster client opens (#415)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/415",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/bf5e9b225b19691ba413dae74a48f694d89de8be"
+    },
     {
       "sha": "d2dea6b4d6",
       "message": "test(python): fix flaky test_sync_inflight_request_limit race (#7400)",

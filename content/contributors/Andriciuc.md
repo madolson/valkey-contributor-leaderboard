@@ -2,15 +2,23 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 56,
-  "commit_count": 29,
-  "review_count": 27,
+  "score": 58,
+  "commit_count": 30,
+  "review_count": 28,
   "repos": [
     "valkey",
     "valkey-doc",
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "e7ffe74fc6",
+      "message": "Document ACL GENPASS using OpenSSL provider behavior (#581)",
+      "date": "2026-12-09",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/581",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/e7ffe74fc67ff8c02e3985dcdc984cf44022b209"
+    },
     {
       "sha": "2c8cda4917",
       "message": "Document priority clients and reserved connections (#566)",
@@ -245,6 +253,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d8ce67b2d1",
+      "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",
+      "date": "2026-12-10",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/822",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/d8ce67b2d1757be9631d6424c7fd5e84b03a3b9f"
+    },
     {
       "sha": "2eba7b627c",
       "message": "Turn the blog post issue template into a form with blog type, audience, content, and takeaways (#784)",

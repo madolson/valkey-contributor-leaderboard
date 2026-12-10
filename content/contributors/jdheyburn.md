@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 273,
+  "score": 275,
   "commit_count": 96,
-  "review_count": 177,
+  "review_count": 179,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -783,6 +783,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "bb3d8f4cd9",
+      "message": "ci(e2e): pin kind to v0.33.0 and fail on a bad download (#786)",
+      "date": "2026-12-09",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/786",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/bb3d8f4cd95b22d4fe8a92981fa916a6db845260"
+    },
+    {
+      "sha": "5b112f7192",
+      "message": "test(e2e): drain the empty-shard spec's primary with CLUSTER MIGRATESLOTS (#813)",
+      "date": "2026-12-09",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/813",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5b112f7192ae2f04e344e705c0edf44a7c0177f0"
+    },
     {
       "sha": "ca6472d9a9",
       "message": "test(e2e): check the operator's metrics once a cluster is Ready (#727)",

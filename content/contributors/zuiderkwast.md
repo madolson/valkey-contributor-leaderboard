@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1356,
+  "score": 1358,
   "commit_count": 162,
-  "review_count": 1194,
+  "review_count": 1196,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1325,6 +1325,22 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5797",
       "commit_url": "https://github.com/valkey-io/valkey/commit/09991e12f1638962684bb6baf395d4b11e28a994"
+    },
+    {
+      "sha": "e7ffe74fc6",
+      "message": "Document ACL GENPASS using OpenSSL provider behavior (#581)",
+      "date": "2026-12-09",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/581",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/e7ffe74fc67ff8c02e3985dcdc984cf44022b209"
+    },
+    {
+      "sha": "e7ffe74fc6",
+      "message": "Document ACL GENPASS using OpenSSL provider behavior (#581)",
+      "date": "2026-12-09",
+      "repo": "valkey-doc",
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/581",
+      "commit_url": "https://github.com/valkey-io/valkey-doc/commit/e7ffe74fc67ff8c02e3985dcdc984cf44022b209"
     },
     {
       "sha": "1e037e341e",

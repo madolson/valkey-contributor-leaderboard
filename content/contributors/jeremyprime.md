@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 393,
+  "score": 395,
   "commit_count": 117,
-  "review_count": 276,
+  "review_count": 278,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -952,6 +952,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f1fe61f6a1",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f1fe61f6a14bffbe20aa92370c90920e47ec856d"
+    },
+    {
+      "sha": "9a141c80cb",
+      "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7730",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a141c80cb510ac23875c7dd41b82084ffdcb099"
+    },
     {
       "sha": "52cb748054",
       "message": "fix(core): skip non-covered slots in cluster scan in linear time (#7961)",

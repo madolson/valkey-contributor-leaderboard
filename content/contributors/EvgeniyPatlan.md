@@ -2,8 +2,8 @@
   "title": "EvgeniyPatlan",
   "login": "EvgeniyPatlan",
   "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
-  "score": 17,
-  "commit_count": 12,
+  "score": 19,
+  "commit_count": 14,
   "review_count": 5,
   "repos": [
     "valkey",
@@ -13,6 +13,22 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "e954c66d13",
+      "message": "feat: list the Linux packages on the website release page (#85)",
+      "date": "2026-12-09",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/85",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/e954c66d131da549cc7177acd2077a616e39db2f"
+    },
+    {
+      "sha": "4fa69badbb",
+      "message": "deb: link the bundled jemalloc so active defragmentation works (#84)",
+      "date": "2026-12-09",
+      "repo": "valkey-release-automation",
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/84",
+      "commit_url": "https://github.com/valkey-io/valkey-release-automation/commit/4fa69badbb7e5a2a85e88543b4565b013afca826"
+    },
     {
       "sha": "24f10185df",
       "message": "deb: set Suite in the flat repository Release file (#83)",

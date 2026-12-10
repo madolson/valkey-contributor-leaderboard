@@ -2,8 +2,8 @@
   "title": "alexey-temnikov",
   "login": "alexey-temnikov",
   "avatar_url": "https://avatars.githubusercontent.com/u/7035336?v=4",
-  "score": 38,
-  "commit_count": 17,
+  "score": 39,
+  "commit_count": 18,
   "review_count": 21,
   "repos": [
     "spring-data-valkey",
@@ -17,6 +17,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "bf5e9b225b",
+      "message": "docs: explain how many connections a cluster client opens (#415)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/415",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/bf5e9b225b19691ba413dae74a48f694d89de8be"
+    },
     {
       "sha": "4ba0d993a0",
       "message": "Support ValkeyStaticMasterReplicaConfiguration with Valkey GLIDE (#122)",

@@ -229709,6 +229709,463 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1785"
+    },
+    {
+      "sha": "e0f56bca209b86899bb434ba7bdc18821fd050eb",
+      "author_login": "sumitk163",
+      "author_id": 13454692,
+      "avatar_url": "https://avatars.githubusercontent.com/u/13454692?v=4",
+      "message": "Fix cluster replica erroneously applying writes to DB 0 after restart (#5424)",
+      "date": "2026-12-09T23:38:02Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "murphyjacob4",
+          "date": "2026-12-09T07:14:29Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5424"
+    },
+    {
+      "sha": "418d7c82e0bff14eeda54db08eaee1f6c69a6ca5",
+      "author_login": "sumitk163",
+      "author_id": 13454692,
+      "avatar_url": "https://avatars.githubusercontent.com/u/13454692?v=4",
+      "message": "Set up replication state and restart AOF before dual-channel sync applies its buffered stream (#5423)",
+      "date": "2026-12-09T23:36:38Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "murphyjacob4",
+          "date": "2026-12-09T06:35:04Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5423"
+    },
+    {
+      "sha": "5e7b7f02de251093321e43179ada9f47f032cdc9",
+      "author_login": "eifrah-aws",
+      "author_id": 170855270,
+      "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
+      "message": "Check a clean slot migration index once per event loop iteration (#5872)",
+      "date": "2026-12-09T17:52:23Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "murphyjacob4",
+          "date": "2026-12-09T17:51:38Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5872"
+    },
+    {
+      "sha": "a66eb90c01d9d8f7a7aa570356684ea78b803f95",
+      "author_login": "eifrah-aws",
+      "author_id": 170855270,
+      "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
+      "message": "Avoid copying the whole set in SPOP with count >= set size (#5502)",
+      "date": "2026-12-09T16:27:04Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-11-19T19:54:17Z"
+        },
+        {
+          "login": "ranshid",
+          "date": "2026-12-09T16:03:00Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5502"
+    },
+    {
+      "sha": "efb7de7e97707a41517604de5948583dbc0ffc9e",
+      "author_login": "eifrah-aws",
+      "author_id": 170855270,
+      "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
+      "message": "Don't busy-wait in kvstoreIncrementallyRehash on a paused hash table (#5547)",
+      "date": "2026-12-09T16:22:58Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-11-24T15:28:11Z"
+        },
+        {
+          "login": "JimB123",
+          "date": "2026-12-09T16:21:59Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5547"
+    },
+    {
+      "sha": "49316caf7db00fea1b7a8094f6bc9b0be3e78135",
+      "author_login": "JevonCowell",
+      "author_id": 114682875,
+      "avatar_url": "https://avatars.githubusercontent.com/u/114682875?v=4",
+      "message": "Declare support for atomic slot migration (#135)",
+      "date": "2026-12-09T19:25:38Z",
+      "repo": "valkey-bloom",
+      "reviewed": [
+        {
+          "login": "zackcam",
+          "date": "2026-12-09T19:24:52Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/135"
+    },
+    {
+      "sha": "2e5e183fea1e5d1a232815bd807086b0722abbe6",
+      "author_login": "valkeyrie-ops[bot]",
+      "author_id": 284117741,
+      "avatar_url": "https://avatars.githubusercontent.com/u/164458127?v=4",
+      "message": "Update Valkey Bundle to 8.1.13, 9.0.9, 9.1.5 and 9.2.2 (#137)",
+      "date": "2026-12-09T19:09:04Z",
+      "repo": "valkey-bundle",
+      "reviewed": [
+        {
+          "login": "roshkhatri",
+          "date": "2026-12-09T17:21:36Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-bundle/pull/137"
+    },
+    {
+      "sha": "e7ffe74fc67ff8c02e3985dcdc984cf44022b209",
+      "author_login": "Andriciuc",
+      "author_id": 9531841,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
+      "message": "Document ACL GENPASS using OpenSSL provider behavior (#581)",
+      "date": "2026-12-09T08:39:05Z",
+      "repo": "valkey-doc",
+      "reviewed": [
+        {
+          "login": "zuiderkwast",
+          "date": "2026-12-08T13:45:02Z"
+        },
+        {
+          "login": "zuiderkwast",
+          "date": "2026-12-08T14:16:51Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-doc/pull/581"
+    },
+    {
+      "sha": "f1fe61f6a14bffbe20aa92370c90920e47ec856d",
+      "author_login": "nderraugh",
+      "author_id": 970382,
+      "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09T17:30:56Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "currantw",
+          "date": "2026-12-09T00:03:57Z"
+        },
+        {
+          "login": "currantw",
+          "date": "2026-12-09T00:04:13Z"
+        },
+        {
+          "login": "xShinnRyuu",
+          "date": "2026-12-09T02:29:20Z"
+        },
+        {
+          "login": "jeremyprime",
+          "date": "2026-12-09T15:48:03Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092"
+    },
+    {
+      "sha": "9a141c80cb510ac23875c7dd41b82084ffdcb099",
+      "author_login": "RajGahoi",
+      "author_id": 191273099,
+      "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
+      "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",
+      "date": "2026-12-09T16:57:49Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "jeremyprime",
+          "date": "2026-12-08T22:23:35Z"
+        },
+        {
+          "login": "Aryex",
+          "date": "2026-12-09T15:14:13Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7730"
+    },
+    {
+      "sha": "ec02c177a3497bf14e118013192279a3b6a52843",
+      "author_login": "Aryex",
+      "author_id": 35547559,
+      "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
+      "message": "test: add ClientTabs and ParamTabs coverage (#354)",
+      "date": "2026-12-09T23:37:00Z",
+      "repo": "valkey-glide-docs",
+      "reviewed": [
+        {
+          "login": "currantw",
+          "date": "2026-11-02T16:49:52Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/354"
+    },
+    {
+      "sha": "bf5e9b225b19691ba413dae74a48f694d89de8be",
+      "author_login": "alexey-temnikov",
+      "author_id": 7035336,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7035336?v=4",
+      "message": "docs: explain how many connections a cluster client opens (#415)",
+      "date": "2026-12-09T23:35:01Z",
+      "repo": "valkey-glide-docs",
+      "reviewed": [
+        {
+          "login": "Aryex",
+          "date": "2026-12-09T23:34:42Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/415"
+    },
+    {
+      "sha": "696639c2faf503578cb49d77f292c1ac2f9b9776",
+      "author_login": "Aryex",
+      "author_id": 35547559,
+      "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",
+      "date": "2026-12-09T21:47:29Z",
+      "repo": "valkey-glide-ruby",
+      "reviewed": [
+        {
+          "login": "leslie-bq",
+          "date": "2026-12-08T00:28:27Z"
+        },
+        {
+          "login": "currantw",
+          "date": "2026-12-09T20:12:29Z"
+        },
+        {
+          "login": "currantw",
+          "date": "2026-12-09T21:37:48Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/471"
+    },
+    {
+      "sha": "af882ea38667e4bd5c639c24013aea9e5128de72",
+      "author_login": "khrystyna-terletska",
+      "author_id": 204799449,
+      "avatar_url": "https://avatars.githubusercontent.com/u/204799449?v=4",
+      "message": "fix: handle incomplete cluster shard refreshes (#1046)",
+      "date": "2026-12-10T04:48:59Z",
+      "repo": "valkey-go",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "0ad6518f0346ddd89f0ffeba742e45bbdbaa86f1",
+      "author_login": "proost",
+      "author_id": 34047134,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34047134?v=4",
+      "message": "feat: yield before flush (#1059)",
+      "date": "2026-12-10T04:48:58Z",
+      "repo": "valkey-go",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "c2f778ef77a6cbd7fc70e888b4a36ce20143e73c",
+      "author_login": "kevinpark1217",
+      "author_id": 10012884,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10012884?v=4",
+      "message": "feat(valkey): make the Sentinel probe timings configurable (#349)",
+      "date": "2026-12-09T06:41:34Z",
+      "repo": "valkey-helm",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "a44557dc86a69964ff9e6fecd8673154fb6cf297",
+      "author_login": "valkeyrie-ops[bot]",
+      "author_id": 284117741,
+      "avatar_url": "https://avatars.githubusercontent.com/u/164458127?v=4",
+      "message": "Update valkey chart for 9.2.2 (#370)",
+      "date": "2026-12-09T06:36:06Z",
+      "repo": "valkey-helm",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "d8ce67b2d1757be9631d6424c7fd5e84b03a3b9f",
+      "author_login": "madolson",
+      "author_id": 34459052,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
+      "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",
+      "date": "2026-12-10T01:25:19Z",
+      "repo": "valkey-io.github.io",
+      "reviewed": [
+        {
+          "login": "Andriciuc",
+          "date": "2026-12-08T16:52:12Z"
+        },
+        {
+          "login": "stockholmux",
+          "date": "2026-12-09T21:27:41Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/822"
+    },
+    {
+      "sha": "93d86664b8618411ae5a1489aacd68eff528d82c",
+      "author_login": "enjoy-binbin",
+      "author_id": 22811481,
+      "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
+      "message": "Update the title information for Rong's presentation (#834)",
+      "date": "2026-12-09T06:35:22Z",
+      "repo": "valkey-io.github.io",
+      "reviewed": [
+        {
+          "login": "soloestoy",
+          "date": "2026-12-09T06:35:12Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/834"
+    },
+    {
+      "sha": "1501869bea6528e143ea7c53849a1216588c093e",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "Bump deps/luau from `48dedaf` to `5d0e79e`",
+      "date": "2026-12-09T18:26:17Z",
+      "repo": "valkey-luau",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "bb3d8f4cd95b22d4fe8a92981fa916a6db845260",
+      "author_login": "praveenc7",
+      "author_id": 180790988,
+      "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
+      "message": "ci(e2e): pin kind to v0.33.0 and fail on a bad download (#786)",
+      "date": "2026-12-09T14:30:24Z",
+      "repo": "valkey-operator",
+      "reviewed": [
+        {
+          "login": "kvoli",
+          "date": "2026-12-08T00:12:25Z"
+        },
+        {
+          "login": "jdheyburn",
+          "date": "2026-12-09T14:12:44Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/786"
+    },
+    {
+      "sha": "f7d2182a8cf0c71a377c39cfd3621637c065ea6a",
+      "author_login": "praveenc7",
+      "author_id": 180790988,
+      "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
+      "message": "docs: document the operator's metrics and how to scrape them (#750)",
+      "date": "2026-12-09T10:44:28Z",
+      "repo": "valkey-operator",
+      "reviewed": [
+        {
+          "login": "bjosv",
+          "date": "2026-12-09T10:26:50Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/750"
+    },
+    {
+      "sha": "5b112f7192ae2f04e344e705c0edf44a7c0177f0",
+      "author_login": "praveenc7",
+      "author_id": 180790988,
+      "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
+      "message": "test(e2e): drain the empty-shard spec's primary with CLUSTER MIGRATESLOTS (#813)",
+      "date": "2026-12-09T08:53:43Z",
+      "repo": "valkey-operator",
+      "reviewed": [
+        {
+          "login": "jdheyburn",
+          "date": "2026-12-09T08:53:35Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/813"
+    },
+    {
+      "sha": "ef42637d8e37808358f0abaa7b5914d9919dfb92",
+      "author_login": "lucasyonge",
+      "author_id": 198354786,
+      "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
+      "message": "Proxy could accept SIGTERM exit (#87)",
+      "date": "2026-12-09T18:20:38Z",
+      "repo": "valkey-proxy",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "cd6182ecb88064c8bd570e0adb56692c7bc1c93a",
+      "author_login": "lucasyonge",
+      "author_id": 198354786,
+      "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
+      "message": "Add read timeout to CLUSTER NODES fetch (#85)",
+      "date": "2026-12-09T17:07:29Z",
+      "repo": "valkey-proxy",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "c703c563acdbdefaec1ae3ebea46c47541db731b",
+      "author_login": "qianlong-ql",
+      "author_id": 19184470,
+      "avatar_url": "https://avatars.githubusercontent.com/u/19184470?v=4",
+      "message": "Fix silent truncation of fan-out commands beyond 256 keys (#82)",
+      "date": "2026-12-09T16:38:23Z",
+      "repo": "valkey-proxy",
+      "reviewed": [
+        {
+          "login": "lucasyonge",
+          "date": "2026-12-09T16:38:16Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/82"
+    },
+    {
+      "sha": "e954c66d131da549cc7177acd2077a616e39db2f",
+      "author_login": "EvgeniyPatlan",
+      "author_id": 18436759,
+      "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
+      "message": "feat: list the Linux packages on the website release page (#85)",
+      "date": "2026-12-09T21:56:58Z",
+      "repo": "valkey-release-automation",
+      "reviewed": [
+        {
+          "login": "roshkhatri",
+          "date": "2026-12-09T21:56:47Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/85"
+    },
+    {
+      "sha": "4fa69badbb7e5a2a85e88543b4565b013afca826",
+      "author_login": "EvgeniyPatlan",
+      "author_id": 18436759,
+      "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
+      "message": "deb: link the bundled jemalloc so active defragmentation works (#84)",
+      "date": "2026-12-09T18:12:06Z",
+      "repo": "valkey-release-automation",
+      "reviewed": [
+        {
+          "login": "roshkhatri",
+          "date": "2026-12-09T18:11:10Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-release-automation/pull/84"
     }
   ]
 }

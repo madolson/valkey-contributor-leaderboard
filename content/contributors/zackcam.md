@@ -2,9 +2,9 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 127,
+  "score": 128,
   "commit_count": 68,
-  "review_count": 59,
+  "review_count": 60,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -563,6 +563,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "49316caf7d",
+      "message": "Declare support for atomic slot migration (#135)",
+      "date": "2026-12-09",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/135",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/49316caf7db00fea1b7a8094f6bc9b0be3e78135"
+    },
     {
       "sha": "4d34db2799",
       "message": "Use the Valkeyrie bot app token to trigger the valkey-bundle update (#127)",

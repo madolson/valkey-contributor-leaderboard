@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 610,
+  "score": 611,
   "commit_count": 199,
-  "review_count": 411,
+  "review_count": 412,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -1609,6 +1609,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f1fe61f6a1",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f1fe61f6a14bffbe20aa92370c90920e47ec856d"
+    },
     {
       "sha": "01a9e6a423",
       "message": "build(deps-dev): bump handlebars from 4.7.9 to 4.7.10 in /node (#7318)",

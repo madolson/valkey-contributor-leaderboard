@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 447,
+  "score": 452,
   "commit_count": 249,
-  "review_count": 198,
+  "review_count": 203,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2016,6 +2016,46 @@
       "repo": "valkey-glide-php",
       "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/514",
       "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/52db7a6cd6bc51865107a26fd0832a49afb9335d"
+    },
+    {
+      "sha": "f1fe61f6a1",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f1fe61f6a14bffbe20aa92370c90920e47ec856d"
+    },
+    {
+      "sha": "f1fe61f6a1",
+      "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8092",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f1fe61f6a14bffbe20aa92370c90920e47ec856d"
+    },
+    {
+      "sha": "ec02c177a3",
+      "message": "test: add ClientTabs and ParamTabs coverage (#354)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/354",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/ec02c177a3497bf14e118013192279a3b6a52843"
+    },
+    {
+      "sha": "696639c2fa",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/471",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/696639c2faf503578cb49d77f292c1ac2f9b9776"
+    },
+    {
+      "sha": "696639c2fa",
+      "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",
+      "date": "2026-12-09",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/471",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/696639c2faf503578cb49d77f292c1ac2f9b9776"
     },
     {
       "sha": "01a9e6a423",

@@ -2,9 +2,9 @@
   "title": "JimB123",
   "login": "JimB123",
   "avatar_url": "https://avatars.githubusercontent.com/u/7267136?v=4",
-  "score": 125,
+  "score": 126,
   "commit_count": 34,
-  "review_count": 91,
+  "review_count": 92,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -285,6 +285,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "efb7de7e97",
+      "message": "Don't busy-wait in kvstoreIncrementallyRehash on a paused hash table (#5547)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5547",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/efb7de7e97707a41517604de5948583dbc0ffc9e"
+    },
     {
       "sha": "f249154ced",
       "message": "Find kill and env through PATH in the test suite (#5634)",

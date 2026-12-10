@@ -2,14 +2,22 @@
   "title": "kvoli",
   "login": "kvoli",
   "avatar_url": "https://github.com/kvoli.png?size=64",
-  "score": 3,
+  "score": 4,
   "commit_count": 0,
-  "review_count": 3,
+  "review_count": 4,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "bb3d8f4cd9",
+      "message": "ci(e2e): pin kind to v0.33.0 and fail on a bad download (#786)",
+      "date": "2026-12-09",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/786",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/bb3d8f4cd95b22d4fe8a92981fa916a6db845260"
+    },
     {
       "sha": "ca6472d9a9",
       "message": "test(e2e): check the operator's metrics once a cluster is Ready (#727)",

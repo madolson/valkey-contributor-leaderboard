@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 225,
-  "commit_count": 99,
+  "score": 228,
+  "commit_count": 102,
   "review_count": 126,
   "repos": [
     "valkey",
@@ -15,6 +15,30 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "5e7b7f02de",
+      "message": "Check a clean slot migration index once per event loop iteration (#5872)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5872",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5e7b7f02de251093321e43179ada9f47f032cdc9"
+    },
+    {
+      "sha": "a66eb90c01",
+      "message": "Avoid copying the whole set in SPOP with count >= set size (#5502)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5502",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a66eb90c01d9d8f7a7aa570356684ea78b803f95"
+    },
+    {
+      "sha": "efb7de7e97",
+      "message": "Don't busy-wait in kvstoreIncrementallyRehash on a paused hash table (#5547)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5547",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/efb7de7e97707a41517604de5948583dbc0ffc9e"
+    },
     {
       "sha": "9eba2f6a3b",
       "message": "Fix flaky sentinel test \"Primary reboot in very short time\" (#5624)",

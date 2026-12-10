@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1058,
-  "commit_count": 406,
+  "score": 1059,
+  "commit_count": 407,
   "review_count": 652,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "93d86664b8",
+      "message": "Update the title information for Rong's presentation (#834)",
+      "date": "2026-12-09",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/834",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/93d86664b8618411ae5a1489aacd68eff528d82c"
+    },
     {
       "sha": "b506b5fae1",
       "message": "Document cluster-replica-no-failover if-empty in cluster-spec (#544)",

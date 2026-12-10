@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 132,
+  "score": 134,
   "commit_count": 55,
-  "review_count": 77,
+  "review_count": 79,
   "repos": [
     "valkey",
     "valkey-container",
@@ -453,6 +453,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a66eb90c01",
+      "message": "Avoid copying the whole set in SPOP with count >= set size (#5502)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5502",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a66eb90c01d9d8f7a7aa570356684ea78b803f95"
+    },
+    {
+      "sha": "efb7de7e97",
+      "message": "Don't busy-wait in kvstoreIncrementallyRehash on a paused hash table (#5547)",
+      "date": "2026-12-09",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5547",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/efb7de7e97707a41517604de5948583dbc0ffc9e"
+    },
     {
       "sha": "14cc4fe50f",
       "message": "Fix crash when disabling prefetching with I/O threads enabled (#4803)",
