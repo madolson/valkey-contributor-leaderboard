@@ -2,8 +2,8 @@
   "title": "bluayer",
   "login": "bluayer",
   "avatar_url": "https://avatars.githubusercontent.com/u/37579681?v=4",
-  "score": 6,
-  "commit_count": 6,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "8d83b9e942",
+      "message": "fix(python): avoid CFFI deadlocks during GC (#8026)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8026",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8d83b9e942dae43747383f525458e7a628183ea6"
+    },
     {
       "sha": "7deb23af96",
       "message": "feat(python): register CUDA memory for RDMA in glide-sync (#7812)",

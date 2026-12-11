@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 275,
-  "commit_count": 96,
-  "review_count": 179,
+  "score": 279,
+  "commit_count": 98,
+  "review_count": 181,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,22 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "eb04239dd5",
+      "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/804",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/eb04239dd56ffe9cf14d8e46154970084a9760f7"
+    },
+    {
+      "sha": "9047f5445a",
+      "message": "docs: link the roadmap from the README (#801)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/801",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/9047f5445a3c0d6c4240876147e3c5806806b05d"
+    },
     {
       "sha": "1e541de734",
       "message": "fix: harden the metrics exporter sidecar (#787)",
@@ -783,6 +799,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1bf351eeaf",
+      "message": "feat: bound ValkeyCluster names and status (#794) (#823)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/823",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/1bf351eeaf0a3e733543124aabdf49b26212f861"
+    },
+    {
+      "sha": "21e21f7a76",
+      "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/785",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/21e21f7a76a52eab124367c2ea5f8251e6fd9d05"
+    },
     {
       "sha": "bb3d8f4cd9",
       "message": "ci(e2e): pin kind to v0.33.0 and fail on a bad download (#786)",

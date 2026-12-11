@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 501,
+  "score": 507,
   "commit_count": 88,
-  "review_count": 413,
+  "review_count": 419,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "00d8bfb6a0",
+      "message": "refactor(python): remove the unused sync _handle_command_response and its handlers (#8098)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8098",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/00d8bfb6a0c29aba900c5b40c75d287fd293b69b"
+    },
+    {
+      "sha": "c12a21ddb0",
+      "message": "perf(python): build the async client's FFI instance once (#8102)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8102",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c12a21ddb0eaf9d729ab13e8fd40009e0f00e155"
+    },
+    {
+      "sha": "2b1cd3ffd3",
+      "message": "test(ffi): give each test server its own port and wait for it to answer PING (#7933)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7933",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2b1cd3ffd3e640dc66b8ed2b2ebe48d745740634"
+    },
+    {
+      "sha": "b5e3ae5d00",
+      "message": "feat(java): propagate OpenTelemetry parent span context (#7747)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7747",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b5e3ae5d006226e81745ada542631d261833e342"
+    },
+    {
+      "sha": "f6e942d8af",
+      "message": "fix(go): send whole-second EXPIRE TTLs of 1,000,000 s or more as integers (#8072)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8072",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6e942d8af857e11984411a9310cfe813e947ea9"
+    },
+    {
+      "sha": "c4182d6e7d",
+      "message": "feat(core): route FalkorDB graph commands (#7904)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7904",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c4182d6e7dcf4fec23129818ac1baff2d8f03c65"
+    },
     {
       "sha": "0a56675d3a",
       "message": "fix(java): guard `GLIDE_TOKIO_WORKER_THREADS` parsing against zero and overflow (#7774)",

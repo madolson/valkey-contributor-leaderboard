@@ -2,14 +2,38 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 9,
+  "score": 12,
   "commit_count": 0,
-  "review_count": 9,
+  "review_count": 12,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "00d8bfb6a0",
+      "message": "refactor(python): remove the unused sync _handle_command_response and its handlers (#8098)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8098",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/00d8bfb6a0c29aba900c5b40c75d287fd293b69b"
+    },
+    {
+      "sha": "2b1cd3ffd3",
+      "message": "test(ffi): give each test server its own port and wait for it to answer PING (#7933)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7933",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2b1cd3ffd3e640dc66b8ed2b2ebe48d745740634"
+    },
+    {
+      "sha": "f6e942d8af",
+      "message": "fix(go): send whole-second EXPIRE TTLs of 1,000,000 s or more as integers (#8072)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8072",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6e942d8af857e11984411a9310cfe813e947ea9"
+    },
     {
       "sha": "52cb748054",
       "message": "fix(core): skip non-covered slots in cluster scan in linear time (#7961)",

@@ -2,14 +2,22 @@
   "title": "daanvinken",
   "login": "daanvinken",
   "avatar_url": "https://avatars.githubusercontent.com/u/47114744?v=4",
-  "score": 58,
-  "commit_count": 28,
-  "review_count": 30,
+  "score": 60,
+  "commit_count": 29,
+  "review_count": 31,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "1bf351eeaf",
+      "message": "feat: bound ValkeyCluster names and status (#794) (#823)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/823",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/1bf351eeaf0a3e733543124aabdf49b26212f861"
+    },
     {
       "sha": "577acae614",
       "message": "feat: reject new or changed spec.replicas and spec.users (#662) (#697)",
@@ -236,6 +244,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "eb04239dd5",
+      "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/804",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/eb04239dd56ffe9cf14d8e46154970084a9760f7"
+    },
     {
       "sha": "b38585b6df",
       "message": "fix: set a live config key back to its default when it leaves spec.config (#539)",

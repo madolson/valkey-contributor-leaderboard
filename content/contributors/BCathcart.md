@@ -2,13 +2,14 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 184,
+  "score": 186,
   "commit_count": 49,
-  "review_count": 135,
+  "review_count": 137,
   "repos": [
     "valkey",
     "valkey-doc",
     "valkey-io.github.io",
+    "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
@@ -406,6 +407,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d538154c07",
+      "message": "Opt in to forkless save on Valkey 9.2 (#136)",
+      "date": "2026-12-10",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/d538154c07b92c349d33445400fc71c0c2cd5744"
+    },
+    {
+      "sha": "6b806eb189",
+      "message": "Enforce numeric configuration bounds in module load arguments (#1825)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1825",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6b806eb1896b4aad8003c67977ac15df27bfa4cd"
+    },
     {
       "sha": "e528b35de4",
       "message": "Catch uninitialized variables: member-init clang-tidy gate and pattern stack init (#1789)",

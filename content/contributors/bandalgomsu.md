@@ -2,8 +2,8 @@
   "title": "bandalgomsu",
   "login": "bandalgomsu",
   "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-  "score": 39,
-  "commit_count": 39,
+  "score": 41,
+  "commit_count": 41,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,22 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "6b806eb189",
+      "message": "Enforce numeric configuration bounds in module load arguments (#1825)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1825",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6b806eb1896b4aad8003c67977ac15df27bfa4cd"
+    },
+    {
+      "sha": "efceec8b95",
+      "message": "Drain index HugeFlatHashMaps from server cron (#1717)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1717",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/efceec8b95ec3013fb25e156dce048bd28217004"
+    },
     {
       "sha": "202962c833",
       "message": "Fix Drop KNN results with missing or invalid current vectors (#1613)",

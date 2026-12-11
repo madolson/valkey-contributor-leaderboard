@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 395,
+  "score": 400,
   "commit_count": 117,
-  "review_count": 278,
+  "review_count": 283,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -952,6 +952,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c12a21ddb0",
+      "message": "perf(python): build the async client's FFI instance once (#8102)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8102",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c12a21ddb0eaf9d729ab13e8fd40009e0f00e155"
+    },
+    {
+      "sha": "b5e3ae5d00",
+      "message": "feat(java): propagate OpenTelemetry parent span context (#7747)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7747",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b5e3ae5d006226e81745ada542631d261833e342"
+    },
+    {
+      "sha": "8d83b9e942",
+      "message": "fix(python): avoid CFFI deadlocks during GC (#8026)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8026",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8d83b9e942dae43747383f525458e7a628183ea6"
+    },
+    {
+      "sha": "c4182d6e7d",
+      "message": "feat(core): route FalkorDB graph commands (#7904)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7904",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c4182d6e7dcf4fec23129818ac1baff2d8f03c65"
+    },
+    {
+      "sha": "0deb47ddfa",
+      "message": "test: add Assert.Ok for OK replies (#699)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/699",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0deb47ddfa5f8232514bad5033f16d022781bf6c"
+    },
     {
       "sha": "f1fe61f6a1",
       "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",

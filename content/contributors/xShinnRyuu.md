@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 611,
-  "commit_count": 199,
-  "review_count": 412,
+  "score": 617,
+  "commit_count": 203,
+  "review_count": 414,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,38 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "00d8bfb6a0",
+      "message": "refactor(python): remove the unused sync _handle_command_response and its handlers (#8098)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8098",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/00d8bfb6a0c29aba900c5b40c75d287fd293b69b"
+    },
+    {
+      "sha": "c12a21ddb0",
+      "message": "perf(python): build the async client's FFI instance once (#8102)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8102",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c12a21ddb0eaf9d729ab13e8fd40009e0f00e155"
+    },
+    {
+      "sha": "2b1cd3ffd3",
+      "message": "test(ffi): give each test server its own port and wait for it to answer PING (#7933)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7933",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2b1cd3ffd3e640dc66b8ed2b2ebe48d745740634"
+    },
+    {
+      "sha": "f6e942d8af",
+      "message": "fix(go): send whole-second EXPIRE TTLs of 1,000,000 s or more as integers (#8072)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8072",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f6e942d8af857e11984411a9310cfe813e947ea9"
+    },
     {
       "sha": "52cb748054",
       "message": "fix(core): skip non-covered slots in cluster scan in linear time (#7961)",
@@ -1609,6 +1641,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "adb6a1b15d",
+      "message": "build(deps): bump markdown-it from 14.2.0 to 14.3.3 in /node (#7405)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7405",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/adb6a1b15d42c28f6a43aa5c4de9533a2d8f5b9f"
+    },
+    {
+      "sha": "5947639a66",
+      "message": "build(deps): bump protobufjs from 7.6.5 to 7.6.6 in /node/pm-and-types-tests/depend-on-glide-dependent (#8132)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8132",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5947639a6629820661a82822019355411543ece0"
+    },
+    {
+      "sha": "60946e8cc4",
+      "message": "build(deps-dev): bump brace-expansion from 5.0.7 to 5.1.4 (#8047)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8047",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/60946e8cc4861eb4e7a4b6df3e6fc5254e22494a"
+    },
+    {
+      "sha": "0deb47ddfa",
+      "message": "test: add Assert.Ok for OK replies (#699)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/699",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0deb47ddfa5f8232514bad5033f16d022781bf6c"
+    },
+    {
+      "sha": "7c34d2cb7d",
+      "message": "chore(deps): bump the patch-updates group with 3 updates (#709)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/709",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7c34d2cb7d24b5c4d3467c416bfd1830ef86ba6e"
+    },
+    {
+      "sha": "88c932b52f",
+      "message": "Bump the patch-updates group with 1 update (#710)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/710",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/88c932b52fb50a7c6767669d24625f98c22a2c86"
+    },
+    {
+      "sha": "70cba8528a",
+      "message": "chore(deps): bump valkey-glide from `4ff8d1e` to `ce26538` (#711)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/711",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/70cba8528a80077eba1eaa36748edadad8c72643"
+    },
+    {
+      "sha": "7d3cab1984",
+      "message": "fix(ci): bump serde_json and serde and refresh the coverage baseline (#722)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7d3cab1984891d086d489cc5bccb507623fe765b"
+    },
     {
       "sha": "f1fe61f6a1",
       "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",

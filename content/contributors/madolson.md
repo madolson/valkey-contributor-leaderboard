@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1195,
-  "commit_count": 328,
-  "review_count": 867,
+  "score": 1199,
+  "commit_count": 329,
+  "review_count": 870,
   "repos": [
     ".github",
     "assets",
@@ -30,6 +30,14 @@
       "repo": "valkey-io.github.io",
       "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/822",
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/d8ce67b2d1757be9631d6424c7fd5e84b03a3b9f"
+    },
+    {
+      "sha": "0cab039d76",
+      "message": "Split list-form tags in start_server, tags and test (#5791)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5791",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0cab039d76d100352d5317fffa81abf1683276d9"
     },
     {
       "sha": "09991e12f1",
@@ -2649,6 +2657,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fde92dbe4b",
+      "message": "Fix process title test to respect PROG_SUFFIX (#4802)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4802",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fde92dbe4b504f66e5af222efbcd2834b60ef1b0"
+    },
+    {
+      "sha": "4faf757dd6",
+      "message": "Remove direct reference to conn->fd and use the connection abstraction (#929)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/929",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4faf757dd6b7498d8de4dfc065af65b5b823d5e9"
+    },
+    {
+      "sha": "0da2be59b1",
+      "message": "Update `CLUSTER HELP` command (#5347)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5347",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0da2be59b1f080fae7b2858dd27656af27dddc78"
+    },
     {
       "sha": "c436cab4af",
       "message": "Fix timers when the clock jumps backwards (#5203)",

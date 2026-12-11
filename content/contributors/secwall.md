@@ -2,8 +2,8 @@
   "title": "secwall",
   "login": "secwall",
   "avatar_url": "https://avatars.githubusercontent.com/u/1869308?v=4",
-  "score": 49,
-  "commit_count": 46,
+  "score": 52,
+  "commit_count": 49,
   "review_count": 3,
   "repos": [
     "valkey",
@@ -12,6 +12,30 @@
     "valkey-luau"
   ],
   "commit_list": [
+    {
+      "sha": "3f2b5f43c0",
+      "message": "Skip new debug test from upstream (#41)",
+      "date": "2026-12-10",
+      "repo": "valkey-lua5.5",
+      "pr_url": "https://github.com/valkey-io/valkey-lua5.5/pull/41",
+      "commit_url": "https://github.com/valkey-io/valkey-lua5.5/commit/3f2b5f43c062fc60aa98b692b13533cec3a5fa2b"
+    },
+    {
+      "sha": "99282c487f",
+      "message": "Skip new debug test from upstream (#97)",
+      "date": "2026-12-10",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/97",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/99282c487f2e611e875f4de53ad190b9d1f8591d"
+    },
+    {
+      "sha": "8054dc093a",
+      "message": "Skip new debug test from upstream",
+      "date": "2026-12-10",
+      "repo": "valkey-luau",
+      "pr_url": "https://github.com/valkey-io/valkey-luau/pull/47",
+      "commit_url": "https://github.com/valkey-io/valkey-luau/commit/8054dc093aafdef77c46f97a615eb65b7e2b5fd1"
+    },
     {
       "sha": "1518fca5a8",
       "message": "Skip even more debug tests from upstream (#40)",

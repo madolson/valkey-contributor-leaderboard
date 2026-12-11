@@ -2,9 +2,9 @@
   "title": "JasonLi314",
   "login": "JasonLi314",
   "avatar_url": "https://avatars.githubusercontent.com/u/47095666?v=4",
-  "score": 16,
+  "score": 17,
   "commit_count": 12,
-  "review_count": 4,
+  "review_count": 5,
   "repos": [
     "valkey-search"
   ],
@@ -107,6 +107,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "efceec8b95",
+      "message": "Drain index HugeFlatHashMaps from server cron (#1717)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1717",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/efceec8b95ec3013fb25e156dce048bd28217004"
+    },
     {
       "sha": "e528b35de4",
       "message": "Catch uninitialized variables: member-init clang-tidy gate and pattern stack init (#1789)",

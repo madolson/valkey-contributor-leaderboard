@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 238,
+  "score": 239,
   "commit_count": 53,
-  "review_count": 185,
+  "review_count": 186,
   "repos": [
     "valkey",
     "valkey-container",
@@ -440,6 +440,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3c9aec18b5",
+      "message": "Avoid DNS lookups on musl in the Sentinel quoting tests (#5873)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5873",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3c9aec18b5462c815c2b14064c5fd218f51fe5c0"
+    },
     {
       "sha": "a808a77aa1",
       "message": "Use batched hashtable lookup for hash TTL queries, GEOPOS and GEOHASH (#4638)",

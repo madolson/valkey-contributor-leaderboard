@@ -2,14 +2,22 @@
   "title": "naglera",
   "login": "naglera",
   "avatar_url": "https://avatars.githubusercontent.com/u/58042354?v=4",
-  "score": 45,
-  "commit_count": 23,
+  "score": 46,
+  "commit_count": 24,
   "review_count": 22,
   "repos": [
     "valkey",
     "valkey-doc"
   ],
   "commit_list": [
+    {
+      "sha": "4faf757dd6",
+      "message": "Remove direct reference to conn->fd and use the connection abstraction (#929)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/929",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4faf757dd6b7498d8de4dfc065af65b5b823d5e9"
+    },
     {
       "sha": "dcf32220c9",
       "message": "handle prefetch-batch-max-size config update from zero to positive value (#2328)",

@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 158,
+  "score": 160,
   "commit_count": 82,
-  "review_count": 76,
+  "review_count": 78,
   "repos": [
     "valkey-admin"
   ],
@@ -667,6 +667,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e3a5bdc18b",
+      "message": "fix(send-command): split command arguments like valkey-cli does (#622)",
+      "date": "2026-12-10",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/622",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/e3a5bdc18b28db0b7012b3bf83f36805ab044ba9"
+    },
+    {
+      "sha": "73e072add6",
+      "message": "Add cluster topology to the MCP server (#624)",
+      "date": "2026-12-10",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/624",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/73e072add6480afe967116880a58512df2f2054b"
+    },
     {
       "sha": "fff306db9a",
       "message": "Add command logs to the MCP server (#616)",

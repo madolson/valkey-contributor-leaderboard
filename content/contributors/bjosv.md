@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 351,
+  "score": 353,
   "commit_count": 149,
-  "review_count": 202,
+  "review_count": 204,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "eb04239dd5",
+      "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/804",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/eb04239dd56ffe9cf14d8e46154970084a9760f7"
+    },
+    {
+      "sha": "9047f5445a",
+      "message": "docs: link the roadmap from the README (#801)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/801",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/9047f5445a3c0d6c4240876147e3c5806806b05d"
+    },
     {
       "sha": "f7d2182a8c",
       "message": "docs: document the operator's metrics and how to scrape them (#750)",

@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 91,
+  "score": 94,
   "commit_count": 22,
-  "review_count": 69,
+  "review_count": 72,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -191,6 +191,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "49227776c6",
+      "message": "docs(php): periodic checks interval for ValkeyGlideCluster (#419)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/419",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/49227776c69cf64de6ef6bbdc71d7e3ae3ccc52f"
+    },
+    {
+      "sha": "fd4757f60c",
+      "message": "docs(php): cluster scan error handling and resumable cursor (#420)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/420",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/fd4757f60c1b053da4201aa38306c45e5e3b686e"
+    },
+    {
+      "sha": "62ed1452f3",
+      "message": "docs(php): document persistent-client counters in getStatistics() (#413)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/413",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/62ed1452f3bde29bd61f4e6aca042e5f3ed27dd9"
+    },
     {
       "sha": "696639c2fa",
       "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#471)",

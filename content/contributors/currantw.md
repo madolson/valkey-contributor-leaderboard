@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 452,
-  "commit_count": 249,
-  "review_count": 203,
+  "score": 456,
+  "commit_count": 250,
+  "review_count": 206,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "0deb47ddfa",
+      "message": "test: add Assert.Ok for OK replies (#699)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/699",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/0deb47ddfa5f8232514bad5033f16d022781bf6c"
+    },
     {
       "sha": "07bc1ff67b",
       "message": "test: add `Assert.Equal` overloads for `ValkeyResult` (#679)",
@@ -2009,6 +2017,78 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "adb6a1b15d",
+      "message": "build(deps): bump markdown-it from 14.2.0 to 14.3.3 in /node (#7405)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7405",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/adb6a1b15d42c28f6a43aa5c4de9533a2d8f5b9f"
+    },
+    {
+      "sha": "5947639a66",
+      "message": "build(deps): bump protobufjs from 7.6.5 to 7.6.6 in /node/pm-and-types-tests/depend-on-glide-dependent (#8132)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8132",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5947639a6629820661a82822019355411543ece0"
+    },
+    {
+      "sha": "60946e8cc4",
+      "message": "build(deps-dev): bump brace-expansion from 5.0.7 to 5.1.4 (#8047)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8047",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/60946e8cc4861eb4e7a4b6df3e6fc5254e22494a"
+    },
+    {
+      "sha": "7c34d2cb7d",
+      "message": "chore(deps): bump the patch-updates group with 3 updates (#709)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/709",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7c34d2cb7d24b5c4d3467c416bfd1830ef86ba6e"
+    },
+    {
+      "sha": "88c932b52f",
+      "message": "Bump the patch-updates group with 1 update (#710)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/710",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/88c932b52fb50a7c6767669d24625f98c22a2c86"
+    },
+    {
+      "sha": "70cba8528a",
+      "message": "chore(deps): bump valkey-glide from `4ff8d1e` to `ce26538` (#711)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/711",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/70cba8528a80077eba1eaa36748edadad8c72643"
+    },
+    {
+      "sha": "7d3cab1984",
+      "message": "fix(ci): bump serde_json and serde and refresh the coverage baseline (#722)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7d3cab1984891d086d489cc5bccb507623fe765b"
+    },
+    {
+      "sha": "7d3cab1984",
+      "message": "fix(ci): bump serde_json and serde and refresh the coverage baseline (#722)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7d3cab1984891d086d489cc5bccb507623fe765b"
+    },
+    {
+      "sha": "30a790582f",
+      "message": "refactor(php): send FT.ALIAS* as custom commands (#531)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/531",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/30a790582f2b65498564d51febf8bd7a19785eb9"
+    },
     {
       "sha": "52db7a6cd6",
       "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#514)",

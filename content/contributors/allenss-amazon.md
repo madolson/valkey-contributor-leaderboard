@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 393,
+  "score": 394,
   "commit_count": 115,
-  "review_count": 278,
+  "review_count": 279,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "efceec8b95",
+      "message": "Drain index HugeFlatHashMaps from server cron (#1717)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1717",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/efceec8b95ec3013fb25e156dce048bd28217004"
+    },
     {
       "sha": "db26a22af3",
       "message": "Keep integration test ports below the ephemeral range (#1807)",

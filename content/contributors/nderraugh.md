@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 152,
+  "score": 153,
   "commit_count": 46,
-  "review_count": 106,
+  "review_count": 107,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -383,6 +383,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8d83b9e942",
+      "message": "fix(python): avoid CFFI deadlocks during GC (#8026)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8026",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8d83b9e942dae43747383f525458e7a628183ea6"
+    },
     {
       "sha": "07d93c7a17",
       "message": "test(python): use the harness standalone server in free-threading tests (#7909)",

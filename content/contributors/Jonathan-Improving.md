@@ -2,8 +2,8 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 42,
-  "commit_count": 30,
+  "score": 44,
+  "commit_count": 32,
   "review_count": 12,
   "repos": [
     "valkey-developer-resources",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "7d3cab1984",
+      "message": "fix(ci): bump serde_json and serde and refresh the coverage baseline (#722)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/722",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7d3cab1984891d086d489cc5bccb507623fe765b"
+    },
+    {
+      "sha": "30a790582f",
+      "message": "refactor(php): send FT.ALIAS* as custom commands (#531)",
+      "date": "2026-12-10",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/531",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/30a790582f2b65498564d51febf8bd7a19785eb9"
+    },
     {
       "sha": "55f2446dec",
       "message": "docs(ruby): describe the shared module-server CI action (#465)",

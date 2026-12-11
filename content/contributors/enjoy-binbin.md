@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1059,
+  "score": 1060,
   "commit_count": 407,
-  "review_count": 652,
+  "review_count": 653,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -3272,6 +3272,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0cab039d76",
+      "message": "Split list-form tags in start_server, tags and test (#5791)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5791",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0cab039d76d100352d5317fffa81abf1683276d9"
+    },
     {
       "sha": "864ec42c53",
       "message": "Fix sentinel hello epoch test when run after other units (#5712)",

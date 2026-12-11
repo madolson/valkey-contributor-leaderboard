@@ -2,8 +2,8 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 134,
-  "commit_count": 55,
+  "score": 135,
+  "commit_count": 56,
   "review_count": 79,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "0da2be59b1",
+      "message": "Update `CLUSTER HELP` command (#5347)",
+      "date": "2026-12-10",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5347",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0da2be59b1f080fae7b2858dd27656af27dddc78"
+    },
     {
       "sha": "15de98769d",
       "message": "Remove freed rdb-channel client from replicas_waiting_psync (#4962)",

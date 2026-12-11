@@ -2,9 +2,9 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 128,
-  "commit_count": 68,
-  "review_count": 60,
+  "score": 131,
+  "commit_count": 69,
+  "review_count": 62,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -17,6 +17,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "d538154c07",
+      "message": "Opt in to forkless save on Valkey 9.2 (#136)",
+      "date": "2026-12-10",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/d538154c07b92c349d33445400fc71c0c2cd5744"
+    },
     {
       "sha": "e5358570e7",
       "message": "Opt in to forkless save on Valkey 9.2 (#129)",
@@ -563,6 +571,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6b806eb189",
+      "message": "Enforce numeric configuration bounds in module load arguments (#1825)",
+      "date": "2026-12-10",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1825",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/6b806eb1896b4aad8003c67977ac15df27bfa4cd"
+    },
+    {
+      "sha": "48be54ab7f",
+      "message": "Add a wait for an AOF rewrite to finish and fix waitForReplicaOffsetToSyncUp (#17)",
+      "date": "2026-12-10",
+      "repo": "valkey-test-framework",
+      "pr_url": "https://github.com/valkey-io/valkey-test-framework/pull/17",
+      "commit_url": "https://github.com/valkey-io/valkey-test-framework/commit/48be54ab7f65b1acba5d15c38299c22b1da5e1e4"
+    },
     {
       "sha": "49316caf7d",
       "message": "Declare support for atomic slot migration (#135)",

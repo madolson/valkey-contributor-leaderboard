@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 505,
-  "commit_count": 186,
-  "review_count": 319,
+  "score": 507,
+  "commit_count": 187,
+  "review_count": 320,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -21,6 +21,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "3c9aec18b5",
+      "message": "Avoid DNS lookups on musl in the Sentinel quoting tests (#5873)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5873",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3c9aec18b5462c815c2b14064c5fd218f51fe5c0"
+    },
     {
       "sha": "9c977542fc",
       "message": "Disallow CLUSTER REPLICATE inside scripts (CVE-2026-125947) (#5824)",
@@ -1511,6 +1519,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d538154c07",
+      "message": "Opt in to forkless save on Valkey 9.2 (#136)",
+      "date": "2026-12-10",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/d538154c07b92c349d33445400fc71c0c2cd5744"
+    },
     {
       "sha": "8e6f10e126",
       "message": "Automated Updates for Valkey Bundle (#136)",

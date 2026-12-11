@@ -2,14 +2,46 @@
   "title": "kvoli",
   "login": "kvoli",
   "avatar_url": "https://github.com/kvoli.png?size=64",
-  "score": 4,
+  "score": 8,
   "commit_count": 0,
-  "review_count": 4,
+  "review_count": 8,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "21e21f7a76",
+      "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/785",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/21e21f7a76a52eab124367c2ea5f8251e6fd9d05"
+    },
+    {
+      "sha": "21e21f7a76",
+      "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/785",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/21e21f7a76a52eab124367c2ea5f8251e6fd9d05"
+    },
+    {
+      "sha": "21e21f7a76",
+      "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/785",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/21e21f7a76a52eab124367c2ea5f8251e6fd9d05"
+    },
+    {
+      "sha": "21e21f7a76",
+      "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",
+      "date": "2026-12-10",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/785",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/21e21f7a76a52eab124367c2ea5f8251e6fd9d05"
+    },
     {
       "sha": "bb3d8f4cd9",
       "message": "ci(e2e): pin kind to v0.33.0 and fail on a bad download (#786)",
