@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 186,
+  "score": 187,
   "commit_count": 49,
-  "review_count": 137,
+  "review_count": 138,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -407,6 +407,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d83472278d",
+      "message": "Fix flaky eviction test under random eviction policies (#1466)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1466",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d83472278d6604d93adfe0a8b84b4cc333e34199"
+    },
     {
       "sha": "d538154c07",
       "message": "Opt in to forkless save on Valkey 9.2 (#136)",

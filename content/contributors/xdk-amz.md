@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 53,
-  "commit_count": 9,
-  "review_count": 44,
+  "score": 57,
+  "commit_count": 10,
+  "review_count": 47,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -13,6 +13,14 @@
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "8522802fe3",
+      "message": "Handle aeWait errors in connSocketBlockingConnect (#3603)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3603",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8522802fe32a9b92231c3a1dbf1592aa5722c753"
+    },
     {
       "sha": "aca3618871",
       "message": "Add set command scenarios with server-side throughput (#101)",
@@ -87,6 +95,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8c22b98c7e",
+      "message": "Detect a certificate appended to a TLS file on auto-reload (#4998)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4998",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8c22b98c7ebb5aa1086dbb5a90eb9280c1d52969"
+    },
+    {
+      "sha": "011661c4cb",
+      "message": "Fix valkey-benchmark crash with --precision 0 (#5011)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5011",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/011661c4cb827f8aefa044b53f27c0f6fd0b7f35"
+    },
+    {
+      "sha": "dbae7fc85a",
+      "message": "Fix valkey-benchmark --precision help text (#5010)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5010",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dbae7fc85a81fad5410742d49006a0c60ae199c0"
+    },
     {
       "sha": "9453530d41",
       "message": "Keep a selector's databases when a db= list is rejected (#5649)",

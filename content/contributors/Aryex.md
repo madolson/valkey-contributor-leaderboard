@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 440,
+  "score": 446,
   "commit_count": 176,
-  "review_count": 264,
+  "review_count": 270,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1426,6 +1426,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a90f2c63ef",
+      "message": "docs(python): correct redis-py migration examples (#430)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/430",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/a90f2c63ef530feeff70fe42b042cf585d17d8a4"
+    },
+    {
+      "sha": "9c267d8f6c",
+      "message": "docs(jedis): document standalone JedisPool support (#422)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/422",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/9c267d8f6c411a5c5c73e57befc1356bb2bc3d18"
+    },
+    {
+      "sha": "540e96312f",
+      "message": "docs(php): fix stale PHP documentation for the 1.3.0 release (#424)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/424",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/540e96312f8bbab41ebe1fb37d6e82ba737baa92"
+    },
+    {
+      "sha": "ef053d570f",
+      "message": "feat(ruby): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#479)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/479",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ef053d570f26b8d30021d61dca63f4c37c69a5d7"
+    },
+    {
+      "sha": "4815d862b7",
+      "message": "chore(ruby): add route_info to the CmdInfo FFI struct (#472)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/472",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/4815d862b70a62ec3ec834ee6c00fe70187efbf7"
+    },
+    {
+      "sha": "32b3fa8c3a",
+      "message": "test(ruby): filter OTel test spans by per-test trace id (#435)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/435",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/32b3fa8c3a8707cdb63f56cc2899ab334deb13b0"
+    },
     {
       "sha": "9a141c80cb",
       "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",

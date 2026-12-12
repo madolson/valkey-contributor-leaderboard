@@ -2,8 +2,8 @@
   "title": "PingXie",
   "login": "PingXie",
   "avatar_url": "https://avatars.githubusercontent.com/u/11568491?v=4",
-  "score": 239,
-  "commit_count": 45,
+  "score": 240,
+  "commit_count": 46,
   "review_count": 194,
   "repos": [
     "valkey",
@@ -16,6 +16,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "38d95997e5",
+      "message": "Fix 32-bit atomic linking on powerpc (#663)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/663",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/38d95997e514982f757723bfb948d017e5fe844a"
+    },
     {
       "sha": "699c64e3e0",
       "message": " Update provenance guard action to require near-duplicate evidence for fuzzy provenance matches (#3933)",

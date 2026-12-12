@@ -2,14 +2,30 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey-glide",
     "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "a90f2c63ef",
+      "message": "docs(python): correct redis-py migration examples (#430)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/430",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/a90f2c63ef530feeff70fe42b042cf585d17d8a4"
+    },
+    {
+      "sha": "9c267d8f6c",
+      "message": "docs(jedis): document standalone JedisPool support (#422)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/422",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/9c267d8f6c411a5c5c73e57befc1356bb2bc3d18"
+    },
     {
       "sha": "d7db66cdc1",
       "message": "perf(python): reduce memory overhead of Trio futures (#7823)",

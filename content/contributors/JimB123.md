@@ -2,9 +2,9 @@
   "title": "JimB123",
   "login": "JimB123",
   "avatar_url": "https://avatars.githubusercontent.com/u/7267136?v=4",
-  "score": 126,
+  "score": 127,
   "commit_count": 34,
-  "review_count": 92,
+  "review_count": 93,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -285,6 +285,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8e0a08f74f",
+      "message": "Fix FAST expire cycle ignoring a high stale percentage (#5734)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5734",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8e0a08f74f2e40126df999502824b6254f7037cd"
+    },
     {
       "sha": "efb7de7e97",
       "message": "Don't busy-wait in kvstoreIncrementallyRehash on a paused hash table (#5547)",

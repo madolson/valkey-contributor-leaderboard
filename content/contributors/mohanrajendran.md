@@ -2,9 +2,9 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 42,
+  "score": 43,
   "commit_count": 18,
-  "review_count": 24,
+  "review_count": 25,
   "repos": [
     "valkey-json",
     "valkey-search"
@@ -156,6 +156,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "98c6e85551",
+      "message": "Reject odd PARAMS counts in FT.AGGREGATE and FT.HYBRID (#1813)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1813",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/98c6e85551ba8db61508d30110934a36544c4d09"
+    },
     {
       "sha": "cf8740c20b",
       "message": "Require GCC 13 (#1657)",

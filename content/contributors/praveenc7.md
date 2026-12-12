@@ -2,14 +2,30 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 18,
-  "commit_count": 18,
+  "score": 20,
+  "commit_count": 20,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "32903b150f",
+      "message": "fix: fill the httpGet, grpc and serviceAccount defaults the API server stores (#825)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/825",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/32903b150f519b3ee721d91365f5144cbe638b4e"
+    },
+    {
+      "sha": "54d74f7c6a",
+      "message": "fix: without persistence, take over an orphaned replica while another shard's roll waits (#812)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/812",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/54d74f7c6a3638229e1b024888c2a5cc0ddd8ac2"
+    },
     {
       "sha": "21e21f7a76",
       "message": "fix: re-introduce a moved member to every node that still lists its old address (#785)",

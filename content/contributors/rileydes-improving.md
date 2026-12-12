@@ -2,14 +2,22 @@
   "title": "rileydes-improving",
   "login": "rileydes-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey-developer-resources",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "98c6e85551",
+      "message": "Reject odd PARAMS counts in FT.AGGREGATE and FT.HYBRID (#1813)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1813",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/98c6e85551ba8db61508d30110934a36544c4d09"
+    },
     {
       "sha": "db26a22af3",
       "message": "Keep integration test ports below the ephemeral range (#1807)",

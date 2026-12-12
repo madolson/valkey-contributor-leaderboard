@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 135,
+  "score": 137,
   "commit_count": 56,
-  "review_count": 79,
+  "review_count": 81,
   "repos": [
     "valkey",
     "valkey-container",
@@ -461,6 +461,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1738801b1f",
+      "message": "Deflake Backlog cursor stays pinned repl-compression test (#5009)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5009",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1738801b1f4599e30f6fb610e3af82c280addcf6"
+    },
+    {
+      "sha": "3125f51156",
+      "message": "Fix breakpoint list corruption when deleting a Lua debugger breakpoint (#5058)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5058",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3125f5115634db45c745c9e7730651d079f351f2"
+    },
     {
       "sha": "a66eb90c01",
       "message": "Avoid copying the whole set in SPOP with count >= set size (#5502)",

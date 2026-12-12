@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 239,
+  "score": 244,
   "commit_count": 53,
-  "review_count": 186,
+  "review_count": 191,
   "repos": [
     "valkey",
     "valkey-container",
@@ -447,6 +447,46 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5873",
       "commit_url": "https://github.com/valkey-io/valkey/commit/3c9aec18b5462c815c2b14064c5fd218f51fe5c0"
+    },
+    {
+      "sha": "8522802fe3",
+      "message": "Handle aeWait errors in connSocketBlockingConnect (#3603)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3603",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8522802fe32a9b92231c3a1dbf1592aa5722c753"
+    },
+    {
+      "sha": "fb39a9b1a3",
+      "message": "Parse the server INFO buffer in place in VM_GetServerInfo (#3991)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3991",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fb39a9b1a3fefb058983ac811e39fcadb42b1875"
+    },
+    {
+      "sha": "38d95997e5",
+      "message": "Fix 32-bit atomic linking on powerpc (#663)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/663",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/38d95997e514982f757723bfb948d017e5fe844a"
+    },
+    {
+      "sha": "011661c4cb",
+      "message": "Fix valkey-benchmark crash with --precision 0 (#5011)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5011",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/011661c4cb827f8aefa044b53f27c0f6fd0b7f35"
+    },
+    {
+      "sha": "1738801b1f",
+      "message": "Deflake Backlog cursor stays pinned repl-compression test (#5009)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5009",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1738801b1f4599e30f6fb610e3af82c280addcf6"
     },
     {
       "sha": "a808a77aa1",

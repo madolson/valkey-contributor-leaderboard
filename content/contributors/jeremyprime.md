@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 400,
+  "score": 402,
   "commit_count": 117,
-  "review_count": 283,
+  "review_count": 285,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -952,6 +952,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d10ebc24d4",
+      "message": "test(ffi): import TcpListener in the device region test (#8156)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8156",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d10ebc24d4d2c3924bd7f9e07ab295ae25bf4dec"
+    },
+    {
+      "sha": "c8c764e47a",
+      "message": "perf(python): reuse the sync client's FFI instance in ClientPool (#8099)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8099",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c764e47a0748c94a1818707e3270560c986505"
+    },
     {
       "sha": "c12a21ddb0",
       "message": "perf(python): build the async client's FFI instance once (#8102)",

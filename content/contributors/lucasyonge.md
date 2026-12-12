@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 31,
+  "score": 34,
   "commit_count": 5,
-  "review_count": 26,
+  "review_count": 29,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "dbae7fc85a",
+      "message": "Fix valkey-benchmark --precision help text (#5010)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5010",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dbae7fc85a81fad5410742d49006a0c60ae199c0"
+    },
+    {
+      "sha": "4ac26ab9a3",
+      "message": "valkey-benchmark: fix cluster node pointer array allocation size (#4615)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4615",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4ac26ab9a3ea53f6f1d057c2e7cce5d82cc3b180"
+    },
+    {
+      "sha": "e76947e5d1",
+      "message": "ci: add release workflow publishing multi-arch images to GHCR (#68)",
+      "date": "2026-12-11",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/68",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/e76947e5d119671891cc0cd5bcc515dc2a8d741a"
+    },
     {
       "sha": "c703c563ac",
       "message": "Fix silent truncation of fan-out commands beyond 256 keys (#82)",

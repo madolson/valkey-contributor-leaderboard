@@ -2,13 +2,21 @@
   "title": "choksi2212",
   "login": "choksi2212",
   "avatar_url": "https://avatars.githubusercontent.com/u/162600900?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "f242f2cb7a",
+      "message": "fix(tls): keep a clientAuth roll from stalling on not-yet-restarted pods (#516)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/516",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f242f2cb7ab3b241d95d94e0ecea0a0d7fd41128"
+    },
     {
       "sha": "41647ff3d5",
       "message": "fix(controller): surface asynchronous slot-migration failures instead of silently re-issuing them (#517)",

@@ -2,8 +2,8 @@
   "title": "bandalgomsu",
   "login": "bandalgomsu",
   "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-  "score": 41,
-  "commit_count": 41,
+  "score": 42,
+  "commit_count": 42,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "d83472278d",
+      "message": "Fix flaky eviction test under random eviction policies (#1466)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1466",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d83472278d6604d93adfe0a8b84b4cc333e34199"
+    },
     {
       "sha": "6b806eb189",
       "message": "Enforce numeric configuration bounds in module load arguments (#1825)",

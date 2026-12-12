@@ -2,13 +2,21 @@
   "title": "rapsealk",
   "login": "rapsealk",
   "avatar_url": "https://avatars.githubusercontent.com/u/14137676?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "d8de76fcc2",
+      "message": "fix(core): stop the reconnect loop when its connection is no longer owned (#7810)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7810",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d8de76fcc2fa118f3fe9f7e2be577108433ffa6d"
+    },
     {
       "sha": "0a56675d3a",
       "message": "fix(java): guard `GLIDE_TOKIO_WORKER_THREADS` parsing against zero and overflow (#7774)",

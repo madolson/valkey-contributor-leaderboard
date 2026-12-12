@@ -2,14 +2,23 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 50,
-  "commit_count": 50,
+  "score": 51,
+  "commit_count": 51,
   "review_count": 0,
   "repos": [
     "valkey-glide",
-    "valkey-glide-php"
+    "valkey-glide-php",
+    "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "4815d862b7",
+      "message": "chore(ruby): add route_info to the CmdInfo FFI struct (#472)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/472",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/4815d862b70a62ec3ec834ee6c00fe70187efbf7"
+    },
     {
       "sha": "38e8c628b1",
       "message": "build: pass --locked to the cargo builds of the FFI library (#486)",

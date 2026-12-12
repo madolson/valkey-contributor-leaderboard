@@ -2,13 +2,21 @@
   "title": "cueon",
   "login": "cueon",
   "avatar_url": "https://avatars.githubusercontent.com/u/63178849?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "8e0a08f74f",
+      "message": "Fix FAST expire cycle ignoring a high stale percentage (#5734)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5734",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8e0a08f74f2e40126df999502824b6254f7037cd"
+    },
     {
       "sha": "41f873f020",
       "message": "Send tracking invalidation on SWAPDB (#5690)",

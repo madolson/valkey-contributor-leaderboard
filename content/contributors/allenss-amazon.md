@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 394,
+  "score": 396,
   "commit_count": 115,
-  "review_count": 279,
+  "review_count": 281,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "49a4a70048",
+      "message": "Round calloc's total, not each element, to 16 bytes (#1818)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1818",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/49a4a7004889dd1c29937ee3015f7a9741ca05e3"
+    },
+    {
+      "sha": "98c6e85551",
+      "message": "Reject odd PARAMS counts in FT.AGGREGATE and FT.HYBRID (#1813)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1813",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/98c6e85551ba8db61508d30110934a36544c4d09"
+    },
     {
       "sha": "efceec8b95",
       "message": "Drain index HugeFlatHashMaps from server cron (#1717)",

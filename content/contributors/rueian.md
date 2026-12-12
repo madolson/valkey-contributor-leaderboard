@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 90,
+  "score": 95,
   "commit_count": 9,
-  "review_count": 81,
+  "review_count": 86,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b5a0d20736",
+      "message": "feat(valkeycompat): add IFEQ setters, XAutoClaimWithDeleted and StringCmd.Scan (#244)",
+      "date": "2026-12-12",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/244",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/b5a0d2073653cf5ff673176e5dc7e72e49a66626"
+    },
+    {
+      "sha": "b5a0d20736",
+      "message": "feat(valkeycompat): add IFEQ setters, XAutoClaimWithDeleted and StringCmd.Scan (#244)",
+      "date": "2026-12-12",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/244",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/b5a0d2073653cf5ff673176e5dc7e72e49a66626"
+    },
+    {
+      "sha": "f925a2764c",
+      "message": "docs: refresh the benchmark comparison with go-redis and GLIDE (#237)",
+      "date": "2026-12-12",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/237",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/f925a2764c93ef0b61b4459a34a2bd9944ff8e7b"
+    },
+    {
+      "sha": "ea9d599bf2",
+      "message": "test(valkeycompat): port missing go-redis specs and gate specs by server version (#243)",
+      "date": "2026-12-11",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/243",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/ea9d599bf22439f6af6e6c8a276694948df75c1a"
+    },
+    {
+      "sha": "572c49c216",
+      "message": "feat(valkeyotelgcp): add a ready-made Cloud Monitoring dashboard (#245)",
+      "date": "2026-12-11",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/245",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/572c49c216614c248752a5a875b48e93b9c28f4c"
+    },
     {
       "sha": "37d4210032",
       "message": "fix(om): strip json tag options when parsing struct schema (#236)",

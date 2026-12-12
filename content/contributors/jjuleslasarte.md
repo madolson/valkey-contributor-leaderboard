@@ -2,13 +2,21 @@
   "title": "jjuleslasarte",
   "login": "jjuleslasarte",
   "avatar_url": "https://avatars.githubusercontent.com/u/140852041?v=4",
-  "score": 9,
-  "commit_count": 7,
-  "review_count": 2,
+  "score": 11,
+  "commit_count": 8,
+  "review_count": 3,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "fb39a9b1a3",
+      "message": "Parse the server INFO buffer in place in VM_GetServerInfo (#3991)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3991",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fb39a9b1a3fefb058983ac811e39fcadb42b1875"
+    },
     {
       "sha": "32e3e81faf",
       "message": "Speed up HGETALL, HKEYS and HVALS with exact-length headers and fused bulk replies (#4417)",
@@ -67,6 +75,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8522802fe3",
+      "message": "Handle aeWait errors in connSocketBlockingConnect (#3603)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/3603",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8522802fe32a9b92231c3a1dbf1592aa5722c753"
+    },
     {
       "sha": "4669926ecf",
       "message": "Fix flaky EXEC command log tests (#4423)",

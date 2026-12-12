@@ -2,14 +2,79 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 12,
+  "score": 20,
   "commit_count": 0,
-  "review_count": 12,
+  "review_count": 20,
   "repos": [
-    "valkey-glide"
+    "valkey-glide",
+    "valkey-glide-ruby"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "9359f0e4cc",
+      "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8089",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9359f0e4cc8bde45fdda04d4171cbf7d5c2b7e13"
+    },
+    {
+      "sha": "9359f0e4cc",
+      "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8089",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9359f0e4cc8bde45fdda04d4171cbf7d5c2b7e13"
+    },
+    {
+      "sha": "d7302f5254",
+      "message": "fix(core): keep replica-required routes and cluster scans on replicas (#8091)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8091",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d7302f5254b7e39f32ce7c16581d3ee75e36fcd7"
+    },
+    {
+      "sha": "2c6ffe13bf",
+      "message": "fix(python): keep a MonitorClient's callback alive until the core stops calling it (#8101)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8101",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2c6ffe13bfeabe6fa9c1f3ad9fff2104c4d5117b"
+    },
+    {
+      "sha": "c51557d462",
+      "message": "fix(core): share GLIDE_TOKIO_WORKER_THREADS parsing between Java and the FFI (#8001)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8001",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c51557d4628e5134118b1b20a065553298b95a5d"
+    },
+    {
+      "sha": "3a48b72d86",
+      "message": "fix(python): make the credential provider registry lock reentrant (#8100)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8100",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3a48b72d86c5426fefcc42f40802564e4be78c0f"
+    },
+    {
+      "sha": "c8c764e47a",
+      "message": "perf(python): reuse the sync client's FFI instance in ClientPool (#8099)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8099",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c764e47a0748c94a1818707e3270560c986505"
+    },
+    {
+      "sha": "32b3fa8c3a",
+      "message": "test(ruby): filter OTel test spans by per-test trace id (#435)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/435",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/32b3fa8c3a8707cdb63f56cc2899ab334deb13b0"
+    },
     {
       "sha": "00d8bfb6a0",
       "message": "refactor(python): remove the unused sync _handle_command_response and its handlers (#8098)",

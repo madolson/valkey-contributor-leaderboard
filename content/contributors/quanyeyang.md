@@ -2,14 +2,22 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 28,
-  "commit_count": 21,
+  "score": 29,
+  "commit_count": 22,
   "review_count": 7,
   "repos": [
     "libvalkey",
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "5db0f23a87",
+      "message": "Fix idle IO thread restart after scaling back to one thread (#5227)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5227",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5db0f23a878ddd0fadc5b3fb2771a562303f484b"
+    },
     {
       "sha": "2b08b68386",
       "message": "Propagate consumers created by empty XREADGROUP, XCLAIM and XAUTOCLAIM (#4961)",

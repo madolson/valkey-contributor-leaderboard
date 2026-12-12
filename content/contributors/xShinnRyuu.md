@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 617,
-  "commit_count": 203,
-  "review_count": 414,
+  "score": 627,
+  "commit_count": 211,
+  "review_count": 416,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,70 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "9359f0e4cc",
+      "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8089",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9359f0e4cc8bde45fdda04d4171cbf7d5c2b7e13"
+    },
+    {
+      "sha": "d7302f5254",
+      "message": "fix(core): keep replica-required routes and cluster scans on replicas (#8091)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8091",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d7302f5254b7e39f32ce7c16581d3ee75e36fcd7"
+    },
+    {
+      "sha": "2c6ffe13bf",
+      "message": "fix(python): keep a MonitorClient's callback alive until the core stops calling it (#8101)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8101",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2c6ffe13bfeabe6fa9c1f3ad9fff2104c4d5117b"
+    },
+    {
+      "sha": "c51557d462",
+      "message": "fix(core): share GLIDE_TOKIO_WORKER_THREADS parsing between Java and the FFI (#8001)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8001",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c51557d4628e5134118b1b20a065553298b95a5d"
+    },
+    {
+      "sha": "3a48b72d86",
+      "message": "fix(python): make the credential provider registry lock reentrant (#8100)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8100",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3a48b72d86c5426fefcc42f40802564e4be78c0f"
+    },
+    {
+      "sha": "aa6fe629d9",
+      "message": "fix(node): raise protobufjs to 7.6.6 and patch npm dev advisories (#8136)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8136",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aa6fe629d9fa00b62e42b5f20eb6b09eb715d112"
+    },
+    {
+      "sha": "c8c764e47a",
+      "message": "perf(python): reuse the sync client's FFI instance in ClientPool (#8099)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8099",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c8c764e47a0748c94a1818707e3270560c986505"
+    },
+    {
+      "sha": "32b3fa8c3a",
+      "message": "test(ruby): filter OTel test spans by per-test trace id (#435)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/435",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/32b3fa8c3a8707cdb63f56cc2899ab334deb13b0"
+    },
     {
       "sha": "00d8bfb6a0",
       "message": "refactor(python): remove the unused sync _handle_command_response and its handlers (#8098)",
@@ -1641,6 +1705,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ab360f80e3",
+      "message": "build(deps): bump parking_lot from 0.12.5 to 0.13.0 in /java (#7726)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7726",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ab360f80e357bc61fd50bec9147a5a7fc1ed1747"
+    },
+    {
+      "sha": "47952696ed",
+      "message": "build(deps): bump parking_lot from 0.12.5 to 0.13.0 in /node/rust-client (#7728)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7728",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/47952696ed377857670ba1949471fc953e17e490"
+    },
+    {
+      "sha": "d8de76fcc2",
+      "message": "fix(core): stop the reconnect loop when its connection is no longer owned (#7810)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7810",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d8de76fcc2fa118f3fe9f7e2be577108433ffa6d"
+    },
+    {
+      "sha": "556c7fce46",
+      "message": "build(deps): bump tokio from 1.53.3 to 1.54.1 in /java in the minor-updates group across 1 directory (#7725)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7725",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/556c7fce4678e2804fb27fd3c0001a29a5011914"
+    },
+    {
+      "sha": "0d524639da",
+      "message": "build(deps): bump the minor-updates group across 1 directory with 5 updates (#7727)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7727",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d524639da2d40bfedb281d52cd3ccfde3cfca36"
+    },
+    {
+      "sha": "aba8b38646",
+      "message": "build(deps-dev): bump @types/node from 26.6.1 to 26.6.11 in /node/pm-and-types-tests/depend-on-glide-dependent in the patch-updates group across 1 directory (#7215)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7215",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aba8b38646de9ba844021d8c105f9108d5ae12a1"
+    },
+    {
+      "sha": "054e6c1d63",
+      "message": "build(deps-dev): bump the minor-updates group across 1 directory with 3 updates (#7829)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7829",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/054e6c1d6313be9626cf51485492c70947c849e5"
+    },
+    {
+      "sha": "13f0861087",
+      "message": "build(deps): bump uuid from 1.26.1 to 1.29.3 in /python/glide-async in the minor-updates group across 1 directory (#7325)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7325",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/13f086108788d5b5b1d5e9cdd8c151e46c7487aa"
+    },
+    {
+      "sha": "c2e3079889",
+      "message": "build(deps-dev): bump the minor-updates group across 1 directory with 4 updates (#7724)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7724",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c2e30798893c63a48beb4b2022ec5ab4ca45669f"
+    },
+    {
+      "sha": "d10ebc24d4",
+      "message": "test(ffi): import TcpListener in the device region test (#8156)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8156",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d10ebc24d4d2c3924bd7f9e07ab295ae25bf4dec"
+    },
     {
       "sha": "adb6a1b15d",
       "message": "build(deps): bump markdown-it from 14.2.0 to 14.3.3 in /node (#7405)",

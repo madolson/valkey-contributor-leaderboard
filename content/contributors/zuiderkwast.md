@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1358,
+  "score": 1359,
   "commit_count": 162,
-  "review_count": 1196,
+  "review_count": 1197,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1318,6 +1318,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "38d95997e5",
+      "message": "Fix 32-bit atomic linking on powerpc (#663)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/663",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/38d95997e514982f757723bfb948d017e5fe844a"
+    },
     {
       "sha": "09991e12f1",
       "message": "Move core documentation from valkey-doc into docs/ (#5797)",

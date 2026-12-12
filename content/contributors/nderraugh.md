@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 153,
-  "commit_count": 46,
-  "review_count": 107,
+  "score": 156,
+  "commit_count": 47,
+  "review_count": 109,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "d10ebc24d4",
+      "message": "test(ffi): import TcpListener in the device region test (#8156)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8156",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d10ebc24d4d2c3924bd7f9e07ab295ae25bf4dec"
+    },
     {
       "sha": "f1fe61f6a1",
       "message": "fix(deps): bump serde to 1.0.230, past the yanked 1.0.229 (#8092)",
@@ -383,6 +391,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "58aad98830",
+      "message": "test(core): fix flaky timeout watchdog deadline test (#7611)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7611",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/58aad98830059f50b5fe5862ff9382520a469166"
+    },
+    {
+      "sha": "20329bbc7c",
+      "message": "test(rdma): cover device transfers on TCP and fix fabric group lookup (#8024)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8024",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/20329bbc7c4e54ea3db86af80b93921a5e390a58"
+    },
     {
       "sha": "8d83b9e942",
       "message": "fix(python): avoid CFFI deadlocks during GC (#8026)",

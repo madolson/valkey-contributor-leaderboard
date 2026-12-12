@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 279,
-  "commit_count": 98,
-  "review_count": 181,
+  "score": 286,
+  "commit_count": 100,
+  "review_count": 186,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,22 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "e4301b77bf",
+      "message": "fix: hold a roll at a Ready pod the operator cannot reach (#803)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/803",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/e4301b77bf4b5655ea7ba0260672f496e303a336"
+    },
+    {
+      "sha": "4558077dbb",
+      "message": "feat: log JSON at info level by default (#802)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/802",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/4558077dbbb626bba90fc8262ea20e070371c969"
+    },
     {
       "sha": "eb04239dd5",
       "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",
@@ -799,6 +815,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aae13ef1a7",
+      "message": "feat: bound ValkeyCluster lists (#794) (#831)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/831",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/aae13ef1a7c91c10d8c37931c33258431ac12c96"
+    },
+    {
+      "sha": "32903b150f",
+      "message": "fix: fill the httpGet, grpc and serviceAccount defaults the API server stores (#825)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/825",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/32903b150f519b3ee721d91365f5144cbe638b4e"
+    },
+    {
+      "sha": "ad25397b19",
+      "message": "fix(controller): keep server alive on auth errors and recover primaryauth without previous key (#759)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/759",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/ad25397b1948fa049632c57f026285e310d2cefa"
+    },
+    {
+      "sha": "27cde46094",
+      "message": "refactor: read ValkeyNode readiness from the Ready condition (#795) (#799)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/799",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/27cde46094ead767e52f8a83391f0d81c77530d7"
+    },
+    {
+      "sha": "54d74f7c6a",
+      "message": "fix: without persistence, take over an orphaned replica while another shard's roll waits (#812)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/812",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/54d74f7c6a3638229e1b024888c2a5cc0ddd8ac2"
+    },
     {
       "sha": "1bf351eeaf",
       "message": "feat: bound ValkeyCluster names and status (#794) (#823)",

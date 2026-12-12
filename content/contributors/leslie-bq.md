@@ -2,8 +2,8 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 94,
-  "commit_count": 22,
+  "score": 95,
+  "commit_count": 23,
   "review_count": 72,
   "repos": [
     "valkey-glide",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "540e96312f",
+      "message": "docs(php): fix stale PHP documentation for the 1.3.0 release (#424)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/424",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/540e96312f8bbab41ebe1fb37d6e82ba737baa92"
+    },
     {
       "sha": "52db7a6cd6",
       "message": "refactor(search): remove unreleased RediSearch-only search options and deprecate released ones (#514)",

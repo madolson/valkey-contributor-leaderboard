@@ -2,9 +2,9 @@
   "title": "yairgott",
   "login": "yairgott",
   "avatar_url": "https://avatars.githubusercontent.com/u/19560967?v=4",
-  "score": 140,
+  "score": 142,
   "commit_count": 43,
-  "review_count": 97,
+  "review_count": 99,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -359,6 +359,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "49a4a70048",
+      "message": "Round calloc's total, not each element, to 16 bytes (#1818)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1818",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/49a4a7004889dd1c29937ee3015f7a9741ca05e3"
+    },
+    {
+      "sha": "d83472278d",
+      "message": "Fix flaky eviction test under random eviction policies (#1466)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1466",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d83472278d6604d93adfe0a8b84b4cc333e34199"
+    },
     {
       "sha": "ab8e70a222",
       "message": "docs: add a scoring topic page (#1506)",

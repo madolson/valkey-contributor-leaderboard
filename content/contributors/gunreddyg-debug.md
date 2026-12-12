@@ -2,13 +2,29 @@
   "title": "gunreddyg-debug",
   "login": "gunreddyg-debug",
   "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "b5a0d20736",
+      "message": "feat(valkeycompat): add IFEQ setters, XAutoClaimWithDeleted and StringCmd.Scan (#244)",
+      "date": "2026-12-12",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/244",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/b5a0d2073653cf5ff673176e5dc7e72e49a66626"
+    },
+    {
+      "sha": "ea9d599bf2",
+      "message": "test(valkeycompat): port missing go-redis specs and gate specs by server version (#243)",
+      "date": "2026-12-11",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/243",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/ea9d599bf22439f6af6e6c8a276694948df75c1a"
+    },
     {
       "sha": "f06b7e13b5",
       "message": "feat(valkeygcp): back off redials to an address that just failed (#224)",

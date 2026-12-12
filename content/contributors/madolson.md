@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1199,
-  "commit_count": 329,
-  "review_count": 870,
+  "score": 1207,
+  "commit_count": 330,
+  "review_count": 877,
   "repos": [
     ".github",
     "assets",
@@ -23,6 +23,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "49a4a70048",
+      "message": "Round calloc's total, not each element, to 16 bytes (#1818)",
+      "date": "2026-12-11",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1818",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/49a4a7004889dd1c29937ee3015f7a9741ca05e3"
+    },
     {
       "sha": "d8ce67b2d1",
       "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",
@@ -2657,6 +2665,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "aee49d498e",
+      "message": "Fix TLS build with OpenSSL 4.0 and 4.1 deprecations (#5740)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5740",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/aee49d498e9d3048c79cb708db00f364ce27b89e"
+    },
+    {
+      "sha": "8c22b98c7e",
+      "message": "Detect a certificate appended to a TLS file on auto-reload (#4998)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4998",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8c22b98c7ebb5aa1086dbb5a90eb9280c1d52969"
+    },
+    {
+      "sha": "5db0f23a87",
+      "message": "Fix idle IO thread restart after scaling back to one thread (#5227)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5227",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5db0f23a878ddd0fadc5b3fb2771a562303f484b"
+    },
+    {
+      "sha": "5db0f23a87",
+      "message": "Fix idle IO thread restart after scaling back to one thread (#5227)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5227",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5db0f23a878ddd0fadc5b3fb2771a562303f484b"
+    },
+    {
+      "sha": "3125f51156",
+      "message": "Fix breakpoint list corruption when deleting a Lua debugger breakpoint (#5058)",
+      "date": "2026-12-11",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5058",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3125f5115634db45c745c9e7730651d079f351f2"
+    },
+    {
+      "sha": "24aafc75c0",
+      "message": "Add blog post: Long Story Short: Compressing Replication and Snapshots in Valkey 9.2 (#756)",
+      "date": "2026-12-11",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/756",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/24aafc75c02792a68cede324c746e363079295a1"
+    },
+    {
+      "sha": "24aafc75c0",
+      "message": "Add blog post: Long Story Short: Compressing Replication and Snapshots in Valkey 9.2 (#756)",
+      "date": "2026-12-11",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/756",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/24aafc75c02792a68cede324c746e363079295a1"
+    },
     {
       "sha": "fde92dbe4b",
       "message": "Fix process title test to respect PROG_SUFFIX (#4802)",

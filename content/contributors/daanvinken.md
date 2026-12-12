@@ -2,14 +2,30 @@
   "title": "daanvinken",
   "login": "daanvinken",
   "avatar_url": "https://avatars.githubusercontent.com/u/47114744?v=4",
-  "score": 60,
-  "commit_count": 29,
+  "score": 62,
+  "commit_count": 31,
   "review_count": 31,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "aae13ef1a7",
+      "message": "feat: bound ValkeyCluster lists (#794) (#831)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/831",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/aae13ef1a7c91c10d8c37931c33258431ac12c96"
+    },
+    {
+      "sha": "27cde46094",
+      "message": "refactor: read ValkeyNode readiness from the Ready condition (#795) (#799)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/799",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/27cde46094ead767e52f8a83391f0d81c77530d7"
+    },
     {
       "sha": "1bf351eeaf",
       "message": "feat: bound ValkeyCluster names and status (#794) (#823)",

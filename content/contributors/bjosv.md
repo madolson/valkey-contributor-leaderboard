@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 353,
+  "score": 356,
   "commit_count": 149,
-  "review_count": 204,
+  "review_count": 207,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e4301b77bf",
+      "message": "fix: hold a roll at a Ready pod the operator cannot reach (#803)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/803",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/e4301b77bf4b5655ea7ba0260672f496e303a336"
+    },
+    {
+      "sha": "4558077dbb",
+      "message": "feat: log JSON at info level by default (#802)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/802",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/4558077dbbb626bba90fc8262ea20e070371c969"
+    },
+    {
+      "sha": "f242f2cb7a",
+      "message": "fix(tls): keep a clientAuth roll from stalling on not-yet-restarted pods (#516)",
+      "date": "2026-12-11",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/516",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f242f2cb7ab3b241d95d94e0ecea0a0d7fd41128"
+    },
     {
       "sha": "eb04239dd5",
       "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",

@@ -2,8 +2,8 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 506,
-  "commit_count": 150,
+  "score": 507,
+  "commit_count": 151,
   "review_count": 356,
   "repos": [
     "valkey",
@@ -19,6 +19,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "24aafc75c0",
+      "message": "Add blog post: Long Story Short: Compressing Replication and Snapshots in Valkey 9.2 (#756)",
+      "date": "2026-12-11",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/756",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/24aafc75c02792a68cede324c746e363079295a1"
+    },
     {
       "sha": "05a46f48a2",
       "message": "Pick up a labelled issue within five minutes (#182)",

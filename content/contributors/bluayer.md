@@ -2,8 +2,8 @@
   "title": "bluayer",
   "login": "bluayer",
   "avatar_url": "https://avatars.githubusercontent.com/u/37579681?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "20329bbc7c",
+      "message": "test(rdma): cover device transfers on TCP and fix fabric group lookup (#8024)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8024",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/20329bbc7c4e54ea3db86af80b93921a5e390a58"
+    },
     {
       "sha": "8d83b9e942",
       "message": "fix(python): avoid CFFI deadlocks during GC (#8026)",

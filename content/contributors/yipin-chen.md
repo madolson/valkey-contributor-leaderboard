@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1018,
+  "score": 1020,
   "commit_count": 45,
-  "review_count": 973,
+  "review_count": 975,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9359f0e4cc",
+      "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8089",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9359f0e4cc8bde45fdda04d4171cbf7d5c2b7e13"
+    },
+    {
+      "sha": "32b3fa8c3a",
+      "message": "test(ruby): filter OTel test spans by per-test trace id (#435)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/435",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/32b3fa8c3a8707cdb63f56cc2899ab334deb13b0"
+    },
     {
       "sha": "4dfd56b563",
       "message": "test(core): retry reconnect pipelines until no entry is a server error (#7932)",

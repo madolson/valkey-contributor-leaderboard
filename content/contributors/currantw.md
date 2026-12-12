@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 456,
+  "score": 458,
   "commit_count": 250,
-  "review_count": 206,
+  "review_count": 208,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2017,6 +2017,94 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ab360f80e3",
+      "message": "build(deps): bump parking_lot from 0.12.5 to 0.13.0 in /java (#7726)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7726",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ab360f80e357bc61fd50bec9147a5a7fc1ed1747"
+    },
+    {
+      "sha": "47952696ed",
+      "message": "build(deps): bump parking_lot from 0.12.5 to 0.13.0 in /node/rust-client (#7728)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7728",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/47952696ed377857670ba1949471fc953e17e490"
+    },
+    {
+      "sha": "556c7fce46",
+      "message": "build(deps): bump tokio from 1.53.3 to 1.54.1 in /java in the minor-updates group across 1 directory (#7725)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7725",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/556c7fce4678e2804fb27fd3c0001a29a5011914"
+    },
+    {
+      "sha": "0d524639da",
+      "message": "build(deps): bump the minor-updates group across 1 directory with 5 updates (#7727)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7727",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d524639da2d40bfedb281d52cd3ccfde3cfca36"
+    },
+    {
+      "sha": "aba8b38646",
+      "message": "build(deps-dev): bump @types/node from 26.6.1 to 26.6.11 in /node/pm-and-types-tests/depend-on-glide-dependent in the patch-updates group across 1 directory (#7215)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7215",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aba8b38646de9ba844021d8c105f9108d5ae12a1"
+    },
+    {
+      "sha": "054e6c1d63",
+      "message": "build(deps-dev): bump the minor-updates group across 1 directory with 3 updates (#7829)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7829",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/054e6c1d6313be9626cf51485492c70947c849e5"
+    },
+    {
+      "sha": "13f0861087",
+      "message": "build(deps): bump uuid from 1.26.1 to 1.29.3 in /python/glide-async in the minor-updates group across 1 directory (#7325)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7325",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/13f086108788d5b5b1d5e9cdd8c151e46c7487aa"
+    },
+    {
+      "sha": "13f0861087",
+      "message": "build(deps): bump uuid from 1.26.1 to 1.29.3 in /python/glide-async in the minor-updates group across 1 directory (#7325)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7325",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/13f086108788d5b5b1d5e9cdd8c151e46c7487aa"
+    },
+    {
+      "sha": "c2e3079889",
+      "message": "build(deps-dev): bump the minor-updates group across 1 directory with 4 updates (#7724)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7724",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c2e30798893c63a48beb4b2022ec5ab4ca45669f"
+    },
+    {
+      "sha": "aa6fe629d9",
+      "message": "fix(node): raise protobufjs to 7.6.6 and patch npm dev advisories (#8136)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8136",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aa6fe629d9fa00b62e42b5f20eb6b09eb715d112"
+    },
+    {
+      "sha": "ef053d570f",
+      "message": "feat(ruby): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#479)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/479",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ef053d570f26b8d30021d61dca63f4c37c69a5d7"
+    },
     {
       "sha": "adb6a1b15d",
       "message": "build(deps): bump markdown-it from 14.2.0 to 14.3.3 in /node (#7405)",

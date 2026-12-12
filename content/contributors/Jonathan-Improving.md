@@ -2,8 +2,8 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 44,
-  "commit_count": 32,
+  "score": 45,
+  "commit_count": 33,
   "review_count": 12,
   "repos": [
     "valkey-developer-resources",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "ef053d570f",
+      "message": "feat(ruby): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#479)",
+      "date": "2026-12-11",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/479",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ef053d570f26b8d30021d61dca63f4c37c69a5d7"
+    },
     {
       "sha": "7d3cab1984",
       "message": "fix(ci): bump serde_json and serde and refresh the coverage baseline (#722)",
