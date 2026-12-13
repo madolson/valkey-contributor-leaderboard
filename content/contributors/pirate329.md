@@ -2,13 +2,21 @@
   "title": "pirate329",
   "login": "pirate329",
   "avatar_url": "https://avatars.githubusercontent.com/u/95901729?v=4",
-  "score": 6,
-  "commit_count": 6,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "5601b3c2ae",
+      "message": "Don't fail slot migrations on a busy script (#5273)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5273",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5601b3c2ae5fda76f05815f7f8f671ef6a3a8dff"
+    },
     {
       "sha": "d683f33e0a",
       "message": "Use shortest score format in ZSCAN replies (#5097)",

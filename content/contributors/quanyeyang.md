@@ -2,9 +2,9 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 29,
+  "score": 30,
   "commit_count": 22,
-  "review_count": 7,
+  "review_count": 8,
   "repos": [
     "libvalkey",
     "valkey"
@@ -188,6 +188,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b72ba78bf2",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b72ba78bf2a949655531e973d587b07e94a77969"
+    },
     {
       "sha": "864ec42c53",
       "message": "Fix sentinel hello epoch test when run after other units (#5712)",

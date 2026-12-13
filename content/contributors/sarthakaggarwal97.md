@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 507,
+  "score": 509,
   "commit_count": 151,
-  "review_count": 356,
+  "review_count": 358,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -1229,6 +1229,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b72ba78bf2",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b72ba78bf2a949655531e973d587b07e94a77969"
+    },
+    {
+      "sha": "5601b3c2ae",
+      "message": "Don't fail slot migrations on a busy script (#5273)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5273",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5601b3c2ae5fda76f05815f7f8f671ef6a3a8dff"
+    },
     {
       "sha": "def339eb4e",
       "message": "Deflake the export client buffer tests in cluster-migrateslots.tcl (#5753)",

@@ -231985,6 +231985,54 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1813"
+    },
+    {
+      "sha": "b72ba78bf2a949655531e973d587b07e94a77969",
+      "author_login": "imasahiro",
+      "author_id": 73532,
+      "avatar_url": "https://avatars.githubusercontent.com/u/73532?v=4",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12T09:59:49Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "madolson",
+          "date": "2026-10-28T00:22:04Z"
+        },
+        {
+          "login": "quanyeyang",
+          "date": "2026-10-28T01:38:13Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-12-07T15:54:41Z"
+        },
+        {
+          "login": "sarthakaggarwal97",
+          "date": "2026-12-12T02:45:09Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831"
+    },
+    {
+      "sha": "5601b3c2ae5fda76f05815f7f8f671ef6a3a8dff",
+      "author_login": "pirate329",
+      "author_id": 95901729,
+      "avatar_url": "https://avatars.githubusercontent.com/u/95901729?v=4",
+      "message": "Don't fail slot migrations on a busy script (#5273)",
+      "date": "2026-12-12T08:07:25Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "madolson",
+          "date": "2026-12-10T20:46:03Z"
+        },
+        {
+          "login": "sarthakaggarwal97",
+          "date": "2026-12-12T02:44:12Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5273"
     }
   ]
 }

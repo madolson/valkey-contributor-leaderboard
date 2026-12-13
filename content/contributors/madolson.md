@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1207,
+  "score": 1210,
   "commit_count": 330,
-  "review_count": 877,
+  "review_count": 880,
   "repos": [
     ".github",
     "assets",
@@ -2665,6 +2665,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b72ba78bf2",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b72ba78bf2a949655531e973d587b07e94a77969"
+    },
+    {
+      "sha": "b72ba78bf2",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b72ba78bf2a949655531e973d587b07e94a77969"
+    },
+    {
+      "sha": "5601b3c2ae",
+      "message": "Don't fail slot migrations on a busy script (#5273)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5273",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5601b3c2ae5fda76f05815f7f8f671ef6a3a8dff"
+    },
     {
       "sha": "aee49d498e",
       "message": "Fix TLS build with OpenSSL 4.0 and 4.1 deprecations (#5740)",

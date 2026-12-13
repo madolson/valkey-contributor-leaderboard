@@ -2,13 +2,21 @@
   "title": "imasahiro",
   "login": "imasahiro",
   "avatar_url": "https://avatars.githubusercontent.com/u/73532?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "b72ba78bf2",
+      "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",
+      "date": "2026-12-12",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4831",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b72ba78bf2a949655531e973d587b07e94a77969"
+    },
     {
       "sha": "3516dc9920",
       "message": "Fix integer precision loss in HINCRBY propagation (#5511)",
