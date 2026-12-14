@@ -2,8 +2,8 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 509,
-  "commit_count": 151,
+  "score": 510,
+  "commit_count": 152,
   "review_count": 358,
   "repos": [
     "valkey",
@@ -19,6 +19,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "646bab2408",
+      "message": "Remove the TLS compression paragraph from the streaming compression post (#840)",
+      "date": "2026-12-13",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/840",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/646bab24087840a4f98cfbf553ecb76ad2f4c562"
+    },
     {
       "sha": "24aafc75c0",
       "message": "Add blog post: Long Story Short: Compressing Replication and Snapshots in Valkey 9.2 (#756)",

@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1210,
+  "score": 1211,
   "commit_count": 330,
-  "review_count": 880,
+  "review_count": 881,
   "repos": [
     ".github",
     "assets",
@@ -2665,6 +2665,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "646bab2408",
+      "message": "Remove the TLS compression paragraph from the streaming compression post (#840)",
+      "date": "2026-12-13",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/840",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/646bab24087840a4f98cfbf553ecb76ad2f4c562"
+    },
     {
       "sha": "b72ba78bf2",
       "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",

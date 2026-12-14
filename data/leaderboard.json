@@ -538,7 +538,7 @@
       "name": "Madelyn Olson",
       "company": "Amazon Web Services",
       "commits": 330,
-      "reviews": 880,
+      "reviews": 881,
       "per_repo": {
         ".github": {
           "2024-05": [
@@ -1029,7 +1029,7 @@
           ],
           "2026-12": [
             3,
-            4
+            5
           ]
         },
         "valkey-json": {
@@ -1091,7 +1091,7 @@
           ]
         }
       },
-      "score": 1210,
+      "score": 1211,
       "repos": [
         ".github",
         "assets",
@@ -2768,7 +2768,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
       "name": "Sarthak Aggarwal",
       "company": "aws @valkey-io @opensearch-project",
-      "commits": 151,
+      "commits": 152,
       "reviews": 358,
       "per_repo": {
         "valkey": {
@@ -3043,7 +3043,7 @@
             0
           ],
           "2026-12": [
-            1,
+            2,
             0
           ]
         },
@@ -3122,7 +3122,7 @@
           ]
         }
       },
-      "score": 509,
+      "score": 510,
       "repos": [
         "valkey",
         "valkey-bundle",
@@ -11132,7 +11132,7 @@
       "name": "Rueian",
       "company": "",
       "commits": 9,
-      "reviews": 86,
+      "reviews": 87,
       "per_repo": {
         "valkey": {
           "2025-01": [
@@ -11243,7 +11243,7 @@
           ],
           "2026-12": [
             0,
-            14
+            15
           ]
         },
         "valkey-operator": {
@@ -11253,7 +11253,7 @@
           ]
         }
       },
-      "score": 95,
+      "score": 96,
       "repos": [
         "valkey",
         "valkey-doc",
@@ -32885,6 +32885,27 @@
       "score": 1,
       "repos": [
         "valkey-operator"
+      ]
+    },
+    {
+      "login": "ymmt2005",
+      "id": 1461515,
+      "avatar_url": "https://avatars.githubusercontent.com/u/1461515?v=4",
+      "name": "Yamamoto, Hirotaka",
+      "company": "cybozu and @cybozu-go",
+      "commits": 1,
+      "reviews": 0,
+      "per_repo": {
+        "valkey-go": {
+          "2026-12": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 1,
+      "repos": [
+        "valkey-go"
       ]
     }
   ]

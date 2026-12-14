@@ -232033,6 +232033,49 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey/pull/5273"
+    },
+    {
+      "sha": "4e2c43c6861a680e4ef45b9839562b367b5551cc",
+      "author_login": "madolson",
+      "author_id": 34459052,
+      "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
+      "message": "Flat valkey logos",
+      "date": "2026-12-13T22:25:06Z",
+      "repo": "assets",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "0b92ce7688335a64b28ce1d2ef050624bbcc5232",
+      "author_login": "ymmt2005",
+      "author_id": 1461515,
+      "avatar_url": "https://avatars.githubusercontent.com/u/1461515?v=4",
+      "message": "feat: opt in to closing the connection on a protocol bug, and name the reply (#256)",
+      "date": "2026-12-13T17:30:37Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-13T07:49:49Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/256"
+    },
+    {
+      "sha": "646bab24087840a4f98cfbf553ecb76ad2f4c562",
+      "author_login": "sarthakaggarwal97",
+      "author_id": 25262500,
+      "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
+      "message": "Remove the TLS compression paragraph from the streaming compression post (#840)",
+      "date": "2026-12-13T21:50:19Z",
+      "repo": "valkey-io.github.io",
+      "reviewed": [
+        {
+          "login": "madolson",
+          "date": "2026-12-13T21:50:13Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/840"
     }
   ]
 }

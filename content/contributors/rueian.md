@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 95,
+  "score": 96,
   "commit_count": 9,
-  "review_count": 86,
+  "review_count": 87,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0b92ce7688",
+      "message": "feat: opt in to closing the connection on a protocol bug, and name the reply (#256)",
+      "date": "2026-12-13",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/256",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/0b92ce7688335a64b28ce1d2ef050624bbcc5232"
+    },
     {
       "sha": "b5a0d20736",
       "message": "feat(valkeycompat): add IFEQ setters, XAutoClaimWithDeleted and StringCmd.Scan (#244)",
