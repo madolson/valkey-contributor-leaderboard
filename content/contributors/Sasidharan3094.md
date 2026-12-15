@@ -2,18 +2,27 @@
   "title": "Sasidharan3094",
   "login": "Sasidharan3094",
   "avatar_url": "https://avatars.githubusercontent.com/u/56465593?v=4",
-  "score": 49,
-  "commit_count": 35,
+  "score": 50,
+  "commit_count": 36,
   "review_count": 14,
   "repos": [
     "valkey",
     "valkey-glide",
+    "valkey-glide-docs",
     "valkey-glide-ruby",
     "valkey-io.github.io",
     "valkey-namespace",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "cafcedb07f",
+      "message": "Add Ruby: redis-rb vs Valkey GLIDE to client comparison (#428)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/428",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/cafcedb07f0d143d6bce9c7e530b6e4499bb5023"
+    },
     {
       "sha": "d88a8f94be",
       "message": "Fixing aftersuite for wait valkeynodes (#699)",

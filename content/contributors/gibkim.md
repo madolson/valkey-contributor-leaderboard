@@ -2,14 +2,22 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey-glide",
     "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "d7522c45f1",
+      "message": "docs(node): correct ioredis migration examples (#425)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/425",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/d7522c45f1e53b1bb1320db33baef3e5bfac6f3f"
+    },
     {
       "sha": "a90f2c63ef",
       "message": "docs(python): correct redis-py migration examples (#430)",

@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 520,
+  "score": 524,
   "commit_count": 88,
-  "review_count": 432,
+  "review_count": 436,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -719,6 +719,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2d1badee9d",
+      "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "2dfc57f429",
+      "message": "fix(core): allow transactions in read-only isolated scopes (#8159)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8159",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2dfc57f42927cdf125efdff5f0ccc959050ea810"
+    },
+    {
+      "sha": "a6f23fdb51",
+      "message": "test(go): stop integration tests importing the internal package (#8189)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8189",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a6f23fdb51c8d730858d901e3700578656389022"
+    },
+    {
+      "sha": "56faf00da7",
+      "message": "fix(core): dial resolved addresses one at a time instead of racing them all (#7929)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7929",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56faf00da7bafccde68174102f4efa8f53eca054"
+    },
     {
       "sha": "d8de76fcc2",
       "message": "fix(core): stop the reconnect loop when its connection is no longer owned (#7810)",

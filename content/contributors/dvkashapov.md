@@ -233,6 +233,14 @@
   ],
   "review_list": [
     {
+      "sha": "3f998fba6a",
+      "message": "Bump github/codeql-action from 4.39.5 to 4.39.6 (#98)",
+      "date": "2026-12-14",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/98",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/3f998fba6a4dc580f6ebdc9ce30adc2a0a4c3fd4"
+    },
+    {
       "sha": "3f2b5f43c0",
       "message": "Skip new debug test from upstream (#41)",
       "date": "2026-12-10",

@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 51,
-  "commit_count": 51,
+  "score": 53,
+  "commit_count": 53,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "2d1badee9d",
+      "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "56faf00da7",
+      "message": "fix(core): dial resolved addresses one at a time instead of racing them all (#7929)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7929",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56faf00da7bafccde68174102f4efa8f53eca054"
+    },
     {
       "sha": "4815d862b7",
       "message": "chore(ruby): add route_info to the CmdInfo FFI struct (#472)",

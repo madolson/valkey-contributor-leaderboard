@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 356,
+  "score": 361,
   "commit_count": 149,
-  "review_count": 207,
+  "review_count": 212,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ceaab95252",
+      "message": "chore(api): enable the kube-api-linter requiredfields rule (#834)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/834",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/ceaab9525211c913bbb9f7651848b27b8dbc1652"
+    },
+    {
+      "sha": "8871c73bae",
+      "message": "chore(api): enable the kube-api-linter optionalfields rule with pointers (#839)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/839",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/8871c73bae018b29e8d35ce0e0a8453e424748ae"
+    },
+    {
+      "sha": "6a282ea696",
+      "message": "feat(api): key imagePullSecrets and topologySpreadConstraints like PodSpec and make ACL lists sets (#833)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/833",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/6a282ea6964a8933f7b274064febeac08b094f29"
+    },
+    {
+      "sha": "11d4ecebbd",
+      "message": "chore(api): enable kube-api-linter nobools and the rules with no findings (#832)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/832",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/11d4ecebbd487cb5430cd82a6b8e979028d02631"
+    },
+    {
+      "sha": "5df2654966",
+      "message": "feat(api): key spec.containers by name and use ExactlyOneOf on TrustSource (#830)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/830",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5df2654966e7825a7a9b5eba797c3d0acb066d07"
+    },
     {
       "sha": "e4301b77bf",
       "message": "fix: hold a roll at a Ready pod the operator cannot reach (#803)",

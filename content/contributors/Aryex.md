@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 446,
-  "commit_count": 176,
-  "review_count": 270,
+  "score": 454,
+  "commit_count": 178,
+  "review_count": 276,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "c507fdd23c",
+      "message": "docs(search): Update Search module guide (#421)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/421",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/c507fdd23cacf73f99fa30ddfcfc538e79d737d2"
+    },
+    {
+      "sha": "a56df7e039",
+      "message": "docs: update client versions for the upcoming releases (#433)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/433",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/a56df7e0391fe02140e414fa566b28101ef02466"
+    },
     {
       "sha": "49227776c6",
       "message": "docs(php): periodic checks interval for ValkeyGlideCluster (#419)",
@@ -1426,6 +1442,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2a1ba78750",
+      "message": "test(go): deflake TestSubscriptionSyncTimestampMetricOnSuccess (#7265)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7265",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2a1ba78750dfe3a7b9f2b8c50288aedec348c1ab"
+    },
+    {
+      "sha": "092c642123",
+      "message": "test(python): aim the MIGRATE error cases at a refused local port (#7925)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7925",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/092c64212344cb374799929027d4ad4f2d036f18"
+    },
+    {
+      "sha": "fd0f38b910",
+      "message": "test(utils): never hand the same port to two nodes of one test cluster (#8011)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8011",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fd0f38b9107503bda30101bcfc234759ef3ed3c8"
+    },
+    {
+      "sha": "efa7cdde84",
+      "message": "test: fix flaky client-side cache and `BGSAVE` tests (#726)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/726",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/efa7cdde84ed8428f92814115480a3ec3a77e581"
+    },
+    {
+      "sha": "d7522c45f1",
+      "message": "docs(node): correct ioredis migration examples (#425)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/425",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/d7522c45f1e53b1bb1320db33baef3e5bfac6f3f"
+    },
+    {
+      "sha": "cafcedb07f",
+      "message": "Add Ruby: redis-rb vs Valkey GLIDE to client comparison (#428)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/428",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/cafcedb07f0d143d6bce9c7e530b6e4499bb5023"
+    },
+    {
+      "sha": "dac01c1beb",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/git-secrets-scan.yml from 296f93d0ebfc20525ba4392dc8b16462ef3a3377 to ab360f80e357bc61fd50bec9147a5a7fc1ed1747 (#496)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/496",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/dac01c1beb4e18de308dc10cc86a8dbeaf9a8e6c"
+    },
+    {
+      "sha": "232070720c",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from 296f93d0ebfc20525ba4392dc8b16462ef3a3377 to ab360f80e357bc61fd50bec9147a5a7fc1ed1747 (#497)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/497",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/232070720caa700b4a0076ee485468fe30e9d196"
+    },
+    {
+      "sha": "7f1db0df04",
+      "message": "chore(deps): Bump dtolnay/rust-toolchain from 683b588c487a69d01f6c6ddf40f036ff682cc2c8 to d915a31d3cb64096b97269d1c7dd6373c82e7d31 (#498)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/498",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/7f1db0df044b599c412aa71dcef2a3ebc78b48e7"
+    },
+    {
+      "sha": "32aeff18e2",
+      "message": "chore(deps): Bump ruby/setup-ruby from 1.345.0 to 1.348.0 in the minor-updates group (#495)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/495",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/32aeff18e2c23df802dcd33b25aef93b8593a628"
+    },
     {
       "sha": "a90f2c63ef",
       "message": "docs(python): correct redis-py migration examples (#430)",

@@ -2,12 +2,13 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1359,
-  "commit_count": 162,
+  "score": 1360,
+  "commit_count": 163,
   "review_count": 1197,
   "repos": [
     "libvalkey",
     "valkey",
+    "valkey-bloom",
     "valkey-container",
     "valkey-doc",
     "valkey-hashes",
@@ -20,6 +21,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "b09abcd169",
+      "message": "Add a structured menu for the documentation (nav.yml) (#513)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/b09abcd1691cf45c73b40a1ce4871622b606679b"
+    },
     {
       "sha": "def339eb4e",
       "message": "Deflake the export client buffer tests in cluster-migrateslots.tcl (#5753)",

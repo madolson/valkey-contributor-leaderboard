@@ -2,13 +2,21 @@
   "title": "highpon",
   "login": "highpon",
   "avatar_url": "https://avatars.githubusercontent.com/u/54130718?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "5a5a45dde4",
+      "message": "chore(api): enable kube-api-linter defaults rule (#837)",
+      "date": "2026-12-14",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/837",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/5a5a45dde4b4bae2f1b7f0692707b9710ff0c96f"
+    },
     {
       "sha": "186f878e18",
       "message": "feat(api): adopt kube-api-linter with initial low-risk rules (#710)",

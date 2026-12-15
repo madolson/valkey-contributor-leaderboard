@@ -2,13 +2,21 @@
   "title": "nassery318",
   "login": "nassery318",
   "avatar_url": "https://avatars.githubusercontent.com/u/86083902?v=4",
-  "score": 175,
-  "commit_count": 128,
+  "score": 176,
+  "commit_count": 129,
   "review_count": 47,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "a329d481d4",
+      "message": "Add key metadata to the MCP server (#631)",
+      "date": "2026-12-14",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/631",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/a329d481d4f9c51bead0ef50dd19f65753a2b740"
+    },
     {
       "sha": "73e072add6",
       "message": "Add cluster topology to the MCP server (#624)",

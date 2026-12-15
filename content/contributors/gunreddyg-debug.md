@@ -2,13 +2,21 @@
   "title": "gunreddyg-debug",
   "login": "gunreddyg-debug",
   "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "8efcc58db9",
+      "message": "feat(cluster): learn slot owners from MOVED replies (#209)",
+      "date": "2026-12-14",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/209",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/8efcc58db98a84c3954c7ada81e91fb9ca816895"
+    },
     {
       "sha": "b5a0d20736",
       "message": "feat(valkeycompat): add IFEQ setters, XAutoClaimWithDeleted and StringCmd.Scan (#244)",

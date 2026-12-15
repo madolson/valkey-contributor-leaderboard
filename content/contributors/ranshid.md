@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 365,
+  "score": 367,
   "commit_count": 98,
-  "review_count": 267,
+  "review_count": 269,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c0007dd5a9",
+      "message": "Apply the sender epoch stale check only to senders that own slots (#5807)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5807",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0007dd5a9b978e0c0a47e841e86082f5b77e010"
+    },
+    {
+      "sha": "c0007dd5a9",
+      "message": "Apply the sender epoch stale check only to senders that own slots (#5807)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5807",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c0007dd5a9b978e0c0a47e841e86082f5b77e010"
+    },
     {
       "sha": "a66eb90c01",
       "message": "Avoid copying the whole set in SPOP with count >= set size (#5502)",

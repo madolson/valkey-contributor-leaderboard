@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 160,
+  "score": 162,
   "commit_count": 82,
-  "review_count": 78,
+  "review_count": 80,
   "repos": [
     "valkey-admin"
   ],
@@ -667,6 +667,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a329d481d4",
+      "message": "Add key metadata to the MCP server (#631)",
+      "date": "2026-12-14",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/631",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/a329d481d4f9c51bead0ef50dd19f65753a2b740"
+    },
+    {
+      "sha": "28ee62652b",
+      "message": "fix(key-browser): keep all set members when edits swap or chain",
+      "date": "2026-12-14",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/630",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/28ee62652b57319077d3bbef4c4ece4a94186181"
+    },
     {
       "sha": "e3a5bdc18b",
       "message": "fix(send-command): split command arguments like valkey-cli does (#622)",

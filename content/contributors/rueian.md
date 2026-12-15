@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 96,
+  "score": 98,
   "commit_count": 9,
-  "review_count": 87,
+  "review_count": 89,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8efcc58db9",
+      "message": "feat(cluster): learn slot owners from MOVED replies (#209)",
+      "date": "2026-12-14",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/209",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/8efcc58db98a84c3954c7ada81e91fb9ca816895"
+    },
+    {
+      "sha": "46ecfc56e5",
+      "message": "fix: apply default dial timeout and keepalive to sentinel connections (#253)",
+      "date": "2026-12-14",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/253",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/46ecfc56e5b544c71f273df7d7046ea3653d7ce2"
+    },
     {
       "sha": "0b92ce7688",
       "message": "feat: opt in to closing the connection on a protocol bug, and name the reply (#256)",

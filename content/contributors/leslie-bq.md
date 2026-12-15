@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 95,
+  "score": 98,
   "commit_count": 23,
-  "review_count": 72,
+  "review_count": 75,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -199,6 +199,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2d1badee9d",
+      "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "56faf00da7",
+      "message": "fix(core): dial resolved addresses one at a time instead of racing them all (#7929)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7929",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56faf00da7bafccde68174102f4efa8f53eca054"
+    },
+    {
+      "sha": "efa7cdde84",
+      "message": "test: fix flaky client-side cache and `BGSAVE` tests (#726)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/726",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/efa7cdde84ed8428f92814115480a3ec3a77e581"
+    },
     {
       "sha": "49227776c6",
       "message": "docs(php): periodic checks interval for ValkeyGlideCluster (#419)",

@@ -2,9 +2,9 @@
   "title": "avifenesh",
   "login": "avifenesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/55848801?v=4",
-  "score": 273,
+  "score": 274,
   "commit_count": 106,
-  "review_count": 167,
+  "review_count": 168,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -865,6 +865,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ac364d1f51",
+      "message": "Label PRs when the bot marks them ready for human review",
+      "date": "2026-12-03",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/68",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ac364d1f511b92f10264ecf01de5ab688f0171ed"
+    },
     {
       "sha": "72d3a492e1",
       "message": "feat(rdma): register device memory for RDMA transfers (#7609)",

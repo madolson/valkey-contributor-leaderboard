@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 137,
+  "score": 138,
   "commit_count": 56,
-  "review_count": 81,
+  "review_count": 82,
   "repos": [
     "valkey",
     "valkey-container",
@@ -461,6 +461,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "dfaa189e69",
+      "message": "Fix flaky IO threads active-time test (#5602)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5602",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dfaa189e69152271479b4fa78bc24e41279fd78c"
+    },
     {
       "sha": "1738801b1f",
       "message": "Deflake Backlog cursor stays pinned repl-compression test (#5009)",

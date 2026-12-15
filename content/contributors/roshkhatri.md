@@ -2,8 +2,8 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 507,
-  "commit_count": 187,
+  "score": 508,
+  "commit_count": 188,
   "review_count": 320,
   "repos": [
     "valkey",
@@ -21,6 +21,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "ef545dd65a",
+      "message": "Adds valkey-json module commands documentation to the website. (#243)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/ef545dd65a7b47ba131579c83f9dbaab07ef4343"
+    },
     {
       "sha": "3c9aec18b5",
       "message": "Avoid DNS lookups on musl in the Sentinel quoting tests (#5873)",

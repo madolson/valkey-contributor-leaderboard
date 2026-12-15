@@ -2,9 +2,9 @@
   "title": "omanges",
   "login": "omanges",
   "avatar_url": "https://avatars.githubusercontent.com/u/30625612?v=4",
-  "score": 10,
+  "score": 11,
   "commit_count": 2,
-  "review_count": 8,
+  "review_count": 9,
   "repos": [
     "valkey",
     "valkey-glide",
@@ -29,6 +29,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8efcc58db9",
+      "message": "feat(cluster): learn slot owners from MOVED replies (#209)",
+      "date": "2026-12-14",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/209",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/8efcc58db98a84c3954c7ada81e91fb9ca816895"
+    },
     {
       "sha": "a23e13016e",
       "message": "ci: compare benchmarks on every PR and chart main on gh-pages (#190)",

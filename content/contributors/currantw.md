@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 458,
-  "commit_count": 250,
-  "review_count": 208,
+  "score": 460,
+  "commit_count": 251,
+  "review_count": 209,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "efa7cdde84",
+      "message": "test: fix flaky client-side cache and `BGSAVE` tests (#726)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/726",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/efa7cdde84ed8428f92814115480a3ec3a77e581"
+    },
     {
       "sha": "0deb47ddfa",
       "message": "test: add Assert.Ok for OK replies (#699)",
@@ -2017,6 +2025,110 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2a9d86f15c",
+      "message": "build(deps): bump the patch-updates group across 1 directory with 2 updates (#8203)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8203",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2a9d86f15cc739a95fae2c961f1a26141e8b4080"
+    },
+    {
+      "sha": "86d574d487",
+      "message": "build(deps-dev): bump @types/node from 24.13.2 to 26.6.11 in /node (#8200)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8200",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/86d574d4877a0d6f882f6dda1b4b9c2b00a71f14"
+    },
+    {
+      "sha": "86fb12a439",
+      "message": "build(deps-dev): bump lint-staged from 17.6.3 to 17.7.0 in /node in the minor-updates group (#8198)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8198",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/86fb12a439233f7da1e9483baa60fe5b0d105c06"
+    },
+    {
+      "sha": "13a034af4c",
+      "message": "build(deps-dev): bump eslint-plugin-jsdoc from 64.2.1 to 65.7.3 (#8197)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8197",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/13a034af4c68dd3fdf57fe03f2ec9f97ea8a7e6c"
+    },
+    {
+      "sha": "529da52686",
+      "message": "build(deps-dev): bump the patch-updates group in /node with 3 updates (#8196)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8196",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/529da52686631c7f6136053ceffbfdc0872683a1"
+    },
+    {
+      "sha": "839c428688",
+      "message": "build(deps): bump pyo3 from 0.29.3 to 0.30.1 in /python/glide-shared (#8194)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8194",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/839c4286889cc7ef670359f176925b69eab4e3b5"
+    },
+    {
+      "sha": "066103193d",
+      "message": "build(deps): bump pyo3 from 0.29.3 to 0.30.1 in /python/glide-async (#8193)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8193",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/066103193d77ee6789bed42b7c40afe07fde1697"
+    },
+    {
+      "sha": "8969b58385",
+      "message": "build(deps): bump bytes from 1.12.1 to 1.12.2 in /python/glide-async in the patch-updates group across 1 directory (#8192)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8192",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8969b583858c0a42ba70ac6b8d246b29e89378b8"
+    },
+    {
+      "sha": "f9f67a6201",
+      "message": "build(deps): bump tikv-jemallocator from 0.7.0 to 0.8.0 in /node/rust-client (#8206)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8206",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f9f67a62011eb71410ab07bdf085f46d3c7d04c7"
+    },
+    {
+      "sha": "84aad5fe73",
+      "message": "build(deps): bump the patch-updates group across 1 directory with 2 updates (#8205)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8205",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/84aad5fe735149b51977102a0d4d544243cb872c"
+    },
+    {
+      "sha": "789d5feb4a",
+      "message": "Bump the patch-updates group with 4 updates (#728)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/728",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/789d5feb4abcf3c2d1020446fa22ed12cd55aa92"
+    },
+    {
+      "sha": "54547f2c79",
+      "message": "chore(deps): bump the patch-updates group with 2 updates (#727)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/727",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/54547f2c792828df2436e19fa988d94968310973"
+    },
+    {
+      "sha": "c507fdd23c",
+      "message": "docs(search): Update Search module guide (#421)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/421",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/c507fdd23cacf73f99fa30ddfcfc538e79d737d2"
+    },
     {
       "sha": "ab360f80e3",
       "message": "build(deps): bump parking_lot from 0.12.5 to 0.13.0 in /java (#7726)",

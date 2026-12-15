@@ -2,8 +2,8 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1211,
-  "commit_count": 330,
+  "score": 1212,
+  "commit_count": 331,
   "review_count": 881,
   "repos": [
     ".github",
@@ -23,6 +23,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "5a9f8fabcc",
+      "message": "Correct bloom false positive wording and command complexity",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/5a9f8fabcceeae0b813c11f624e579ddd4e0de2a"
+    },
     {
       "sha": "49a4a70048",
       "message": "Round calloc's total, not each element, to 16 bytes (#1818)",

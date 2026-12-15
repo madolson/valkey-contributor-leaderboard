@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 10,
-  "commit_count": 10,
+  "score": 11,
+  "commit_count": 11,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "6828a99441",
+      "message": "fix(core): mark HTTL, HPTTL, HEXPIRETIME, HPEXPIRETIME as readonly (#7717)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7717",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6828a99441858440d1b85436e127be9b181091d5"
+    },
     {
       "sha": "9a141c80cb",
       "message": "fix(glide-core): adopt updated password during connection reconnect (#7730)",

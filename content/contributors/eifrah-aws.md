@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 228,
-  "commit_count": 102,
+  "score": 229,
+  "commit_count": 103,
   "review_count": 126,
   "repos": [
     "valkey",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "dfaa189e69",
+      "message": "Fix flaky IO threads active-time test (#5602)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5602",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dfaa189e69152271479b4fa78bc24e41279fd78c"
+    },
     {
       "sha": "5e7b7f02de",
       "message": "Check a clean slot migration index once per event loop iteration (#5872)",

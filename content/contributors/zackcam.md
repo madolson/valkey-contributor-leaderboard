@@ -2,9 +2,9 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 131,
+  "score": 138,
   "commit_count": 69,
-  "review_count": 62,
+  "review_count": 69,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -571,6 +571,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5a9f8fabcc",
+      "message": "Correct bloom false positive wording and command complexity",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/5a9f8fabcceeae0b813c11f624e579ddd4e0de2a"
+    },
+    {
+      "sha": "b09abcd169",
+      "message": "Add a structured menu for the documentation (nav.yml) (#513)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/b09abcd1691cf45c73b40a1ce4871622b606679b"
+    },
+    {
+      "sha": "5c40e0f62c",
+      "message": "fix BF.INSERT does not link to command page in bf.add.md (#476)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/5c40e0f62cc7b06b37d9d51be3dd9fac73dc0045"
+    },
+    {
+      "sha": "e7f08d51aa",
+      "message": "Update bloomfilters.md to fix the example and mention the reply (#379)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/e7f08d51aaf8fbee47c4f6fe71113f3336007b75"
+    },
+    {
+      "sha": "adc1884396",
+      "message": "Add hyperlinks to bitmap and bloom filter files (#318)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/adc18843969bd54815663a21ebb9f39212a8c2f5"
+    },
+    {
+      "sha": "17ea5e0817",
+      "message": "chore: fix small typo error in bloomfilters.md (#277)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/17ea5e08170746ccadedcc9183698069abf3de19"
+    },
+    {
+      "sha": "ef545dd65a",
+      "message": "Adds valkey-json module commands documentation to the website. (#243)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/ef545dd65a7b47ba131579c83f9dbaab07ef4343"
+    },
     {
       "sha": "6b806eb189",
       "message": "Enforce numeric configuration bounds in module load arguments (#1825)",

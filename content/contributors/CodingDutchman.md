@@ -2,13 +2,21 @@
   "title": "CodingDutchman",
   "login": "CodingDutchman",
   "avatar_url": "https://avatars.githubusercontent.com/u/8643325?v=4",
-  "score": 1,
-  "commit_count": 1,
+  "score": 2,
+  "commit_count": 2,
   "review_count": 0,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "28ee62652b",
+      "message": "fix(key-browser): keep all set members when edits swap or chain",
+      "date": "2026-12-14",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/630",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/28ee62652b57319077d3bbef4c4ece4a94186181"
+    },
     {
       "sha": "e3a5bdc18b",
       "message": "fix(send-command): split command arguments like valkey-cli does (#622)",

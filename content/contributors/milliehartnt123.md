@@ -2,13 +2,22 @@
   "title": "milliehartnt123",
   "login": "milliehartnt123",
   "avatar_url": "https://avatars.githubusercontent.com/u/108491788?v=4",
-  "score": 10,
-  "commit_count": 10,
+  "score": 11,
+  "commit_count": 11,
   "review_count": 0,
   "repos": [
+    "valkey-bloom",
     "valkey-doc"
   ],
   "commit_list": [
+    {
+      "sha": "adc1884396",
+      "message": "Add hyperlinks to bitmap and bloom filter files (#318)",
+      "date": "2026-12-15",
+      "repo": "valkey-bloom",
+      "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
+      "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/adc18843969bd54815663a21ebb9f39212a8c2f5"
+    },
     {
       "sha": "7d52609d96",
       "message": "Add command hyperlinks for server management command files (#332)",

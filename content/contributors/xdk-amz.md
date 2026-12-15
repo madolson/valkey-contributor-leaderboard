@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 57,
+  "score": 58,
   "commit_count": 10,
-  "review_count": 47,
+  "review_count": 48,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b4460e5c2a",
+      "message": "test: remove unnecessary volatile designations (#4899) (#4942)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4942",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b4460e5c2a67bafe2079a4250dfe7eb0ae5c8150"
+    },
     {
       "sha": "8c22b98c7e",
       "message": "Detect a certificate appended to a TLS file on auto-reload (#4998)",

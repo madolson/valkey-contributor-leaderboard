@@ -2,13 +2,14 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 45,
+  "score": 46,
   "commit_count": 33,
-  "review_count": 12,
+  "review_count": 13,
   "repos": [
     "valkey-developer-resources",
     "valkey-glide",
     "valkey-glide-csharp",
+    "valkey-glide-docs",
     "valkey-glide-php",
     "valkey-glide-ruby"
   ],
@@ -279,6 +280,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c507fdd23c",
+      "message": "docs(search): Update Search module guide (#421)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/421",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/c507fdd23cacf73f99fa30ddfcfc538e79d737d2"
+    },
     {
       "sha": "51d85cf4e3",
       "message": "fix(php): send FtAggregateBuilder::params() floats in their exact form (#489)",

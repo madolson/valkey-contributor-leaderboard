@@ -2,9 +2,9 @@
   "title": "JimB123",
   "login": "JimB123",
   "avatar_url": "https://avatars.githubusercontent.com/u/7267136?v=4",
-  "score": 127,
+  "score": 130,
   "commit_count": 34,
-  "review_count": 93,
+  "review_count": 96,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -285,6 +285,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b6d5d90bc0",
+      "message": "Wait for exiting servers in rdb.tcl before kill_server signals them (#5702)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5702",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b6d5d90bc07b6ce2db65bf32f0a0ecfe81f33dcf"
+    },
+    {
+      "sha": "0720ad4561",
+      "message": "Match the whole IPv6 address in the CLIENT LIST and CLIENT KILL IP filter (#5650)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5650",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0720ad4561f7e25b959e48994f31be67daeba8b1"
+    },
+    {
+      "sha": "b4460e5c2a",
+      "message": "test: remove unnecessary volatile designations (#4899) (#4942)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4942",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b4460e5c2a67bafe2079a4250dfe7eb0ae5c8150"
+    },
+    {
+      "sha": "dfaa189e69",
+      "message": "Fix flaky IO threads active-time test (#5602)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5602",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dfaa189e69152271479b4fa78bc24e41279fd78c"
+    },
     {
       "sha": "8e0a08f74f",
       "message": "Fix FAST expire cycle ignoring a high stale percentage (#5734)",

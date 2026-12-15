@@ -2,12 +2,13 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 30,
-  "commit_count": 22,
+  "score": 31,
+  "commit_count": 23,
   "review_count": 8,
   "repos": [
     "libvalkey",
-    "valkey"
+    "valkey",
+    "valkey-review-bot"
   ],
   "commit_list": [
     {
@@ -33,6 +34,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/4857",
       "commit_url": "https://github.com/valkey-io/valkey/commit/cbade296000da534e3dc80fc509437bc3d190b70"
+    },
+    {
+      "sha": "ac364d1f51",
+      "message": "Label PRs when the bot marks them ready for human review",
+      "date": "2026-12-03",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/68",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ac364d1f511b92f10264ecf01de5ab688f0171ed"
     },
     {
       "sha": "c0e9bcc3e9",

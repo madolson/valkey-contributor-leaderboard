@@ -2,13 +2,21 @@
   "title": "Marti2203",
   "login": "Marti2203",
   "avatar_url": "https://avatars.githubusercontent.com/u/7456946?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "0720ad4561",
+      "message": "Match the whole IPv6 address in the CLIENT LIST and CLIENT KILL IP filter (#5650)",
+      "date": "2026-12-14",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5650",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0720ad4561f7e25b959e48994f31be67daeba8b1"
+    },
     {
       "sha": "3125f51156",
       "message": "Fix breakpoint list corruption when deleting a Lua debugger breakpoint (#5058)",

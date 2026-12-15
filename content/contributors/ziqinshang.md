@@ -2,15 +2,63 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 20,
+  "score": 26,
   "commit_count": 0,
-  "review_count": 20,
+  "review_count": 26,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "2a1ba78750",
+      "message": "test(go): deflake TestSubscriptionSyncTimestampMetricOnSuccess (#7265)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7265",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2a1ba78750dfe3a7b9f2b8c50288aedec348c1ab"
+    },
+    {
+      "sha": "092c642123",
+      "message": "test(python): aim the MIGRATE error cases at a refused local port (#7925)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7925",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/092c64212344cb374799929027d4ad4f2d036f18"
+    },
+    {
+      "sha": "fd0f38b910",
+      "message": "test(utils): never hand the same port to two nodes of one test cluster (#8011)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8011",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fd0f38b9107503bda30101bcfc234759ef3ed3c8"
+    },
+    {
+      "sha": "2dfc57f429",
+      "message": "fix(core): allow transactions in read-only isolated scopes (#8159)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8159",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2dfc57f42927cdf125efdff5f0ccc959050ea810"
+    },
+    {
+      "sha": "a6f23fdb51",
+      "message": "test(go): stop integration tests importing the internal package (#8189)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8189",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a6f23fdb51c8d730858d901e3700578656389022"
+    },
+    {
+      "sha": "6828a99441",
+      "message": "fix(core): mark HTTL, HPTTL, HEXPIRETIME, HPEXPIRETIME as readonly (#7717)",
+      "date": "2026-12-14",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7717",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6828a99441858440d1b85436e127be9b181091d5"
+    },
     {
       "sha": "9359f0e4cc",
       "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",
