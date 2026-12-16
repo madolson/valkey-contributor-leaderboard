@@ -2,8 +2,8 @@
   "title": "danielfrankcom",
   "login": "danielfrankcom",
   "avatar_url": "https://avatars.githubusercontent.com/u/15225573?v=4",
-  "score": 12,
-  "commit_count": 11,
+  "score": 13,
+  "commit_count": 12,
   "review_count": 1,
   "repos": [
     "spring-data-valkey",
@@ -14,6 +14,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "0fe1264a6b",
+      "message": "Add site search with Pagefind (#723)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/723",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0fe1264a6b29b9d3bb99b5b7b1a0cf56f1d25b2b"
+    },
     {
       "sha": "68cd5e32aa",
       "message": "Federate docs search with other Valkey sites (#118)",

@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 292,
-  "commit_count": 105,
-  "review_count": 187,
+  "score": 295,
+  "commit_count": 106,
+  "review_count": 189,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "f1737f081b",
+      "message": "ci: publish the git tag as written for prerelease images (#847)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/847",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f1737f081b165cf44f160d575c85bdfc8237ebfe"
+    },
     {
       "sha": "ceaab95252",
       "message": "chore(api): enable the kube-api-linter requiredfields rule (#834)",
@@ -855,6 +863,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5e1395c5c3",
+      "message": "feat(valkey-operator): add extraVolumes and extraVolumeMounts (#378)",
+      "date": "2026-12-15",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/378",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/5e1395c5c3a2d236c7a6be67e30912771ce3fbce"
+    },
+    {
+      "sha": "c001d7321b",
+      "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c001d7321bda744ea059dd6170fd413c2663f695"
+    },
     {
       "sha": "5a5a45dde4",
       "message": "chore(api): enable kube-api-linter defaults rule (#837)",

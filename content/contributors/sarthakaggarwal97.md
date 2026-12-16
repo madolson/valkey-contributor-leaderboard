@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 510,
-  "commit_count": 152,
-  "review_count": 358,
+  "score": 516,
+  "commit_count": 157,
+  "review_count": 359,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -19,6 +19,46 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "a2aea06518",
+      "message": "Stop signing the DCO as the bot, and name the model instead (#190)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/190",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/a2aea06518237e03d8dad05f5fe989275350edfa"
+    },
+    {
+      "sha": "2d9ded3219",
+      "message": "Propose fixes for what committers keep correcting (#189)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/189",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/2d9ded32193f112c87833cbbf0d55a6d891f80ae"
+    },
+    {
+      "sha": "e0f988c67d",
+      "message": "Drop a reverted backport from a sweep's Applied list (#185)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/185",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/e0f988c67daf6882a316bd940f4e3151ae7dc681"
+    },
+    {
+      "sha": "b2b5962157",
+      "message": "Keep a pull request's failed revisions counted behind other runs (#184)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/184",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/b2b5962157840e8b8602df3ce0a3cb58d560829a"
+    },
+    {
+      "sha": "fcf91e2a3d",
+      "message": "Publish private bug-class reports as issues the bot fixes (#183)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/183",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/fcf91e2a3dc2c8796389aff50685f84edd00862a"
+    },
     {
       "sha": "646bab2408",
       "message": "Remove the TLS compression paragraph from the streaming compression post (#840)",
@@ -1237,6 +1277,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3b0c0b3487",
+      "message": " Stale PRs job: pick which inactive pull requests are due for review (#174)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/174",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/3b0c0b3487e3c2f5df9482245683da9eb4bc74c5"
+    },
     {
       "sha": "b72ba78bf2",
       "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",

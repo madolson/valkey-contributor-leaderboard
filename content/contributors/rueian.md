@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 98,
+  "score": 100,
   "commit_count": 9,
-  "review_count": 89,
+  "review_count": 91,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4cb42c3b36",
+      "message": "fix(mux): close a wire that was dialed while the mux was closing (#249)",
+      "date": "2026-12-16",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/249",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/4cb42c3b366bf4390159594207d3deb6f999acca"
+    },
+    {
+      "sha": "7619d62bdd",
+      "message": "fix: keep integer map keys in ToAny, AsStrMap and AsIntMap (#250)",
+      "date": "2026-12-15",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/250",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/7619d62bdd98036fdc9f26a6717b8c061ddc376b"
+    },
     {
       "sha": "8efcc58db9",
       "message": "feat(cluster): learn slot owners from MOVED replies (#209)",

@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 187,
+  "score": 188,
   "commit_count": 49,
-  "review_count": 138,
+  "review_count": 139,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -407,6 +407,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "76fc70d625",
+      "message": "Make docs/ the source for the search command and topic pages (#1819)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1819",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/76fc70d6256509c703247f842e567fb190c513a4"
+    },
     {
       "sha": "d83472278d",
       "message": "Fix flaky eviction test under random eviction policies (#1466)",

@@ -2,8 +2,8 @@
   "title": "martinrvisser",
   "login": "martinrvisser",
   "avatar_url": "https://avatars.githubusercontent.com/u/7462581?v=4",
-  "score": 9,
-  "commit_count": 7,
+  "score": 12,
+  "commit_count": 10,
   "review_count": 2,
   "repos": [
     "valkey",
@@ -11,6 +11,30 @@
     "valkey-ldap"
   ],
   "commit_list": [
+    {
+      "sha": "fa42c214e5",
+      "message": "Merge the 1.1 branch into main",
+      "date": "2026-12-15",
+      "repo": "valkey-ldap",
+      "pr_url": "https://github.com/valkey-io/valkey-ldap/pull/81",
+      "commit_url": "https://github.com/valkey-io/valkey-ldap/commit/fa42c214e52094f6346a5e125991533dc00c6d16"
+    },
+    {
+      "sha": "f8ae6dbe9e",
+      "message": "Guarantee allocation alignment with any Valkey allocator",
+      "date": "2026-12-15",
+      "repo": "valkey-ldap",
+      "pr_url": "https://github.com/valkey-io/valkey-ldap/pull/84",
+      "commit_url": "https://github.com/valkey-io/valkey-ldap/commit/f8ae6dbe9e5851dca6384514b4d31554cd9f9436"
+    },
+    {
+      "sha": "63c2d7d4cc",
+      "message": "ci: reduce ASLR entropy so the ASAN-built Valkey starts reliably",
+      "date": "2026-12-15",
+      "repo": "valkey-ldap",
+      "pr_url": "https://github.com/valkey-io/valkey-ldap/pull/85",
+      "commit_url": "https://github.com/valkey-io/valkey-ldap/commit/63c2d7d4ccfba10806ff06f018fb6b06266ad6f3"
+    },
     {
       "sha": "efd24cbd56",
       "message": "Return actual error on failed AUTH attempt",

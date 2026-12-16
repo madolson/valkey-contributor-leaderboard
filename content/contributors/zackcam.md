@@ -2,9 +2,9 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 138,
+  "score": 139,
   "commit_count": 69,
-  "review_count": 69,
+  "review_count": 70,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -626,6 +626,14 @@
       "repo": "valkey-bloom",
       "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
       "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/ef545dd65a7b47ba131579c83f9dbaab07ef4343"
+    },
+    {
+      "sha": "f4c2573fc9",
+      "message": "Move documentation from valkey-doc into docs/ (#225)",
+      "date": "2026-12-15",
+      "repo": "valkey-large-object",
+      "pr_url": "https://github.com/valkey-io/valkey-large-object/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-large-object/commit/f4c2573fc9454f249f946a20059b2eb49a147ce2"
     },
     {
       "sha": "6b806eb189",

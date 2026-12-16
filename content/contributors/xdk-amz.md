@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 58,
+  "score": 64,
   "commit_count": 10,
-  "review_count": 48,
+  "review_count": 54,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a2aea06518",
+      "message": "Stop signing the DCO as the bot, and name the model instead (#190)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/190",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/a2aea06518237e03d8dad05f5fe989275350edfa"
+    },
+    {
+      "sha": "2d9ded3219",
+      "message": "Propose fixes for what committers keep correcting (#189)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/189",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/2d9ded32193f112c87833cbbf0d55a6d891f80ae"
+    },
+    {
+      "sha": "e0f988c67d",
+      "message": "Drop a reverted backport from a sweep's Applied list (#185)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/185",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/e0f988c67daf6882a316bd940f4e3151ae7dc681"
+    },
+    {
+      "sha": "b2b5962157",
+      "message": "Keep a pull request's failed revisions counted behind other runs (#184)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/184",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/b2b5962157840e8b8602df3ce0a3cb58d560829a"
+    },
+    {
+      "sha": "fcf91e2a3d",
+      "message": "Publish private bug-class reports as issues the bot fixes (#183)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/183",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/fcf91e2a3dc2c8796389aff50685f84edd00862a"
+    },
+    {
+      "sha": "fcf91e2a3d",
+      "message": "Publish private bug-class reports as issues the bot fixes (#183)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/183",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/fcf91e2a3dc2c8796389aff50685f84edd00862a"
+    },
     {
       "sha": "b4460e5c2a",
       "message": "test: remove unnecessary volatile designations (#4899) (#4942)",

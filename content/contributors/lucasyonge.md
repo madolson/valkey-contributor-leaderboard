@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 34,
+  "score": 35,
   "commit_count": 5,
-  "review_count": 29,
+  "review_count": 30,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8b2319409c",
+      "message": "Fix monotonic condition waits on macOS (#94)",
+      "date": "2026-12-15",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/94",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/8b2319409c982f3e08dbad6daffe03abdcb7486c"
+    },
     {
       "sha": "dbae7fc85a",
       "message": "Fix valkey-benchmark --precision help text (#5010)",

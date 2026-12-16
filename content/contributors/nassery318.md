@@ -2,9 +2,9 @@
   "title": "nassery318",
   "login": "nassery318",
   "avatar_url": "https://avatars.githubusercontent.com/u/86083902?v=4",
-  "score": 176,
+  "score": 177,
   "commit_count": 129,
-  "review_count": 47,
+  "review_count": 48,
   "repos": [
     "valkey-admin"
   ],
@@ -1043,6 +1043,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7073f0a01e",
+      "message": "Show binary elements in collection keys instead of hiding the whole key (#557)",
+      "date": "2026-12-15",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/557",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/7073f0a01ebfaff26aa7e55ee18750fa32e71fc0"
+    },
     {
       "sha": "afc16e1a4b",
       "message": "Update version to 1.4.0. (#604)",

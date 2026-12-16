@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 634,
-  "commit_count": 216,
-  "review_count": 418,
+  "score": 640,
+  "commit_count": 217,
+  "review_count": 423,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "7b82b81a5a",
+      "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7826",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b82b81a5afb806db40d05772161ee7200afa673"
+    },
     {
       "sha": "2a1ba78750",
       "message": "test(go): deflake TestSubscriptionSyncTimestampMetricOnSuccess (#7265)",
@@ -1745,6 +1753,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0e51d2dee8",
+      "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8167",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0e51d2dee836d22e9efa0889752f1f0e1ac9d560"
+    },
+    {
+      "sha": "18423e4ee4",
+      "message": "fix(core): apply the default decompressed size limit when none is set (#8264)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8264",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/18423e4ee497d006539f14c999cb90c0081f7a17"
+    },
+    {
+      "sha": "a08caab7d5",
+      "message": "ci(python): run async and sync PubSub tests in parallel (#8162)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8162",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a08caab7d55e21649310065143eb528d629f7356"
+    },
+    {
+      "sha": "636f170782",
+      "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8160",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/636f1707827b5f4bc987bbd2beb0deb276c47f4b"
+    },
+    {
+      "sha": "ff1b19d0d1",
+      "message": "chore(deps): bump valkey-glide to v2.7.0 (#502)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/502",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ff1b19d0d16aa767c08b3e2c29af6803b49bead4"
+    },
     {
       "sha": "2a9d86f15c",
       "message": "build(deps): bump the patch-updates group across 1 directory with 2 updates (#8203)",

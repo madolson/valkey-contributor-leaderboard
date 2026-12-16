@@ -2,15 +2,23 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 26,
+  "score": 27,
   "commit_count": 0,
-  "review_count": 26,
+  "review_count": 27,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "7b82b81a5a",
+      "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7826",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b82b81a5afb806db40d05772161ee7200afa673"
+    },
     {
       "sha": "2a1ba78750",
       "message": "test(go): deflake TestSubscriptionSyncTimestampMetricOnSuccess (#7265)",

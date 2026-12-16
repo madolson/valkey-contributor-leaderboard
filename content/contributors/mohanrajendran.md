@@ -2,14 +2,38 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 43,
-  "commit_count": 18,
+  "score": 46,
+  "commit_count": 21,
   "review_count": 25,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "80cd0e80b8",
+      "message": "fix(aggregate): compute STDDEV with Welford's update (#1827)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1827",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/80cd0e80b854b2b395b1ed84570b615e008a9869"
+    },
+    {
+      "sha": "b839c19d40",
+      "message": "fix(expr): read non-ASCII characters in an attribute name (#1830)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1830",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/b839c19d4098782619a3e40f427a5ba3de20d91e"
+    },
+    {
+      "sha": "d2c813ef26",
+      "message": "perf(aggregate): read the record in place in Attribute::GetValue (#1846)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1846",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d2c813ef26958b52628198de9261e0218febb88b"
+    },
     {
       "sha": "c63f4b68ab",
       "message": "chore(utils): remove the unused LRU utility (#1805)",

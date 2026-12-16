@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 460,
-  "commit_count": 251,
-  "review_count": 209,
+  "score": 464,
+  "commit_count": 253,
+  "review_count": 211,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "18423e4ee4",
+      "message": "fix(core): apply the default decompressed size limit when none is set (#8264)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8264",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/18423e4ee497d006539f14c999cb90c0081f7a17"
+    },
+    {
+      "sha": "b84de07a02",
+      "message": "chore(release): cherry-pick v1.3.0 commits to `main` (#735)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/735",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b84de07a02c88e358c67dc16c21cda3960863ac1"
+    },
     {
       "sha": "efa7cdde84",
       "message": "test: fix flaky client-side cache and `BGSAVE` tests (#726)",
@@ -2025,6 +2041,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "636f170782",
+      "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8160",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/636f1707827b5f4bc987bbd2beb0deb276c47f4b"
+    },
+    {
+      "sha": "9324017dcf",
+      "message": "chore(php): release 1.3.0 (#509)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/9324017dcf79bedf394a54ec6145edf9526da346"
+    },
     {
       "sha": "2a9d86f15c",
       "message": "build(deps): bump the patch-updates group across 1 directory with 2 updates (#8203)",

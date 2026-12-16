@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 30,
-  "commit_count": 29,
+  "score": 31,
+  "commit_count": 30,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "c001d7321b",
+      "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c001d7321bda744ea059dd6170fd413c2663f695"
+    },
     {
       "sha": "db49e2d9a4",
       "message": "fix: attach and sync scale-out replicas before migrating slots (#745)",

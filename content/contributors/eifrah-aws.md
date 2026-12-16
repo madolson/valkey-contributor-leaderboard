@@ -2,8 +2,8 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 229,
-  "commit_count": 103,
+  "score": 230,
+  "commit_count": 104,
   "review_count": 126,
   "repos": [
     "valkey",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "9ffca7c031",
+      "message": "Fix rdb dir-change bgsave test under --log-req-res (#5783)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5783",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9ffca7c03145e839b79f3593b9109d649365e90a"
+    },
     {
       "sha": "dfaa189e69",
       "message": "Fix flaky IO threads active-time test (#5602)",

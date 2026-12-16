@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 156,
-  "commit_count": 47,
-  "review_count": 109,
+  "score": 161,
+  "commit_count": 50,
+  "review_count": 111,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "0e51d2dee8",
+      "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8167",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0e51d2dee836d22e9efa0889752f1f0e1ac9d560"
+    },
+    {
+      "sha": "a08caab7d5",
+      "message": "ci(python): run async and sync PubSub tests in parallel (#8162)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8162",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a08caab7d55e21649310065143eb528d629f7356"
+    },
+    {
+      "sha": "636f170782",
+      "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8160",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/636f1707827b5f4bc987bbd2beb0deb276c47f4b"
+    },
     {
       "sha": "d10ebc24d4",
       "message": "test(ffi): import TcpListener in the device region test (#8156)",
@@ -391,6 +415,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "52e5cc092a",
+      "message": "fix(core): close a pooled client's connection when the pool discards it (#8087)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8087",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/52e5cc092a057f72331a6147ba5dad0f6ae04cca"
+    },
+    {
+      "sha": "52e5cc092a",
+      "message": "fix(core): close a pooled client's connection when the pool discards it (#8087)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8087",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/52e5cc092a057f72331a6147ba5dad0f6ae04cca"
+    },
     {
       "sha": "58aad98830",
       "message": "test(core): fix flaky timeout watchdog deadline test (#7611)",

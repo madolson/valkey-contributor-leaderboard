@@ -2,9 +2,9 @@
   "title": "daanvinken",
   "login": "daanvinken",
   "avatar_url": "https://avatars.githubusercontent.com/u/47114744?v=4",
-  "score": 62,
+  "score": 63,
   "commit_count": 31,
-  "review_count": 31,
+  "review_count": 32,
   "repos": [
     "valkey-helm",
     "valkey-operator"
@@ -260,6 +260,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c001d7321b",
+      "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c001d7321bda744ea059dd6170fd413c2663f695"
+    },
     {
       "sha": "eb04239dd5",
       "message": "fix: reject adding or removing networking.tls on a running cluster (#804)",

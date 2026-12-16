@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 396,
+  "score": 400,
   "commit_count": 115,
-  "review_count": 281,
+  "review_count": 285,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "80cd0e80b8",
+      "message": "fix(aggregate): compute STDDEV with Welford's update (#1827)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1827",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/80cd0e80b854b2b395b1ed84570b615e008a9869"
+    },
+    {
+      "sha": "b839c19d40",
+      "message": "fix(expr): read non-ASCII characters in an attribute name (#1830)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1830",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/b839c19d4098782619a3e40f427a5ba3de20d91e"
+    },
+    {
+      "sha": "d2c813ef26",
+      "message": "perf(aggregate): read the record in place in Attribute::GetValue (#1846)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1846",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d2c813ef26958b52628198de9261e0218febb88b"
+    },
+    {
+      "sha": "ff8dc488a2",
+      "message": "Enable background shard reply in cluster mode fanout (#1661)",
+      "date": "2026-12-15",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1661",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ff8dc488a2c4c769da4fc1402db7e511cde13bcf"
+    },
     {
       "sha": "49a4a70048",
       "message": "Round calloc's total, not each element, to 16 bytes (#1818)",

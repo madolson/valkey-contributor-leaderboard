@@ -2,14 +2,22 @@
   "title": "zhulipeng",
   "login": "zhulipeng",
   "avatar_url": "https://avatars.githubusercontent.com/u/698621?v=4",
-  "score": 29,
-  "commit_count": 22,
+  "score": 30,
+  "commit_count": 23,
   "review_count": 7,
   "repos": [
     "valkey",
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "7612e1c7f0",
+      "message": "Use relaxed stores for two atomics written on every command (#5816)",
+      "date": "2026-12-15",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5816",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7612e1c7f0871fd57416dc5bd05f86b4cb911a64"
+    },
     {
       "sha": "b0c7ed3df3",
       "message": "Update GitHub username for Lipeng Zhu from lipzhu to zhulipeng (#571)",

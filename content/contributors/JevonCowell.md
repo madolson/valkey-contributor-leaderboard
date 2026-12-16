@@ -2,14 +2,23 @@
   "title": "JevonCowell",
   "login": "JevonCowell",
   "avatar_url": "https://avatars.githubusercontent.com/u/114682875?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-bloom",
+    "valkey-helm",
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "5e1395c5c3",
+      "message": "feat(valkey-operator): add extraVolumes and extraVolumeMounts (#378)",
+      "date": "2026-12-15",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/378",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/5e1395c5c3a2d236c7a6be67e30912771ce3fbce"
+    },
     {
       "sha": "48be54ab7f",
       "message": "Add a wait for an AOF rewrite to finish and fix waitForReplicaOffsetToSyncUp (#17)",

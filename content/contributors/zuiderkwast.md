@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1360,
+  "score": 1362,
   "commit_count": 163,
-  "review_count": 1197,
+  "review_count": 1199,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1327,6 +1327,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c8f6ed2978",
+      "message": "Fix empty shard reconfiguration after CLUSTER RESET SOFT / REPLICATE NO ONE (#2989)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/2989",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c8f6ed29781a58f8aa7bc398780f5e848f15adae"
+    },
+    {
+      "sha": "7612e1c7f0",
+      "message": "Use relaxed stores for two atomics written on every command (#5816)",
+      "date": "2026-12-15",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5816",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7612e1c7f0871fd57416dc5bd05f86b4cb911a64"
+    },
     {
       "sha": "38d95997e5",
       "message": "Fix 32-bit atomic linking on powerpc (#663)",

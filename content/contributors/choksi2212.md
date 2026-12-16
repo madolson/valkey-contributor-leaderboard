@@ -2,13 +2,21 @@
   "title": "choksi2212",
   "login": "choksi2212",
   "avatar_url": "https://avatars.githubusercontent.com/u/162600900?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "c0188cb0d4",
+      "message": "fix(controller): refuse system password regeneration on a cluster with running nodes (#521)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/521",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c0188cb0d40991bf83b70d12837b72c5d58a1c2f"
+    },
     {
       "sha": "f242f2cb7a",
       "message": "fix(tls): keep a clientAuth roll from stalling on not-yet-restarted pods (#516)",

@@ -2,13 +2,22 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 24,
-  "commit_count": 16,
+  "score": 25,
+  "commit_count": 17,
   "review_count": 8,
   "repos": [
-    "valkey"
+    "valkey",
+    "valkey-proxy"
   ],
   "commit_list": [
+    {
+      "sha": "8b2319409c",
+      "message": "Fix monotonic condition waits on macOS (#94)",
+      "date": "2026-12-15",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/94",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/8b2319409c982f3e08dbad6daffe03abdcb7486c"
+    },
     {
       "sha": "ce330c3c27",
       "message": "Keep HSETEX keys named like validation flags when propagating (#4947)",

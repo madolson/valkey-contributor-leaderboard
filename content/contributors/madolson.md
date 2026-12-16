@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1212,
-  "commit_count": 331,
-  "review_count": 881,
+  "score": 1220,
+  "commit_count": 333,
+  "review_count": 887,
   "repos": [
     ".github",
     "assets",
@@ -17,6 +17,7 @@
     "valkey-hashes",
     "valkey-io.github.io",
     "valkey-json",
+    "valkey-large-object",
     "valkey-perf-benchmark",
     "valkey-release-automation",
     "valkey-rfc",
@@ -24,12 +25,28 @@
   ],
   "commit_list": [
     {
+      "sha": "76fc70d625",
+      "message": "Make docs/ the source for the search command and topic pages (#1819)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1819",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/76fc70d6256509c703247f842e567fb190c513a4"
+    },
+    {
       "sha": "5a9f8fabcc",
       "message": "Correct bloom false positive wording and command complexity",
       "date": "2026-12-15",
       "repo": "valkey-bloom",
       "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/136",
       "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/5a9f8fabcceeae0b813c11f624e579ddd4e0de2a"
+    },
+    {
+      "sha": "f4c2573fc9",
+      "message": "Move documentation from valkey-doc into docs/ (#225)",
+      "date": "2026-12-15",
+      "repo": "valkey-large-object",
+      "pr_url": "https://github.com/valkey-io/valkey-large-object/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-large-object/commit/f4c2573fc9454f249f946a20059b2eb49a147ce2"
     },
     {
       "sha": "49a4a70048",
@@ -2673,6 +2690,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c8f6ed2978",
+      "message": "Fix empty shard reconfiguration after CLUSTER RESET SOFT / REPLICATE NO ONE (#2989)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/2989",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c8f6ed29781a58f8aa7bc398780f5e848f15adae"
+    },
+    {
+      "sha": "def22ead2a",
+      "message": "Load RDB sets without O(N^2) listpack duplicate checks (#5698)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5698",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/def22ead2afe53f5884f3d22027b4377a49384e9"
+    },
+    {
+      "sha": "fd7df73fbe",
+      "message": "Buffer RDB and AOF file I/O in rio instead of calling stdio per item (#5700)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5700",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fd7df73fbe336c585c0ec6f3afbb4ba2e12f588c"
+    },
+    {
+      "sha": "33255c71a1",
+      "message": "Add author profile for Yang Zhao (#841)",
+      "date": "2026-12-16",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/841",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/33255c71a10167e585d1e6be7611d733e497c6d8"
+    },
+    {
+      "sha": "d88da811d2",
+      "message": "Document that FUNCTION write subcommands are not in @dangerous and act on libraries shared by all users (#5993)",
+      "date": "2026-12-15",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5993",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/d88da811d24ef13a9fad8a74176a4c5388c18c45"
+    },
+    {
+      "sha": "0fe1264a6b",
+      "message": "Add site search with Pagefind (#723)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/723",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0fe1264a6b29b9d3bb99b5b7b1a0cf56f1d25b2b"
+    },
     {
       "sha": "646bab2408",
       "message": "Remove the TLS compression paragraph from the streaming compression post (#840)",

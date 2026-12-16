@@ -2,9 +2,9 @@
   "title": "pnbrown",
   "login": "pnbrown",
   "avatar_url": "https://avatars.githubusercontent.com/u/10396286?v=4",
-  "score": 17,
+  "score": 18,
   "commit_count": 9,
-  "review_count": 8,
+  "review_count": 9,
   "repos": [
     "valkey-io.github.io"
   ],
@@ -83,6 +83,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0fe1264a6b",
+      "message": "Add site search with Pagefind (#723)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/723",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0fe1264a6b29b9d3bb99b5b7b1a0cf56f1d25b2b"
+    },
     {
       "sha": "4fe4f7c748",
       "message": "Fix community logo strip and flatten background (#776)",

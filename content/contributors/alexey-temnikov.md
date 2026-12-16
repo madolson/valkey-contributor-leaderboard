@@ -2,9 +2,9 @@
   "title": "alexey-temnikov",
   "login": "alexey-temnikov",
   "avatar_url": "https://avatars.githubusercontent.com/u/7035336?v=4",
-  "score": 39,
+  "score": 40,
   "commit_count": 18,
-  "review_count": 21,
+  "review_count": 22,
   "repos": [
     "spring-data-valkey",
     "valkey-admin",
@@ -163,6 +163,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0fe1264a6b",
+      "message": "Add site search with Pagefind (#723)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/723",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0fe1264a6b29b9d3bb99b5b7b1a0cf56f1d25b2b"
+    },
     {
       "sha": "6e403afa19",
       "message": "feat(vector-range): add epsilon-aware HNSW range traversal (#1546)",

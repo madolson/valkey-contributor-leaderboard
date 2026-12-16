@@ -2,9 +2,9 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 341,
+  "score": 343,
   "commit_count": 103,
-  "review_count": 238,
+  "review_count": 240,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -840,6 +840,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "52e5cc092a",
+      "message": "fix(core): close a pooled client's connection when the pool discards it (#8087)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8087",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/52e5cc092a057f72331a6147ba5dad0f6ae04cca"
+    },
+    {
+      "sha": "3c53319d3e",
+      "message": "feat(php): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#529)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/3c53319d3e5ff780e5d6558e634603cbb8d7f49a"
+    },
     {
       "sha": "b931367e48",
       "message": "refactor(search): remove options valkey-search ignores from the typed APIs (#7942)",

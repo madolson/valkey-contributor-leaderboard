@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1020,
+  "score": 1022,
   "commit_count": 45,
-  "review_count": 975,
+  "review_count": 977,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0e51d2dee8",
+      "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8167",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0e51d2dee836d22e9efa0889752f1f0e1ac9d560"
+    },
+    {
+      "sha": "636f170782",
+      "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8160",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/636f1707827b5f4bc987bbd2beb0deb276c47f4b"
+    },
     {
       "sha": "9359f0e4cc",
       "message": "fix(node): stop queueing and leaking non-message push notifications (#8089)",

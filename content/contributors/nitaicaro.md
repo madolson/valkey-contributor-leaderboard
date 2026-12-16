@@ -2,14 +2,23 @@
   "title": "nitaicaro",
   "login": "nitaicaro",
   "avatar_url": "https://avatars.githubusercontent.com/u/42576749?v=4",
-  "score": 24,
-  "commit_count": 18,
+  "score": 25,
+  "commit_count": 19,
   "review_count": 6,
   "repos": [
     "valkey",
-    "valkey-doc"
+    "valkey-doc",
+    "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "21950fca92",
+      "message": "Add blog post for forkless save and full sync (#796)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/796",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/21950fca927bf7ed55231866f848432232a9e407"
+    },
     {
       "sha": "f5942088c9",
       "message": "Add CONFIG INFO command documentation (#458)",

@@ -2,8 +2,8 @@
   "title": "adam-fowler",
   "login": "adam-fowler",
   "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
-  "score": 188,
-  "commit_count": 145,
+  "score": 190,
+  "commit_count": 147,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,22 @@
     "valkey-swift"
   ],
   "commit_list": [
+    {
+      "sha": "299763d52c",
+      "message": "Sentinel timers (#422)",
+      "date": "2026-12-15",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/422",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/299763d52c4a16e4d687c33109ecc8bce33d452a"
+    },
+    {
+      "sha": "0480f1be77",
+      "message": "Fix cluster shutdown while there is code waiting on cluster (#425)",
+      "date": "2026-12-15",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/425",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/0480f1be77822c278fba03c854f70e22f2e75eee"
+    },
     {
       "sha": "aceda027b7",
       "message": "Use libedit for ValkeyCLI input (so we have history) (#420)",

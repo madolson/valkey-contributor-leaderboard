@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 53,
-  "commit_count": 53,
+  "score": 54,
+  "commit_count": 54,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -18,6 +18,14 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "68bba79faf",
+      "message": "ci: serve the PIE test repository from a file:// URL (#535)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/535",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/68bba79faf446b6c73cce15dadb043f41a74c0d5"
     },
     {
       "sha": "56faf00da7",

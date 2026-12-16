@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 361,
+  "score": 365,
   "commit_count": 149,
-  "review_count": 212,
+  "review_count": 216,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fd238bac44",
+      "message": "adds note about atomic slot migration compat (#840)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/840",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/fd238bac44274eb4732d862abb1cf11f0713ca4a"
+    },
+    {
+      "sha": "c001d7321b",
+      "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/816",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c001d7321bda744ea059dd6170fd413c2663f695"
+    },
+    {
+      "sha": "f1737f081b",
+      "message": "ci: publish the git tag as written for prerelease images (#847)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/847",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/f1737f081b165cf44f160d575c85bdfc8237ebfe"
+    },
+    {
+      "sha": "c0188cb0d4",
+      "message": "fix(controller): refuse system password regeneration on a cluster with running nodes (#521)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/521",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c0188cb0d40991bf83b70d12837b72c5d58a1c2f"
+    },
     {
       "sha": "ceaab95252",
       "message": "chore(api): enable the kube-api-linter requiredfields rule (#834)",

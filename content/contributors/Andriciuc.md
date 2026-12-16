@@ -2,13 +2,14 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 58,
+  "score": 60,
   "commit_count": 30,
-  "review_count": 28,
+  "review_count": 30,
   "repos": [
     "valkey",
     "valkey-doc",
-    "valkey-io.github.io"
+    "valkey-io.github.io",
+    "valkey-operator"
   ],
   "commit_list": [
     {
@@ -253,6 +254,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "21950fca92",
+      "message": "Add blog post for forkless save and full sync (#796)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/796",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/21950fca927bf7ed55231866f848432232a9e407"
+    },
+    {
+      "sha": "fd238bac44",
+      "message": "adds note about atomic slot migration compat (#840)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/840",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/fd238bac44274eb4732d862abb1cf11f0713ca4a"
+    },
     {
       "sha": "d8ce67b2d1",
       "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",

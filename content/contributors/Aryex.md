@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 454,
-  "commit_count": 178,
-  "review_count": 276,
+  "score": 458,
+  "commit_count": 179,
+  "review_count": 279,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "ff1b19d0d1",
+      "message": "chore(deps): bump valkey-glide to v2.7.0 (#502)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/502",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ff1b19d0d16aa767c08b3e2c29af6803b49bead4"
+    },
     {
       "sha": "c507fdd23c",
       "message": "docs(search): Update Search module guide (#421)",
@@ -1442,6 +1450,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a08caab7d5",
+      "message": "ci(python): run async and sync PubSub tests in parallel (#8162)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8162",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a08caab7d55e21649310065143eb528d629f7356"
+    },
+    {
+      "sha": "7b82b81a5a",
+      "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7826",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b82b81a5afb806db40d05772161ee7200afa673"
+    },
+    {
+      "sha": "b84de07a02",
+      "message": "chore(release): cherry-pick v1.3.0 commits to `main` (#735)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/735",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b84de07a02c88e358c67dc16c21cda3960863ac1"
+    },
     {
       "sha": "2a1ba78750",
       "message": "test(go): deflake TestSubscriptionSyncTimestampMetricOnSuccess (#7265)",

@@ -2,9 +2,9 @@
   "title": "dvkashapov",
   "login": "dvkashapov",
   "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
-  "score": 144,
+  "score": 145,
   "commit_count": 27,
-  "review_count": 117,
+  "review_count": 118,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -232,6 +232,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7612e1c7f0",
+      "message": "Use relaxed stores for two atomics written on every command (#5816)",
+      "date": "2026-12-15",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5816",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7612e1c7f0871fd57416dc5bd05f86b4cb911a64"
+    },
     {
       "sha": "3f998fba6a",
       "message": "Bump github/codeql-action from 4.39.5 to 4.39.6 (#98)",

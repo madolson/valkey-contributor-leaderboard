@@ -2,8 +2,8 @@
   "title": "yang-z-o",
   "login": "yang-z-o",
   "avatar_url": "https://avatars.githubusercontent.com/u/30397795?v=4",
-  "score": 20,
-  "commit_count": 14,
+  "score": 21,
+  "commit_count": 15,
   "review_count": 6,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-swift"
   ],
   "commit_list": [
+    {
+      "sha": "33255c71a1",
+      "message": "Add author profile for Yang Zhao (#841)",
+      "date": "2026-12-16",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/841",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/33255c71a10167e585d1e6be7611d733e497c6d8"
+    },
     {
       "sha": "b9a02c9de9",
       "message": "Document ACL roles (#497)",

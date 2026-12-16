@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 98,
-  "commit_count": 23,
-  "review_count": 75,
+  "score": 103,
+  "commit_count": 24,
+  "review_count": 79,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "9324017dcf",
+      "message": "chore(php): release 1.3.0 (#509)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/9324017dcf79bedf394a54ec6145edf9526da346"
+    },
     {
       "sha": "540e96312f",
       "message": "docs(php): fix stale PHP documentation for the 1.3.0 release (#424)",
@@ -206,6 +214,38 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "18423e4ee4",
+      "message": "fix(core): apply the default decompressed size limit when none is set (#8264)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8264",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/18423e4ee497d006539f14c999cb90c0081f7a17"
+    },
+    {
+      "sha": "b84de07a02",
+      "message": "chore(release): cherry-pick v1.3.0 commits to `main` (#735)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/735",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b84de07a02c88e358c67dc16c21cda3960863ac1"
+    },
+    {
+      "sha": "3c53319d3e",
+      "message": "feat(php): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#529)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/3c53319d3e5ff780e5d6558e634603cbb8d7f49a"
+    },
+    {
+      "sha": "ff1b19d0d1",
+      "message": "chore(deps): bump valkey-glide to v2.7.0 (#502)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/502",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/ff1b19d0d16aa767c08b3e2c29af6803b49bead4"
     },
     {
       "sha": "56faf00da7",

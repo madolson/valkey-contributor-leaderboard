@@ -2,13 +2,21 @@
   "title": "PerryLink",
   "login": "PerryLink",
   "avatar_url": "https://avatars.githubusercontent.com/u/255665900?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "4cb42c3b36",
+      "message": "fix(mux): close a wire that was dialed while the mux was closing (#249)",
+      "date": "2026-12-16",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/249",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/4cb42c3b366bf4390159594207d3deb6f999acca"
+    },
     {
       "sha": "b9aeeb1d1d",
       "message": "docs: drop the outdated Google Cloud Memorystore caching note (#230)",

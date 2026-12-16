@@ -2,8 +2,8 @@
   "title": "avifenesh",
   "login": "avifenesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/55848801?v=4",
-  "score": 274,
-  "commit_count": 106,
+  "score": 276,
+  "commit_count": 108,
   "review_count": 168,
   "repos": [
     "valkey",
@@ -15,6 +15,22 @@
     "valkey-skills"
   ],
   "commit_list": [
+    {
+      "sha": "eea7e51863",
+      "message": "Default the OpenAI fallback to GPT-6.3 Astra",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/134",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/eea7e518636e833d5c0e8b59e6eb944b872c22ee"
+    },
+    {
+      "sha": "8ff04d1147",
+      "message": "Update the remaining base images and the agnix version",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/67",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/8ff04d11471d8ebee399ad7f81aa6e4907940670"
+    },
     {
       "sha": "d16b6989df",
       "message": "Merge pull request #73 from valkey-io/feat/resolve-fixed-threads",
@@ -866,12 +882,284 @@
   ],
   "review_list": [
     {
+      "sha": "622ef95471",
+      "message": "Bump the security-and-patches group across 1 directory with 17 updates",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/80",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/622ef95471c113810cf81ce32e26f4b5668333fb"
+    },
+    {
+      "sha": "17ca65050a",
+      "message": "Bump the security-and-patches group across 1 directory with 16 updates",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/82",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/17ca65050a9a048abc6596e9df143ed3f0791b02"
+    },
+    {
+      "sha": "ae8751308d",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/valkey-review",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/118",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ae8751308da7a1f213d5cc6d01f6daa0c06a87b5"
+    },
+    {
+      "sha": "30cfc1c02b",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/common",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/117",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/30cfc1c02bd5fac42d5f36a74009e787ad95b94e"
+    },
+    {
+      "sha": "ca394e4543",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/valkey-glide-review",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/119",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ca394e45434d97aec4d34c4e496a1dd033cc6ae2"
+    },
+    {
+      "sha": "b4b491eae8",
+      "message": "Bump fastify from 5.12.5 to 5.12.9 in /agents/common",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/125",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/b4b491eae8c2ab5e637b79bace1aec5b753a0871"
+    },
+    {
+      "sha": "4ed6f82250",
+      "message": "Bump fastify from 5.12.5 to 5.12.9 in /agents/curator",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/131",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/4ed6f82250e4c00adae12c2fd798b107c9144ffd"
+    },
+    {
+      "sha": "727a256c35",
+      "message": "Bump the security-and-patches group across 1 directory with 9 updates",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/133",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/727a256c350d38c63c66f34fe2e9afa0c4833d6c"
+    },
+    {
+      "sha": "845b2e25b5",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/common",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/128",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/845b2e25b51a71a9230c29085f6dbd9c269952be"
+    },
+    {
+      "sha": "fe3056754a",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/valkey-review-bot-review",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/127",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/fe3056754a9073d9614cdb1f50c44997b816a77d"
+    },
+    {
+      "sha": "7a66f7824c",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/valkey-admin-review",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/126",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/7a66f7824cd2fe734a7585021e66e4ce96a14391"
+    },
+    {
+      "sha": "8a7dfe2a38",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /infra",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/123",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/8a7dfe2a38affc14bd70d9f95f79314845bb3471"
+    },
+    {
+      "sha": "a1286a75dc",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/curator",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/122",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/a1286a75dc3da5dbab4df6dc42557c8851da3899"
+    },
+    {
+      "sha": "f296409637",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/valkey-glide-review",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/121",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/f2964096379be633b1e639533d9a80dde9bf64c5"
+    },
+    {
+      "sha": "c20817ffa9",
+      "message": "Bump cross-spawn from 7.0.6 to 7.1.2 in /agents/valkey-review",
+      "date": "2026-12-14",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/120",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/c20817ffa90b7b625be8aaf50869779a638bb9a0"
+    },
+    {
+      "sha": "dd15c42b8a",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/curator",
+      "date": "2026-12-10",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/116",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/dd15c42b8ae982c7aea85fdf6b461b113d48d780"
+    },
+    {
+      "sha": "11aa0a98b4",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/valkey-admin-review",
+      "date": "2026-12-10",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/115",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/11aa0a98b4f3618af2832cad090c1002af66700a"
+    },
+    {
+      "sha": "2abafc2c63",
+      "message": "Bump ws from 8.22.0 to 8.23.2 in /agents/valkey-review-bot-review",
+      "date": "2026-12-10",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/114",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/2abafc2c63e12939ae0865f9a576e1c7c4eb71cc"
+    },
+    {
+      "sha": "5fcfc767d3",
+      "message": "Bump actions/setup-node from 7.1.0 to 7.2.0",
+      "date": "2026-12-08",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/112",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/5fcfc767d3ec79d24bb367323945dad7e364eb52"
+    },
+    {
+      "sha": "ee18751b3e",
+      "message": "Bump agent-sh/agnix from 0.57.0 to 0.63.0",
+      "date": "2026-12-08",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/111",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ee18751b3e059822797c38982815b834bc993a03"
+    },
+    {
       "sha": "ac364d1f51",
       "message": "Label PRs when the bot marks them ready for human review",
       "date": "2026-12-03",
       "repo": "valkey-review-bot",
       "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/68",
       "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ac364d1f511b92f10264ecf01de5ab688f0171ed"
+    },
+    {
+      "sha": "0898ecc809",
+      "message": "Bump the security-and-patches group across 1 directory with 17 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/91",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/0898ecc809f7afd97836e5fd417932cce86d43ad"
+    },
+    {
+      "sha": "b12595c5ff",
+      "message": "Bump the security-and-patches group across 1 directory with 17 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/90",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/b12595c5ffcf3a1cddc7382878df2ee94809dc31"
+    },
+    {
+      "sha": "1343d43029",
+      "message": "Bump the security-and-patches group across 1 directory with 17 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/83",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/1343d4302970c759715a2660b5b48a3a61b8f23a"
+    },
+    {
+      "sha": "b260a6c752",
+      "message": "Bump the security-and-patches group across 1 directory with 17 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/81",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/b260a6c75218c9d6f366fc12acec89ab1b30911c"
+    },
+    {
+      "sha": "475c624989",
+      "message": "Bump the security-and-patches group across 1 directory with 4 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/110",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/475c6249897cf28bcf09d6a144b72b9e03f4d2e4"
+    },
+    {
+      "sha": "c3b608aaa5",
+      "message": "Bump the security-and-patches group across 1 directory with 4 updates",
+      "date": "2026-12-01",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/109",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/c3b608aaa504bc476a8435d81cd83c50a8f2aac0"
+    },
+    {
+      "sha": "9c956048ac",
+      "message": "Bump fast-uri in /agents/valkey-review-bot-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/105",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/9c956048acdd28d1663dd0acd5e0bdd5952ec389"
+    },
+    {
+      "sha": "18c86eab45",
+      "message": "Bump fast-uri in /agents/common",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/103",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/18c86eab454cc99a965084d5232aa4f1e312e0ae"
+    },
+    {
+      "sha": "7229a341b6",
+      "message": "Bump fast-uri in /agents/valkey-glide-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/98",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/7229a341b611ca9fd1d044e101fe7a29270c0686"
+    },
+    {
+      "sha": "7af16de863",
+      "message": "Bump fast-uri in /agents/curator",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/95",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/7af16de8632721d9ce022ad122535014fa6db207"
+    },
+    {
+      "sha": "880209bfde",
+      "message": "Bump fast-uri in /agents/valkey-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/94",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/880209bfde03a5a46bcac18f701eb0eb1e0a0ed7"
+    },
+    {
+      "sha": "ed8f06b03f",
+      "message": "Bump fast-uri in /agents/valkey-admin-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/92",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/ed8f06b03f623a19c630a30574410b8c1c20efc4"
+    },
+    {
+      "sha": "b76e0ea5bf",
+      "message": "Bump docker/library/debian in /agents/valkey-admin-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/89",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/b76e0ea5bf48b99ed1d5aa0d8368f0a119f766da"
+    },
+    {
+      "sha": "caaff82f95",
+      "message": "Bump docker/library/debian in /agents/valkey-review-bot-review",
+      "date": "2026-11-26",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/88",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/caaff82f95958c1206ad42a23cf16c5ffbdf28e9"
     },
     {
       "sha": "72d3a492e1",

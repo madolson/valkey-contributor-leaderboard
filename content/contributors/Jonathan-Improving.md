@@ -2,8 +2,8 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 46,
-  "commit_count": 33,
+  "score": 47,
+  "commit_count": 34,
   "review_count": 13,
   "repos": [
     "valkey-developer-resources",
@@ -14,6 +14,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "3c53319d3e",
+      "message": "feat(php): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#529)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/529",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/3c53319d3e5ff780e5d6558e634603cbb8d7f49a"
+    },
     {
       "sha": "ef053d570f",
       "message": "feat(ruby): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#479)",

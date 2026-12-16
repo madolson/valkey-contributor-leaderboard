@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 367,
+  "score": 369,
   "commit_count": 98,
-  "review_count": 269,
+  "review_count": 271,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "eea7e51863",
+      "message": "Default the OpenAI fallback to GPT-6.3 Astra",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/134",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/eea7e518636e833d5c0e8b59e6eb944b872c22ee"
+    },
+    {
+      "sha": "8ff04d1147",
+      "message": "Update the remaining base images and the agnix version",
+      "date": "2026-12-15",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/67",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/8ff04d11471d8ebee399ad7f81aa6e4907940670"
+    },
     {
       "sha": "c0007dd5a9",
       "message": "Apply the sender epoch stale check only to senders that own slots (#5807)",

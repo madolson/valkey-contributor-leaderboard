@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1062,
-  "commit_count": 408,
-  "review_count": 654,
+  "score": 1064,
+  "commit_count": 409,
+  "review_count": 655,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -14,6 +14,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "c8f6ed2978",
+      "message": "Fix empty shard reconfiguration after CLUSTER RESET SOFT / REPLICATE NO ONE (#2989)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/2989",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c8f6ed29781a58f8aa7bc398780f5e848f15adae"
+    },
     {
       "sha": "e7f08d51aa",
       "message": "Update bloomfilters.md to fix the example and mention the reply (#379)",
@@ -3280,6 +3288,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9ffca7c031",
+      "message": "Fix rdb dir-change bgsave test under --log-req-res (#5783)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5783",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9ffca7c03145e839b79f3593b9109d649365e90a"
+    },
     {
       "sha": "c0007dd5a9",
       "message": "Apply the sender epoch stale check only to senders that own slots (#5807)",

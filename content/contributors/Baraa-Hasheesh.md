@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 138,
+  "score": 139,
   "commit_count": 56,
-  "review_count": 82,
+  "review_count": 83,
   "repos": [
     "valkey",
     "valkey-container",
@@ -461,6 +461,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "def22ead2a",
+      "message": "Load RDB sets without O(N^2) listpack duplicate checks (#5698)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5698",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/def22ead2afe53f5884f3d22027b4377a49384e9"
+    },
     {
       "sha": "dfaa189e69",
       "message": "Fix flaky IO threads active-time test (#5602)",

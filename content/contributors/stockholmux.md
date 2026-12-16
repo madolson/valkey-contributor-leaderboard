@@ -2,9 +2,9 @@
   "title": "stockholmux",
   "login": "stockholmux",
   "avatar_url": "https://avatars.githubusercontent.com/u/1152927?v=4",
-  "score": 178,
-  "commit_count": 23,
-  "review_count": 155,
+  "score": 180,
+  "commit_count": 24,
+  "review_count": 156,
   "repos": [
     "valkey",
     "valkey-container",
@@ -14,6 +14,14 @@
     "valkey-proxy"
   ],
   "commit_list": [
+    {
+      "sha": "fd238bac44",
+      "message": "adds note about atomic slot migration compat (#840)",
+      "date": "2026-12-15",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/840",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/fd238bac44274eb4732d862abb1cf11f0713ca4a"
+    },
     {
       "sha": "fed4b24af5",
       "message": "adds Guy Korland's photo to bio (#800)",
@@ -200,6 +208,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0fe1264a6b",
+      "message": "Add site search with Pagefind (#723)",
+      "date": "2026-12-15",
+      "repo": "valkey-io.github.io",
+      "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/723",
+      "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/0fe1264a6b29b9d3bb99b5b7b1a0cf56f1d25b2b"
+    },
     {
       "sha": "d8ce67b2d1",
       "message": "Add blog post: Secure your Valkey clients with Post Quantum Cryptography (#822)",

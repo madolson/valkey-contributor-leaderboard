@@ -2,8 +2,8 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 402,
-  "commit_count": 117,
+  "score": 403,
+  "commit_count": 118,
   "review_count": 285,
   "repos": [
     "spring-data-valkey",
@@ -14,6 +14,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "52e5cc092a",
+      "message": "fix(core): close a pooled client's connection when the pool discards it (#8087)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8087",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/52e5cc092a057f72331a6147ba5dad0f6ae04cca"
+    },
     {
       "sha": "0b2d026b76",
       "message": "docs: retire CHANGELOG.md in favour of drafted release notes (#701)",

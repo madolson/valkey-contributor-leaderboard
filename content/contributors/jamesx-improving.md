@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 524,
+  "score": 527,
   "commit_count": 88,
-  "review_count": 436,
+  "review_count": 439,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -726,6 +726,30 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7930",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2d1badee9d176aa0e6908f9afc6f9f7e24c9d0df"
+    },
+    {
+      "sha": "7b82b81a5a",
+      "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7826",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7b82b81a5afb806db40d05772161ee7200afa673"
+    },
+    {
+      "sha": "636f170782",
+      "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8160",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/636f1707827b5f4bc987bbd2beb0deb276c47f4b"
+    },
+    {
+      "sha": "68bba79faf",
+      "message": "ci: serve the PIE test repository from a file:// URL (#535)",
+      "date": "2026-12-15",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/535",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/68bba79faf446b6c73cce15dadb043f41a74c0d5"
     },
     {
       "sha": "2dfc57f429",

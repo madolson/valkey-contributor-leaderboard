@@ -2,16 +2,25 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 21,
-  "commit_count": 20,
+  "score": 22,
+  "commit_count": 21,
   "review_count": 1,
   "repos": [
     "valkey",
     "valkey-admin",
+    "valkey-ci-agent",
     "valkey-doc",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "3b0c0b3487",
+      "message": " Stale PRs job: pick which inactive pull requests are due for review (#174)",
+      "date": "2026-12-15",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/174",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/3b0c0b3487e3c2f5df9482245683da9eb4bc74c5"
+    },
     {
       "sha": "16533f723c",
       "message": "Fix wrong maxlen value in the script debugger on 32-bit builds (#5684)",
