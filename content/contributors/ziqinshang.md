@@ -2,15 +2,31 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 27,
+  "score": 29,
   "commit_count": 0,
-  "review_count": 27,
+  "review_count": 29,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "44ea820f11",
+      "message": "fix(java): honor every GeoSearchParam option in the Jedis compatibility layer (#7194)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7194",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/44ea820f115cb1a1cc7a465d4c783c846bdfa491"
+    },
+    {
+      "sha": "1f8ba88652",
+      "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7934",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f8ba886521fac6e04e38f557c9a16000ac65601"
+    },
     {
       "sha": "7b82b81a5a",
       "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",

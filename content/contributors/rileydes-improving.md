@@ -2,14 +2,30 @@
   "title": "rileydes-improving",
   "login": "rileydes-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/216890177?v=4",
-  "score": 8,
-  "commit_count": 8,
+  "score": 10,
+  "commit_count": 10,
   "review_count": 0,
   "repos": [
     "valkey-developer-resources",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "389e481023",
+      "message": "Fix rax padding for the 16-byte node header (#1808)",
+      "date": "2026-12-17",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1808",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/389e481023b68c1b627275d59fac153c9b5d2e2d"
+    },
+    {
+      "sha": "a123db5107",
+      "message": "Document and check the read-phase lifetime of TermIterator (#1765)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1765",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/a123db510711219de6b17faa0a302280d6080214"
+    },
     {
       "sha": "98c6e85551",
       "message": "Reject odd PARAMS counts in FT.AGGREGATE and FT.HYBRID (#1813)",

@@ -2,14 +2,22 @@
   "title": "tkarger",
   "login": "tkarger",
   "avatar_url": "https://avatars.githubusercontent.com/u/49390121?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "82f8484306",
+      "message": "fix: one primary per shard (#859)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/859",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/82f84843065d7e4e5b03ee1f5de8781eb7957298"
+    },
     {
       "sha": "eb8144a5cc",
       "message": "test(e2e): add AST-based scan to verify _operator ACL covers all operator commands (#392)",

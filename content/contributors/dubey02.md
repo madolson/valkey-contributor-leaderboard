@@ -2,9 +2,9 @@
   "title": "dubey02",
   "login": "dubey02",
   "avatar_url": "https://avatars.githubusercontent.com/u/19818774?v=4",
-  "score": 10,
+  "score": 11,
   "commit_count": 2,
-  "review_count": 8,
+  "review_count": 9,
   "repos": [
     "valkey",
     "valkey-perf-benchmark"
@@ -28,6 +28,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "de6bb3d901",
+      "message": "Fix lpNextRandom() picking an element when none remain (#5725)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5725",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/de6bb3d901f9529d2fc5f4cafa3ff372bce67bd2"
+    },
     {
       "sha": "666bebb8e4",
       "message": "Shorten the summary lines in the comparison report (#107)",

@@ -2,8 +2,8 @@
   "title": "affonsov",
   "login": "affonsov",
   "avatar_url": "https://avatars.githubusercontent.com/u/67347924?v=4",
-  "score": 343,
-  "commit_count": 103,
+  "score": 344,
+  "commit_count": 104,
   "review_count": 240,
   "repos": [
     "valkey-glide",
@@ -14,6 +14,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "a26f0801f9",
+      "message": "fix(info): restore deprecated vector_externing INFO fields, always 0 (#1814)",
+      "date": "2026-12-17",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1814",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/a26f0801f9d317f371ea8984d766af9fc6f03ad4"
+    },
     {
       "sha": "6e403afa19",
       "message": "feat(vector-range): add epsilon-aware HNSW range traversal (#1546)",

@@ -2,8 +2,8 @@
   "title": "kevinmcgehee",
   "login": "kevinmcgehee",
   "avatar_url": "https://avatars.githubusercontent.com/u/7883533?v=4",
-  "score": 6,
-  "commit_count": 5,
+  "score": 7,
+  "commit_count": 6,
   "review_count": 1,
   "repos": [
     "valkey-doc",
@@ -11,6 +11,14 @@
     "valkey-large-object"
   ],
   "commit_list": [
+    {
+      "sha": "1cfb0e7093",
+      "message": "Place the Large object menu section after Search (#553)",
+      "date": "2026-11-30",
+      "repo": "valkey-large-object",
+      "pr_url": "https://github.com/valkey-io/valkey-large-object/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-large-object/commit/1cfb0e7093abe2a12fbf2ee3631338faff2247ca"
+    },
     {
       "sha": "4be599ab9c",
       "message": "Place the Large object menu section after Search (#553)",

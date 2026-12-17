@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 103,
+  "score": 107,
   "commit_count": 24,
-  "review_count": 79,
+  "review_count": 83,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -207,6 +207,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "18ff88c9dd",
+      "message": "fix(core)!: let multi-key commands fall back when a slot's owner has no connection (#7971)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7971",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/18ff88c9dda305bd32771eae75588d31a16bdbe2"
+    },
+    {
+      "sha": "44ea820f11",
+      "message": "fix(java): honor every GeoSearchParam option in the Jedis compatibility layer (#7194)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7194",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/44ea820f115cb1a1cc7a465d4c783c846bdfa491"
+    },
+    {
+      "sha": "328af3282a",
+      "message": "fix(php): match getEx() and hGetEx() option names case-insensitively and keep hGetEx() expiry 64-bit (#539)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/539",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/328af3282a2abc576d1a24db80a1433d2827934a"
+    },
+    {
+      "sha": "f94ab8c247",
+      "message": "fix(php): reuse a persistent client whatever its client-side cache ID (#537)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/537",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/f94ab8c247368061ee01d1a669913c0ee029f1ce"
+    },
     {
       "sha": "2d1badee9d",
       "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",

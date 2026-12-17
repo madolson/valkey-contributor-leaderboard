@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 295,
-  "commit_count": 106,
-  "review_count": 189,
+  "score": 299,
+  "commit_count": 108,
+  "review_count": 191,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,22 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "b912c29e03",
+      "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/332",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/b912c29e03958db170656c2cb95e9ed9d5fadc08"
+    },
+    {
+      "sha": "adf1c7d8cc",
+      "message": "refactor(valkey-resources): build the ValkeyCluster spec in named steps (#334)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/334",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/adf1c7d8cc379a8a7bed00935cfa7b0fa684706c"
+    },
     {
       "sha": "f1737f081b",
       "message": "ci: publish the git tag as written for prerelease images (#847)",
@@ -863,6 +879,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "82f8484306",
+      "message": "fix: one primary per shard (#859)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/859",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/82f84843065d7e4e5b03ee1f5de8781eb7957298"
+    },
+    {
+      "sha": "d208a41243",
+      "message": "fix(cluster): wait for replica sync before rolling next replica or primary (#854)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/854",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/d208a412431f5265c3965eeb9ae1576c98d76bd3"
+    },
     {
       "sha": "5e1395c5c3",
       "message": "feat(valkey-operator): add extraVolumes and extraVolumeMounts (#378)",

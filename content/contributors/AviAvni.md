@@ -2,8 +2,8 @@
   "title": "AviAvni",
   "login": "AviAvni",
   "avatar_url": "https://avatars.githubusercontent.com/u/1097246?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey"
@@ -24,6 +24,22 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5700",
       "commit_url": "https://github.com/valkey-io/valkey/commit/fd7df73fbe336c585c0ec6f3afbb4ba2e12f588c"
+    },
+    {
+      "sha": "760774d4b1",
+      "message": "Seek from the end of the stream node when the start ID is close to it (#6034)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6034",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/760774d4b13738388115efaeca09194138a54438"
+    },
+    {
+      "sha": "b7f1d96867",
+      "message": "Avoid quadratic work in HSETEX and HEXPIRE on small hashes (#6031)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6031",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b7f1d96867e906fb28e7fc3808634c61eef72726"
     },
     {
       "sha": "25c212e053",

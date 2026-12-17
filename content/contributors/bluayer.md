@@ -2,8 +2,8 @@
   "title": "bluayer",
   "login": "bluayer",
   "avatar_url": "https://avatars.githubusercontent.com/u/37579681?v=4",
-  "score": 8,
-  "commit_count": 8,
+  "score": 9,
+  "commit_count": 9,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "1252fbcc37",
+      "message": "refactor(rdma): own fi_info lists and borrow their entries (#8153)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8153",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1252fbcc37c94ba7487e5728a8b7c8eb29018108"
+    },
     {
       "sha": "20329bbc7c",
       "message": "test(rdma): cover device transfers on TCP and fix fabric group lookup (#8024)",

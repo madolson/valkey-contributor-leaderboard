@@ -2,9 +2,9 @@
   "title": "zackcam",
   "login": "zackcam",
   "avatar_url": "https://avatars.githubusercontent.com/u/181388575?v=4",
-  "score": 139,
+  "score": 140,
   "commit_count": 69,
-  "review_count": 70,
+  "review_count": 71,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -658,6 +658,14 @@
       "repo": "valkey-bloom",
       "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/135",
       "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/49316caf7db00fea1b7a8094f6bc9b0be3e78135"
+    },
+    {
+      "sha": "1cfb0e7093",
+      "message": "Place the Large object menu section after Search (#553)",
+      "date": "2026-11-30",
+      "repo": "valkey-large-object",
+      "pr_url": "https://github.com/valkey-io/valkey-large-object/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-large-object/commit/1cfb0e7093abe2a12fbf2ee3631338faff2247ca"
     },
     {
       "sha": "4d34db2799",

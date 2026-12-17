@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 31,
-  "commit_count": 30,
+  "score": 32,
+  "commit_count": 31,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "d208a41243",
+      "message": "fix(cluster): wait for replica sync before rolling next replica or primary (#854)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/854",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/d208a412431f5265c3965eeb9ae1576c98d76bd3"
+    },
     {
       "sha": "c001d7321b",
       "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",

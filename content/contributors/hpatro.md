@@ -2,8 +2,8 @@
   "title": "hpatro",
   "login": "hpatro",
   "avatar_url": "https://avatars.githubusercontent.com/u/30795839?v=4",
-  "score": 315,
-  "commit_count": 68,
+  "score": 316,
+  "commit_count": 69,
   "review_count": 247,
   "repos": [
     "valkey",
@@ -17,6 +17,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "3bd46d5408",
+      "message": "Open new INCR AOF files with O_APPEND (#5976)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5976",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3bd46d540867762476776fa4328d6736631f808f"
+    },
     {
       "sha": "393f0fe06b",
       "message": "Document cluster bus byte counters in CLUSTER INFO (#551)",

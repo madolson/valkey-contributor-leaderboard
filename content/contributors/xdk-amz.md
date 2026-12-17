@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 64,
+  "score": 65,
   "commit_count": 10,
-  "review_count": 54,
+  "review_count": 55,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "577523092d",
+      "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5839",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/577523092d4c52d8acb769e3537a16533d0d2055"
+    },
     {
       "sha": "a2aea06518",
       "message": "Stop signing the DCO as the bot, and name the model instead (#190)",

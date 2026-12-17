@@ -2,8 +2,8 @@
   "title": "Nikhil-Manglore",
   "login": "Nikhil-Manglore",
   "avatar_url": "https://avatars.githubusercontent.com/u/46588759?v=4",
-  "score": 258,
-  "commit_count": 95,
+  "score": 259,
+  "commit_count": 96,
   "review_count": 163,
   "repos": [
     "valkey",
@@ -23,6 +23,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "577523092d",
+      "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5839",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/577523092d4c52d8acb769e3537a16533d0d2055"
+    },
     {
       "sha": "4181224de0",
       "message": "Fix update-versions.py script to handle certain cases and add additional tests (#124)",

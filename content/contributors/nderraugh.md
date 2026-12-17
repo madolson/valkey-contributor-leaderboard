@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 161,
-  "commit_count": 50,
-  "review_count": 111,
+  "score": 165,
+  "commit_count": 52,
+  "review_count": 113,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "903a20e91f",
+      "message": "ci: Enforce clean git worktrees across workflows (#7025)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7025",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/903a20e91f2ebafc88aaf9a913047fa8940c14e3"
+    },
+    {
+      "sha": "b716eff312",
+      "message": "ci(go): skip duplicate FFI lint and cache restores (#8185)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8185",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b716eff3125b6870b33ea9dde19a461dbcf7be43"
+    },
     {
       "sha": "0e51d2dee8",
       "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",
@@ -415,6 +431,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1252fbcc37",
+      "message": "refactor(rdma): own fi_info lists and borrow their entries (#8153)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8153",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1252fbcc37c94ba7487e5728a8b7c8eb29018108"
+    },
+    {
+      "sha": "371d9347fb",
+      "message": "fix(core): return errors instead of panicking on malformed multi-node replies (#8265)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8265",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371d9347fb2d3519a6810c998ed5fc88402132bf"
+    },
     {
       "sha": "52e5cc092a",
       "message": "fix(core): close a pooled client's connection when the pool discards it (#8087)",

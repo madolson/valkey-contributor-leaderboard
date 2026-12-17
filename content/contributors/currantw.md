@@ -2,8 +2,8 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 464,
-  "commit_count": 253,
+  "score": 466,
+  "commit_count": 255,
   "review_count": 211,
   "repos": [
     "valkey-doc",
@@ -15,6 +15,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "371d9347fb",
+      "message": "fix(core): return errors instead of panicking on malformed multi-node replies (#8265)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8265",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371d9347fb2d3519a6810c998ed5fc88402132bf"
+    },
+    {
+      "sha": "a406706f14",
+      "message": "ci: stop passing all secrets to test.yml (#737)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/737",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a406706f14be3acbe3539fe9a486dbf9952c2db2"
+    },
     {
       "sha": "18423e4ee4",
       "message": "fix(core): apply the default decompressed size limit when none is set (#8264)",

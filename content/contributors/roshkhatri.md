@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 508,
+  "score": 513,
   "commit_count": 188,
-  "review_count": 320,
+  "review_count": 325,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1527,6 +1527,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "17eb897f2c",
+      "message": "License docs/ as CC-BY-SA-4.0 with REUSE.toml",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/17eb897f2c235d5a2d618ee6b112c90b2ae7ddae"
+    },
+    {
+      "sha": "608394ed95",
+      "message": "Add a structured menu for the documentation (nav.yml) (#513)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/608394ed95c5f210666ca0893a41054883516573"
+    },
+    {
+      "sha": "f652499019",
+      "message": "Add documentation for JSON.MERGE (#456)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/f652499019787fb47b7e5bef151d483450b927a0"
+    },
+    {
+      "sha": "59192c44b5",
+      "message": "Update valkey-json example (#378)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/59192c44b59c97050c0488547be31f288995fd91"
+    },
+    {
+      "sha": "0e38009146",
+      "message": "Milliehartnt123 issue 294  5 add hyperlinks for referenced commands to geospatial index, hash, hyperloglog, JSON, and list command files (#324)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/0e38009146be9f23f745919d274e358c566b5205"
+    },
     {
       "sha": "d538154c07",
       "message": "Opt in to forkless save on Valkey 9.2 (#136)",

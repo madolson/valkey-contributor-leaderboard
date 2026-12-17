@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 365,
+  "score": 368,
   "commit_count": 149,
-  "review_count": 216,
+  "review_count": 219,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b912c29e03",
+      "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/332",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/b912c29e03958db170656c2cb95e9ed9d5fadc08"
+    },
+    {
+      "sha": "adf1c7d8cc",
+      "message": "refactor(valkey-resources): build the ValkeyCluster spec in named steps (#334)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/334",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/adf1c7d8cc379a8a7bed00935cfa7b0fa684706c"
+    },
+    {
+      "sha": "893b86e7bb",
+      "message": "feat: add ValkeyCluster v1beta1 as the storage version (#662) (#852)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/852",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/893b86e7bb5d9d60032c65d259d661757b7b0081"
+    },
     {
       "sha": "fd238bac44",
       "message": "adds note about atomic slot migration compat (#840)",

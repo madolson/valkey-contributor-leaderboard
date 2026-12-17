@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 54,
-  "commit_count": 54,
+  "score": 56,
+  "commit_count": 56,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "328af3282a",
+      "message": "fix(php): match getEx() and hGetEx() option names case-insensitively and keep hGetEx() expiry 64-bit (#539)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/539",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/328af3282a2abc576d1a24db80a1433d2827934a"
+    },
+    {
+      "sha": "f94ab8c247",
+      "message": "fix(php): reuse a persistent client whatever its client-side cache ID (#537)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/537",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/f94ab8c247368061ee01d1a669913c0ee029f1ce"
+    },
     {
       "sha": "2d1badee9d",
       "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",

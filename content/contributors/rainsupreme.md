@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 244,
+  "score": 246,
   "commit_count": 53,
-  "review_count": 191,
+  "review_count": 193,
   "repos": [
     "valkey",
     "valkey-container",
@@ -440,6 +440,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f21336a1d6",
+      "message": "Sanitize CR/LF in shebang and FUNCTION LOAD/RESTORE errors (#4122)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4122",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/f21336a1d6a467800fc1dd9a7b31afa6e5c38e47"
+    },
+    {
+      "sha": "de6bb3d901",
+      "message": "Fix lpNextRandom() picking an element when none remain (#5725)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5725",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/de6bb3d901f9529d2fc5f4cafa3ff372bce67bd2"
+    },
     {
       "sha": "3c9aec18b5",
       "message": "Avoid DNS lookups on musl in the Sentinel quoting tests (#5873)",

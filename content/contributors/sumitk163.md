@@ -2,13 +2,21 @@
   "title": "sumitk163",
   "login": "sumitk163",
   "avatar_url": "https://avatars.githubusercontent.com/u/13454692?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "4e62a7a4dd",
+      "message": "Restore the replication offset from the AOF after a restart (#5425)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5425",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4e62a7a4dd4b9e6afe9fb03faebe1f9d9e7d2204"
+    },
     {
       "sha": "e0f56bca20",
       "message": "Fix cluster replica erroneously applying writes to DB 0 after restart (#5424)",

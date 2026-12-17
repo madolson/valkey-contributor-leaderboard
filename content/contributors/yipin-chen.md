@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1022,
+  "score": 1025,
   "commit_count": 45,
-  "review_count": 977,
+  "review_count": 980,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3c38248f71",
+      "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8295",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3c38248f7173986c73236f8eb193c57bc65f53bf"
+    },
+    {
+      "sha": "b716eff312",
+      "message": "ci(go): skip duplicate FFI lint and cache restores (#8185)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8185",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b716eff3125b6870b33ea9dde19a461dbcf7be43"
+    },
+    {
+      "sha": "7a7e7010f3",
+      "message": "docs: update Node.js requirement on the API landing page (#423)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/423",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7a7e7010f3338df88dd9802fdc1a80c1a2177122"
+    },
     {
       "sha": "0e51d2dee8",
       "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",

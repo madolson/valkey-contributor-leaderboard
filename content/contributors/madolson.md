@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1220,
-  "commit_count": 333,
-  "review_count": 887,
+  "score": 1230,
+  "commit_count": 339,
+  "review_count": 891,
   "repos": [
     ".github",
     "assets",
@@ -25,12 +25,60 @@
   ],
   "commit_list": [
     {
+      "sha": "3b5625790b",
+      "message": "Document cluster-replica-priority in the Replica rank section (#5989)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5989",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3b5625790b4a0fd4c16a5a139d84f963042553d3"
+    },
+    {
+      "sha": "b2ced9779a",
+      "message": "Label docs-only PRs and request docs team review (#6011)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6011",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b2ced9779a31e2d320313b35d00ef92a7ee2a9af"
+    },
+    {
+      "sha": "17eb897f2c",
+      "message": "License docs/ as CC-BY-SA-4.0 with REUSE.toml",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/17eb897f2c235d5a2d618ee6b112c90b2ae7ddae"
+    },
+    {
       "sha": "76fc70d625",
       "message": "Make docs/ the source for the search command and topic pages (#1819)",
       "date": "2026-12-16",
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1819",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/76fc70d6256509c703247f842e567fb190c513a4"
+    },
+    {
+      "sha": "8935a6df72",
+      "message": "Document tls-groups in the TLS topic (#5986)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5986",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8935a6df72209b9581473fc9b760c6756b7572e8"
+    },
+    {
+      "sha": "09e41f0a8e",
+      "message": "Port valkey-doc#581 (ACL GENPASS OpenSSL provider) into docs/ (#6010)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6010",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/09e41f0a8ef3934267d2c565a2629564b7718c8e"
+    },
+    {
+      "sha": "88694eae4f",
+      "message": "Document server_name, valkey_version, and redis_version INFO fields (#5987)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5987",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/88694eae4fe932d008cc493bd72f1526b3563e40"
     },
     {
       "sha": "5a9f8fabcc",
@@ -2721,6 +2769,38 @@
       "repo": "valkey-io.github.io",
       "pr_url": "https://github.com/valkey-io/valkey-io.github.io/pull/841",
       "commit_url": "https://github.com/valkey-io/valkey-io.github.io/commit/33255c71a10167e585d1e6be7611d733e497c6d8"
+    },
+    {
+      "sha": "577523092d",
+      "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5839",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/577523092d4c52d8acb769e3537a16533d0d2055"
+    },
+    {
+      "sha": "760774d4b1",
+      "message": "Seek from the end of the stream node when the start ID is close to it (#6034)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6034",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/760774d4b13738388115efaeca09194138a54438"
+    },
+    {
+      "sha": "b7f1d96867",
+      "message": "Avoid quadratic work in HSETEX and HEXPIRE on small hashes (#6031)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6031",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b7f1d96867e906fb28e7fc3808634c61eef72726"
+    },
+    {
+      "sha": "3bd46d5408",
+      "message": "Open new INCR AOF files with O_APPEND (#5976)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5976",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3bd46d540867762476776fa4328d6736631f808f"
     },
     {
       "sha": "d88da811d2",

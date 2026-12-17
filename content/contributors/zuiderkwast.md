@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1362,
-  "commit_count": 163,
-  "review_count": 1199,
+  "score": 1367,
+  "commit_count": 164,
+  "review_count": 1203,
   "repos": [
     "libvalkey",
     "valkey",
@@ -21,6 +21,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "608394ed95",
+      "message": "Add a structured menu for the documentation (nav.yml) (#513)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/608394ed95c5f210666ca0893a41054883516573"
+    },
     {
       "sha": "b09abcd169",
       "message": "Add a structured menu for the documentation (nav.yml) (#513)",
@@ -1328,12 +1336,44 @@
   ],
   "review_list": [
     {
+      "sha": "b2ced9779a",
+      "message": "Label docs-only PRs and request docs team review (#6011)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6011",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b2ced9779a31e2d320313b35d00ef92a7ee2a9af"
+    },
+    {
       "sha": "c8f6ed2978",
       "message": "Fix empty shard reconfiguration after CLUSTER RESET SOFT / REPLICATE NO ONE (#2989)",
       "date": "2026-12-16",
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/2989",
       "commit_url": "https://github.com/valkey-io/valkey/commit/c8f6ed29781a58f8aa7bc398780f5e848f15adae"
+    },
+    {
+      "sha": "8935a6df72",
+      "message": "Document tls-groups in the TLS topic (#5986)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5986",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8935a6df72209b9581473fc9b760c6756b7572e8"
+    },
+    {
+      "sha": "09e41f0a8e",
+      "message": "Port valkey-doc#581 (ACL GENPASS OpenSSL provider) into docs/ (#6010)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6010",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/09e41f0a8ef3934267d2c565a2629564b7718c8e"
+    },
+    {
+      "sha": "88694eae4f",
+      "message": "Document server_name, valkey_version, and redis_version INFO fields (#5987)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5987",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/88694eae4fe932d008cc493bd72f1526b3563e40"
     },
     {
       "sha": "7612e1c7f0",

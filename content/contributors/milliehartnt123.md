@@ -2,14 +2,23 @@
   "title": "milliehartnt123",
   "login": "milliehartnt123",
   "avatar_url": "https://avatars.githubusercontent.com/u/108491788?v=4",
-  "score": 11,
-  "commit_count": 11,
+  "score": 12,
+  "commit_count": 12,
   "review_count": 0,
   "repos": [
     "valkey-bloom",
-    "valkey-doc"
+    "valkey-doc",
+    "valkey-json"
   ],
   "commit_list": [
+    {
+      "sha": "0e38009146",
+      "message": "Milliehartnt123 issue 294  5 add hyperlinks for referenced commands to geospatial index, hash, hyperloglog, JSON, and list command files (#324)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/0e38009146be9f23f745919d274e358c566b5205"
+    },
     {
       "sha": "adc1884396",
       "message": "Add hyperlinks to bitmap and bloom filter files (#318)",

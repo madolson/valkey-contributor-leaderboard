@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 527,
-  "commit_count": 88,
-  "review_count": 439,
+  "score": 532,
+  "commit_count": 89,
+  "review_count": 443,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "3c38248f71",
+      "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8295",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3c38248f7173986c73236f8eb193c57bc65f53bf"
+    },
     {
       "sha": "b3d9943230",
       "message": "fix(go): link CoreFoundation on macOS arm64 for Go 1.27 (#7785)",
@@ -719,6 +727,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1f8ba88652",
+      "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7934",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f8ba886521fac6e04e38f557c9a16000ac65601"
+    },
+    {
+      "sha": "903a20e91f",
+      "message": "ci: Enforce clean git worktrees across workflows (#7025)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7025",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/903a20e91f2ebafc88aaf9a913047fa8940c14e3"
+    },
+    {
+      "sha": "371d9347fb",
+      "message": "fix(core): return errors instead of panicking on malformed multi-node replies (#8265)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8265",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371d9347fb2d3519a6810c998ed5fc88402132bf"
+    },
+    {
+      "sha": "a406706f14",
+      "message": "ci: stop passing all secrets to test.yml (#737)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/737",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a406706f14be3acbe3539fe9a486dbf9952c2db2"
+    },
     {
       "sha": "2d1badee9d",
       "message": "fix(core): open only a user connection to each address of a multi-address seed (#7930)",

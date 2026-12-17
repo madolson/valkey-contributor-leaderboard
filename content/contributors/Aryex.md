@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 458,
-  "commit_count": 179,
-  "review_count": 279,
+  "score": 461,
+  "commit_count": 180,
+  "review_count": 281,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "7a7e7010f3",
+      "message": "docs: update Node.js requirement on the API landing page (#423)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/423",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7a7e7010f3338df88dd9802fdc1a80c1a2177122"
+    },
     {
       "sha": "ff1b19d0d1",
       "message": "chore(deps): bump valkey-glide to v2.7.0 (#502)",
@@ -1450,6 +1458,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1f8ba88652",
+      "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7934",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f8ba886521fac6e04e38f557c9a16000ac65601"
+    },
+    {
+      "sha": "a406706f14",
+      "message": "ci: stop passing all secrets to test.yml (#737)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/737",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a406706f14be3acbe3539fe9a486dbf9952c2db2"
+    },
     {
       "sha": "a08caab7d5",
       "message": "ci(python): run async and sync PubSub tests in parallel (#8162)",

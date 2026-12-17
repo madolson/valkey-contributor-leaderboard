@@ -2,14 +2,22 @@
   "title": "patrickn2",
   "login": "patrickn2",
   "avatar_url": "https://avatars.githubusercontent.com/u/119355744?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-doc",
     "valkey-json"
   ],
   "commit_list": [
+    {
+      "sha": "f652499019",
+      "message": "Add documentation for JSON.MERGE (#456)",
+      "date": "2026-12-17",
+      "repo": "valkey-json",
+      "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
+      "commit_url": "https://github.com/valkey-io/valkey-json/commit/f652499019787fb47b7e5bef151d483450b927a0"
+    },
     {
       "sha": "89f3b16673",
       "message": "Add documentation for JSON.MERGE (#456)",

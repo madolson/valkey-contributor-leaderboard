@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 188,
+  "score": 192,
   "commit_count": 49,
-  "review_count": 139,
+  "review_count": 143,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -408,12 +408,44 @@
   ],
   "review_list": [
     {
+      "sha": "a26f0801f9",
+      "message": "fix(info): restore deprecated vector_externing INFO fields, always 0 (#1814)",
+      "date": "2026-12-17",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1814",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/a26f0801f9d317f371ea8984d766af9fc6f03ad4"
+    },
+    {
+      "sha": "389e481023",
+      "message": "Fix rax padding for the 16-byte node header (#1808)",
+      "date": "2026-12-17",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1808",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/389e481023b68c1b627275d59fac153c9b5d2e2d"
+    },
+    {
       "sha": "76fc70d625",
       "message": "Make docs/ the source for the search command and topic pages (#1819)",
       "date": "2026-12-16",
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1819",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/76fc70d6256509c703247f842e567fb190c513a4"
+    },
+    {
+      "sha": "a123db5107",
+      "message": "Document and check the read-phase lifetime of TermIterator (#1765)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1765",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/a123db510711219de6b17faa0a302280d6080214"
+    },
+    {
+      "sha": "b0abdca3ce",
+      "message": "fix(ci): build memtier_benchmark from a pinned, checksummed source release (#1853)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1853",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/b0abdca3ce1f14e2be8898920426e19cc6a8b62e"
     },
     {
       "sha": "d83472278d",

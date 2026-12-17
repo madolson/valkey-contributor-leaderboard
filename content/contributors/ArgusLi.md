@@ -2,13 +2,37 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 162,
-  "commit_count": 82,
-  "review_count": 80,
+  "score": 166,
+  "commit_count": 85,
+  "review_count": 81,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "43fb184f7f",
+      "message": "Authenticate collector requests and fix key decoding in hot keys, command logs and big keys (#640)",
+      "date": "2026-12-16",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/640",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/43fb184f7f147a99db0d19018b4f66112171bf7b"
+    },
+    {
+      "sha": "32d14a7879",
+      "message": "Restore cluster routes from the connect reply and reply to rejected actions (#638)",
+      "date": "2026-12-16",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/638",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/32d14a78797b0961d05dd67efd9be98c901b4400"
+    },
+    {
+      "sha": "c657df8581",
+      "message": "Validate cluster node ids (#639)",
+      "date": "2026-12-16",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/639",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/c657df8581759c20b6ce3a8910d316d836ae238b"
+    },
     {
       "sha": "afc16e1a4b",
       "message": "Update version to 1.4.0. (#604)",
@@ -667,6 +691,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e6e64e6378",
+      "message": "Scope the MCP read-only ACL rule to the commands the tools use (#642)",
+      "date": "2026-12-16",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/642",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/e6e64e63782eba7496ac8b0fe01ce1110298d433"
+    },
     {
       "sha": "a329d481d4",
       "message": "Add key metadata to the MCP server (#631)",

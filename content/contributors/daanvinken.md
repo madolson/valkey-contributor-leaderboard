@@ -2,14 +2,22 @@
   "title": "daanvinken",
   "login": "daanvinken",
   "avatar_url": "https://avatars.githubusercontent.com/u/47114744?v=4",
-  "score": 63,
-  "commit_count": 31,
-  "review_count": 32,
+  "score": 67,
+  "commit_count": 32,
+  "review_count": 35,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "893b86e7bb",
+      "message": "feat: add ValkeyCluster v1beta1 as the storage version (#662) (#852)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/852",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/893b86e7bb5d9d60032c65d259d661757b7b0081"
+    },
     {
       "sha": "aae13ef1a7",
       "message": "feat: bound ValkeyCluster lists (#794) (#831)",
@@ -260,6 +268,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b912c29e03",
+      "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/332",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/b912c29e03958db170656c2cb95e9ed9d5fadc08"
+    },
+    {
+      "sha": "b912c29e03",
+      "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",
+      "date": "2026-12-16",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/332",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/b912c29e03958db170656c2cb95e9ed9d5fadc08"
+    },
+    {
+      "sha": "d208a41243",
+      "message": "fix(cluster): wait for replica sync before rolling next replica or primary (#854)",
+      "date": "2026-12-16",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/854",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/d208a412431f5265c3965eeb9ae1576c98d76bd3"
+    },
     {
       "sha": "c001d7321b",
       "message": "fix(cluster): prevent ghost masters during rolls and bump epoch via CLUSTER BUMPEPOCH (#816)",

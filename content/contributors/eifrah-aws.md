@@ -2,9 +2,9 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 230,
+  "score": 231,
   "commit_count": 104,
-  "review_count": 126,
+  "review_count": 127,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -849,6 +849,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "577523092d",
+      "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",
+      "date": "2026-12-16",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5839",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/577523092d4c52d8acb769e3537a16533d0d2055"
+    },
     {
       "sha": "c33d8c3edb",
       "message": "Harden FT.INTERNAL_UPDATE and validate externally supplied metadata (#1770)",

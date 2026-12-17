@@ -2,8 +2,8 @@
   "title": "VoletiRam",
   "login": "VoletiRam",
   "avatar_url": "https://avatars.githubusercontent.com/u/90425341?v=4",
-  "score": 68,
-  "commit_count": 25,
+  "score": 69,
+  "commit_count": 26,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "b0abdca3ce",
+      "message": "fix(ci): build memtier_benchmark from a pinned, checksummed source release (#1853)",
+      "date": "2026-12-16",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1853",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/b0abdca3ce1f14e2be8898920426e19cc6a8b62e"
+    },
     {
       "sha": "20efe9774e",
       "message": "Add CODEOWNERS to auto-request team review on all PRs (#1294)",

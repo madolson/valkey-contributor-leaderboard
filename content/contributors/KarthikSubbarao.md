@@ -2,9 +2,9 @@
   "title": "KarthikSubbarao",
   "login": "KarthikSubbarao",
   "avatar_url": "https://avatars.githubusercontent.com/u/104098378?v=4",
-  "score": 358,
+  "score": 359,
   "commit_count": 145,
-  "review_count": 213,
+  "review_count": 214,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1195,6 +1195,14 @@
       "repo": "valkey-bloom",
       "pr_url": "https://github.com/valkey-io/valkey-bloom/pull/129",
       "commit_url": "https://github.com/valkey-io/valkey-bloom/commit/e5358570e7e870c0b8d8337ccf7a7d5eb592978c"
+    },
+    {
+      "sha": "1cfb0e7093",
+      "message": "Place the Large object menu section after Search (#553)",
+      "date": "2026-11-30",
+      "repo": "valkey-large-object",
+      "pr_url": "https://github.com/valkey-io/valkey-large-object/pull/225",
+      "commit_url": "https://github.com/valkey-io/valkey-large-object/commit/1cfb0e7093abe2a12fbf2ee3631338faff2247ca"
     },
     {
       "sha": "e8e4f1d1b5",

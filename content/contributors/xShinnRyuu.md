@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 640,
-  "commit_count": 217,
-  "review_count": 423,
+  "score": 648,
+  "commit_count": 220,
+  "review_count": 428,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "18ff88c9dd",
+      "message": "fix(core)!: let multi-key commands fall back when a slot's owner has no connection (#7971)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7971",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/18ff88c9dda305bd32771eae75588d31a16bdbe2"
+    },
+    {
+      "sha": "44ea820f11",
+      "message": "fix(java): honor every GeoSearchParam option in the Jedis compatibility layer (#7194)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7194",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/44ea820f115cb1a1cc7a465d4c783c846bdfa491"
+    },
+    {
+      "sha": "1f8ba88652",
+      "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7934",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f8ba886521fac6e04e38f557c9a16000ac65601"
+    },
     {
       "sha": "7b82b81a5a",
       "message": "test(core): fix flaky test_select_command_database_persistence_after_reconnection (#7826)",
@@ -1753,6 +1777,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3c38248f71",
+      "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8295",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3c38248f7173986c73236f8eb193c57bc65f53bf"
+    },
+    {
+      "sha": "903a20e91f",
+      "message": "ci: Enforce clean git worktrees across workflows (#7025)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7025",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/903a20e91f2ebafc88aaf9a913047fa8940c14e3"
+    },
+    {
+      "sha": "1252fbcc37",
+      "message": "refactor(rdma): own fi_info lists and borrow their entries (#8153)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8153",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1252fbcc37c94ba7487e5728a8b7c8eb29018108"
+    },
+    {
+      "sha": "b716eff312",
+      "message": "ci(go): skip duplicate FFI lint and cache restores (#8185)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8185",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b716eff3125b6870b33ea9dde19a461dbcf7be43"
+    },
+    {
+      "sha": "7a7e7010f3",
+      "message": "docs: update Node.js requirement on the API landing page (#423)",
+      "date": "2026-12-16",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/423",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/7a7e7010f3338df88dd9802fdc1a80c1a2177122"
+    },
     {
       "sha": "0e51d2dee8",
       "message": "ci(python): reuse debug wrapper wheels on PR retries (#8167)",
