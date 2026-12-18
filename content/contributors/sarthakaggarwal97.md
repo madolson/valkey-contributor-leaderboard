@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 516,
+  "score": 518,
   "commit_count": 157,
-  "review_count": 359,
+  "review_count": 361,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -1277,6 +1277,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "46637576d9",
+      "message": "valkey-benchmark: fix out-of-bounds pick for notify-keyspace-events (#5979)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5979",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/46637576d9383186677db05f6a7a91b94963be19"
+    },
+    {
+      "sha": "2083c425a9",
+      "message": "Only rewrite commands.def and fmtargs.h when their content changes (#5861)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5861",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2083c425a9cee551430b3944fd73a7fd44cac428"
+    },
     {
       "sha": "3b0c0b3487",
       "message": " Stale PRs job: pick which inactive pull requests are due for review (#174)",

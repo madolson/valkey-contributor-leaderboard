@@ -2,9 +2,9 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 231,
+  "score": 232,
   "commit_count": 104,
-  "review_count": 127,
+  "review_count": 128,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -849,6 +849,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2083c425a9",
+      "message": "Only rewrite commands.def and fmtargs.h when their content changes (#5861)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5861",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2083c425a9cee551430b3944fd73a7fd44cac428"
+    },
     {
       "sha": "577523092d",
       "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",

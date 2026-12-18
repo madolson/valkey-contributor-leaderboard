@@ -2,8 +2,8 @@
   "title": "hpatro",
   "login": "hpatro",
   "avatar_url": "https://avatars.githubusercontent.com/u/30795839?v=4",
-  "score": 316,
-  "commit_count": 69,
+  "score": 317,
+  "commit_count": 70,
   "review_count": 247,
   "repos": [
     "valkey",
@@ -17,6 +17,14 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "eeac9ee82f",
+      "message": "Send the snapshot's repl-stream-db in dual-channel $ENDOFF (#6030)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6030",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/eeac9ee82f56c792e4aeb0b558d0a5c7295f2483"
+    },
     {
       "sha": "3bd46d5408",
       "message": "Open new INCR AOF files with O_APPEND (#5976)",

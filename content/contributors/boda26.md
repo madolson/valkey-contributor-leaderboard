@@ -2,9 +2,9 @@
   "title": "boda26",
   "login": "boda26",
   "avatar_url": "https://avatars.githubusercontent.com/u/54991825?v=4",
-  "score": 104,
+  "score": 107,
   "commit_count": 61,
-  "review_count": 43,
+  "review_count": 46,
   "repos": [
     "valkey-perf-benchmark",
     "valkey-search"
@@ -500,6 +500,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "566bcd48c2",
+      "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
+    {
+      "sha": "566bcd48c2",
+      "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
+    {
+      "sha": "566bcd48c2",
+      "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
     {
       "sha": "cf8740c20b",
       "message": "Require GCC 13 (#1657)",

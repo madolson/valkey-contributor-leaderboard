@@ -2,8 +2,8 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 466,
-  "commit_count": 255,
+  "score": 468,
+  "commit_count": 257,
   "review_count": 211,
   "repos": [
     "valkey-doc",
@@ -15,6 +15,22 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "84575169d9",
+      "message": "fix: round time spans up so positive values are never sent as 0 (#738)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/738",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/84575169d976da65ce2b907cd7947b03c97da2ac"
+    },
+    {
+      "sha": "c1939f8d63",
+      "message": "docs: add options guidelines and guidelines index (#739)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/739",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/c1939f8d633df5b0299f72196f5df726dfb7645f"
+    },
     {
       "sha": "371d9347fb",
       "message": "fix(core): return errors instead of panicking on malformed multi-node replies (#8265)",

@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 56,
-  "commit_count": 56,
+  "score": 59,
+  "commit_count": 59,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "faec05e608",
+      "message": "feat(php): add OPT_THROW_ON_IO_ERROR to throw on request timeout and lost connection (#544)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/544",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faec05e6089ade4be71d66e034909b3d58b1a964"
+    },
+    {
+      "sha": "8f2441d3cd",
+      "message": "feat(php): add recovery_requests_queue_size option to ValkeyGlideCluster (#540)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/540",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/8f2441d3cd51789397e8f4ac654b861ef8e1e9ee"
+    },
+    {
+      "sha": "4808a96a5a",
+      "message": "feat(php): add server-assisted invalidation to client-side caching (#533)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/533",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/4808a96a5a45601b6a12097bd8f1f64d7e657942"
+    },
     {
       "sha": "328af3282a",
       "message": "fix(php): match getEx() and hGetEx() option names case-insensitively and keep hGetEx() expiry 64-bit (#539)",

@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 368,
+  "score": 371,
   "commit_count": 149,
-  "review_count": 219,
+  "review_count": 222,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1207,6 +1207,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c303aebf82",
+      "message": "Relicense simulated-valkey to MIT (#377)",
+      "date": "2026-12-17",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/377",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/c303aebf8241c07313a4a790a931067c1c7cdeeb"
+    },
+    {
+      "sha": "c1f326f2c8",
+      "message": "feat(valkey-resources): add global.imagePullSecrets and image pull policies (#333)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/333",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/c1f326f2c8f3a42d6f78906ba6ae77dda99a57a9"
+    },
+    {
+      "sha": "533387c679",
+      "message": "valkey-operator: render CRDs from templates behind crds.* values (#329)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/329",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/533387c679966f8c526cc527131378ef2bef3cbe"
+    },
     {
       "sha": "b912c29e03",
       "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",

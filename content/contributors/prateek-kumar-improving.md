@@ -1384,6 +1384,14 @@
   ],
   "review_list": [
     {
+      "sha": "6310bb5eb0",
+      "message": "deps-dev(deps-dev): update google/protobuf requirement from ^v4.32.0 to ^v5.36.2 (#404)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/404",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/6310bb5eb0674e7980f4f6e3a0b258f9857df2ba"
+    },
+    {
       "sha": "296f93d0eb",
       "message": "test(core): fix flaky test_server_assisted_nil_invalidation_flushes_cache (#7906)",
       "date": "2026-12-05",

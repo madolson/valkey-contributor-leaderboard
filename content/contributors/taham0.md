@@ -2,13 +2,21 @@
   "title": "taham0",
   "login": "taham0",
   "avatar_url": "https://avatars.githubusercontent.com/u/76549451?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "46637576d9",
+      "message": "valkey-benchmark: fix out-of-bounds pick for notify-keyspace-events (#5979)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5979",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/46637576d9383186677db05f6a7a91b94963be19"
+    },
     {
       "sha": "85b827c39c",
       "message": "Size the bgiteration queue on items left over from the last feed (#5298)",

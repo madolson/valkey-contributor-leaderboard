@@ -2,14 +2,22 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 25,
-  "commit_count": 17,
+  "score": 26,
+  "commit_count": 18,
   "review_count": 8,
   "repos": [
     "valkey",
     "valkey-proxy"
   ],
   "commit_list": [
+    {
+      "sha": "b530548717",
+      "message": "Fix buffered command payload limit (#96)",
+      "date": "2026-12-17",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/96",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/b530548717ef84347438e46ef88fe9f72b0c8b1a"
+    },
     {
       "sha": "8b2319409c",
       "message": "Fix monotonic condition waits on macOS (#94)",

@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 461,
+  "score": 463,
   "commit_count": 180,
-  "review_count": 281,
+  "review_count": 283,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1458,6 +1458,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "16a6c4bf0b",
+      "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8303",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/16a6c4bf0b9b8dda401b433a6643cfaf9d1a0c74"
+    },
+    {
+      "sha": "e33a9a224d",
+      "message": "docs: define commit, PR and issue title types and scopes (#547)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/547",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e33a9a224d9d4cdc863f2afcae5792d34bf744d1"
+    },
     {
       "sha": "1f8ba88652",
       "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",

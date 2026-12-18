@@ -2,8 +2,8 @@
   "title": "Nikhil-Manglore",
   "login": "Nikhil-Manglore",
   "avatar_url": "https://avatars.githubusercontent.com/u/46588759?v=4",
-  "score": 259,
-  "commit_count": 96,
+  "score": 260,
+  "commit_count": 97,
   "review_count": 163,
   "repos": [
     "valkey",
@@ -23,6 +23,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "2083c425a9",
+      "message": "Only rewrite commands.def and fmtargs.h when their content changes (#5861)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5861",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2083c425a9cee551430b3944fd73a7fd44cac428"
+    },
     {
       "sha": "577523092d",
       "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",

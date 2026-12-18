@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 299,
-  "commit_count": 108,
-  "review_count": 191,
+  "score": 302,
+  "commit_count": 110,
+  "review_count": 192,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,22 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "c1f326f2c8",
+      "message": "feat(valkey-resources): add global.imagePullSecrets and image pull policies (#333)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/333",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/c1f326f2c8f3a42d6f78906ba6ae77dda99a57a9"
+    },
+    {
+      "sha": "533387c679",
+      "message": "valkey-operator: render CRDs from templates behind crds.* values (#329)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/329",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/533387c679966f8c526cc527131378ef2bef3cbe"
+    },
     {
       "sha": "b912c29e03",
       "message": "feat(valkey-resources): pin cluster images with a global registry override (#332)",
@@ -879,6 +895,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e58ff645bf",
+      "message": "feat(valkey-operator): make ClusterRole aggregation optional (#376)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/376",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/e58ff645bf487a747a3810975f20996461205c40"
+    },
     {
       "sha": "82f8484306",
       "message": "fix: one primary per shard (#859)",

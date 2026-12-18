@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 369,
+  "score": 370,
   "commit_count": 98,
-  "review_count": 271,
+  "review_count": 272,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "045a563194",
+      "message": "hotkeys: correct the documented bound on a stale RENAME/MOVE/SWAPDB e\u2026 (#4812)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4812",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/045a56319441fbaff9860e01adef595c441c1228"
+    },
     {
       "sha": "eea7e51863",
       "message": "Default the OpenAI fallback to GPT-6.3 Astra",

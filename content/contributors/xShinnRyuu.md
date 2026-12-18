@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 648,
-  "commit_count": 220,
-  "review_count": 428,
+  "score": 656,
+  "commit_count": 224,
+  "review_count": 432,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,38 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "16a6c4bf0b",
+      "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8303",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/16a6c4bf0b9b8dda401b433a6643cfaf9d1a0c74"
+    },
+    {
+      "sha": "aeeb76de2e",
+      "message": "test(node): give the IAM test request a TLS mode and run the native unit tests in CI (#8296)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8296",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aeeb76de2e9935bbdcb3a9b63b0721551ea6e194"
+    },
+    {
+      "sha": "a8e7b2368d",
+      "message": "fix(core, ffi): stop a cancelled script call from running under another script's hash (#8134)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8134",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a8e7b2368d5fd32d89020202647fe41f5823e301"
+    },
+    {
+      "sha": "56064460bc",
+      "message": "ci(node): publish older npm release lines under latest-MAJOR.MINOR (#8278)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8278",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56064460bc2e8ffd4309e2dd13818abd7817f420"
+    },
     {
       "sha": "18ff88c9dd",
       "message": "fix(core)!: let multi-key commands fall back when a slot's owner has no connection (#7971)",
@@ -1777,6 +1809,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "71b8acfaa5",
+      "message": "test(node): unskip FT.AGGREGATE module tests now that bare * is supported (#8075)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8075",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/71b8acfaa580a35d6146a4a630f7ff647fc3d91e"
+    },
+    {
+      "sha": "84575169d9",
+      "message": "fix: round time spans up so positive values are never sent as 0 (#738)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/738",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/84575169d976da65ce2b907cd7947b03c97da2ac"
+    },
+    {
+      "sha": "c1939f8d63",
+      "message": "docs: add options guidelines and guidelines index (#739)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/739",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/c1939f8d633df5b0299f72196f5df726dfb7645f"
+    },
+    {
+      "sha": "faac957db9",
+      "message": "build(packaging): patch builder-style CompressionConfig in glide-core types.rs (#549)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/549",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faac957db9cc2936fc6e34230eea424d1ce3b0e4"
+    },
     {
       "sha": "3c38248f71",
       "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",

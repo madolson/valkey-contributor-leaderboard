@@ -2,8 +2,8 @@
   "title": "alon-arenberg",
   "login": "alon-arenberg",
   "avatar_url": "https://avatars.githubusercontent.com/u/93711356?v=4",
-  "score": 31,
-  "commit_count": 31,
+  "score": 32,
+  "commit_count": 32,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "045a563194",
+      "message": "hotkeys: correct the documented bound on a stale RENAME/MOVE/SWAPDB e\u2026 (#4812)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4812",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/045a56319441fbaff9860e01adef595c441c1228"
+    },
     {
       "sha": "9dd480bd02",
       "message": "Purge hot-key state only when a slot leaves this node's shard (#5660)",

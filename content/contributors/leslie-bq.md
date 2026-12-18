@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 107,
-  "commit_count": 24,
-  "review_count": 83,
+  "score": 115,
+  "commit_count": 26,
+  "review_count": 89,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "e33a9a224d",
+      "message": "docs: define commit, PR and issue title types and scopes (#547)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/547",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e33a9a224d9d4cdc863f2afcae5792d34bf744d1"
+    },
+    {
+      "sha": "faac957db9",
+      "message": "build(packaging): patch builder-style CompressionConfig in glide-core types.rs (#549)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/549",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faac957db9cc2936fc6e34230eea424d1ce3b0e4"
+    },
     {
       "sha": "9324017dcf",
       "message": "chore(php): release 1.3.0 (#509)",
@@ -207,6 +223,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c3b1903c2e",
+      "message": "fix(java): free native memory of large responses right away (#7901)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7901",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3b1903c2e380c224dff3c0c4ab042c4630e9649"
+    },
+    {
+      "sha": "c3b1903c2e",
+      "message": "fix(java): free native memory of large responses right away (#7901)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7901",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3b1903c2e380c224dff3c0c4ab042c4630e9649"
+    },
+    {
+      "sha": "c1939f8d63",
+      "message": "docs: add options guidelines and guidelines index (#739)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/739",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/c1939f8d633df5b0299f72196f5df726dfb7645f"
+    },
+    {
+      "sha": "6310bb5eb0",
+      "message": "deps-dev(deps-dev): update google/protobuf requirement from ^v4.32.0 to ^v5.36.2 (#404)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/404",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/6310bb5eb0674e7980f4f6e3a0b258f9857df2ba"
+    },
+    {
+      "sha": "faec05e608",
+      "message": "feat(php): add OPT_THROW_ON_IO_ERROR to throw on request timeout and lost connection (#544)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/544",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faec05e6089ade4be71d66e034909b3d58b1a964"
+    },
+    {
+      "sha": "8f2441d3cd",
+      "message": "feat(php): add recovery_requests_queue_size option to ValkeyGlideCluster (#540)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/540",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/8f2441d3cd51789397e8f4ac654b861ef8e1e9ee"
+    },
+    {
+      "sha": "4808a96a5a",
+      "message": "feat(php): add server-assisted invalidation to client-side caching (#533)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/533",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/4808a96a5a45601b6a12097bd8f1f64d7e657942"
+    },
     {
       "sha": "18ff88c9dd",
       "message": "fix(core)!: let multi-key commands fall back when a slot's owner has no connection (#7971)",

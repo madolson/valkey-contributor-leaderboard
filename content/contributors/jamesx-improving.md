@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 532,
+  "score": 543,
   "commit_count": 89,
-  "review_count": 443,
+  "review_count": 454,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -727,6 +727,94 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "16a6c4bf0b",
+      "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8303",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/16a6c4bf0b9b8dda401b433a6643cfaf9d1a0c74"
+    },
+    {
+      "sha": "c3b1903c2e",
+      "message": "fix(java): free native memory of large responses right away (#7901)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7901",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3b1903c2e380c224dff3c0c4ab042c4630e9649"
+    },
+    {
+      "sha": "c3b1903c2e",
+      "message": "fix(java): free native memory of large responses right away (#7901)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7901",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/c3b1903c2e380c224dff3c0c4ab042c4630e9649"
+    },
+    {
+      "sha": "71b8acfaa5",
+      "message": "test(node): unskip FT.AGGREGATE module tests now that bare * is supported (#8075)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8075",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/71b8acfaa580a35d6146a4a630f7ff647fc3d91e"
+    },
+    {
+      "sha": "aeeb76de2e",
+      "message": "test(node): give the IAM test request a TLS mode and run the native unit tests in CI (#8296)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8296",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aeeb76de2e9935bbdcb3a9b63b0721551ea6e194"
+    },
+    {
+      "sha": "a8e7b2368d",
+      "message": "fix(core, ffi): stop a cancelled script call from running under another script's hash (#8134)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8134",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a8e7b2368d5fd32d89020202647fe41f5823e301"
+    },
+    {
+      "sha": "56064460bc",
+      "message": "ci(node): publish older npm release lines under latest-MAJOR.MINOR (#8278)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8278",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56064460bc2e8ffd4309e2dd13818abd7817f420"
+    },
+    {
+      "sha": "56064460bc",
+      "message": "ci(node): publish older npm release lines under latest-MAJOR.MINOR (#8278)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8278",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56064460bc2e8ffd4309e2dd13818abd7817f420"
+    },
+    {
+      "sha": "e0180febab",
+      "message": "feat(core): typed FalkorDB graph queries with plain values (#8151)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8151",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e0180febabe70740642da912f0cd1b52ce8cb37b"
+    },
+    {
+      "sha": "faec05e608",
+      "message": "feat(php): add OPT_THROW_ON_IO_ERROR to throw on request timeout and lost connection (#544)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/544",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faec05e6089ade4be71d66e034909b3d58b1a964"
+    },
+    {
+      "sha": "faac957db9",
+      "message": "build(packaging): patch builder-style CompressionConfig in glide-core types.rs (#549)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/549",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/faac957db9cc2936fc6e34230eea424d1ce3b0e4"
+    },
     {
       "sha": "1f8ba88652",
       "message": "fix(core): include the INFO REPLICATION replies in the standalone \"No primary node found\" error (#7934)",

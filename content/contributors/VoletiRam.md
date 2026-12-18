@@ -2,8 +2,8 @@
   "title": "VoletiRam",
   "login": "VoletiRam",
   "avatar_url": "https://avatars.githubusercontent.com/u/90425341?v=4",
-  "score": 69,
-  "commit_count": 26,
+  "score": 70,
+  "commit_count": 27,
   "review_count": 43,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "566bcd48c2",
+      "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
     {
       "sha": "b0abdca3ce",
       "message": "fix(ci): build memtier_benchmark from a pinned, checksummed source release (#1853)",

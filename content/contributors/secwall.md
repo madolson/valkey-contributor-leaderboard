@@ -407,6 +407,22 @@
   ],
   "review_list": [
     {
+      "sha": "bc96cb308d",
+      "message": "Bump github/codeql-action from 4.39.6 to 4.39.7",
+      "date": "2026-12-18",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/100",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/bc96cb308dbdbdcbd27ce8541c4b4597b7cfdbab"
+    },
+    {
+      "sha": "bf640e59ec",
+      "message": "Bump softprops/action-gh-release from 3.0.5 to 3.0.6",
+      "date": "2026-12-17",
+      "repo": "valkey-luajit",
+      "pr_url": "https://github.com/valkey-io/valkey-luajit/pull/99",
+      "commit_url": "https://github.com/valkey-io/valkey-luajit/commit/bf640e59ec82ca83e293ed70375fd173a38ce32f"
+    },
+    {
       "sha": "61e89bdabf",
       "message": "Bump softprops/action-gh-release from 3.0.4 to 3.0.5",
       "date": "2026-12-03",

@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 35,
+  "score": 37,
   "commit_count": 5,
-  "review_count": 30,
+  "review_count": 32,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "045a563194",
+      "message": "hotkeys: correct the documented bound on a stale RENAME/MOVE/SWAPDB e\u2026 (#4812)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4812",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/045a56319441fbaff9860e01adef595c441c1228"
+    },
+    {
+      "sha": "b530548717",
+      "message": "Fix buffered command payload limit (#96)",
+      "date": "2026-12-17",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/96",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/b530548717ef84347438e46ef88fe9f72b0c8b1a"
+    },
     {
       "sha": "8b2319409c",
       "message": "Fix monotonic condition waits on macOS (#94)",

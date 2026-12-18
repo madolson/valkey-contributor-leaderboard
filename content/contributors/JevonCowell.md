@@ -2,8 +2,8 @@
   "title": "JevonCowell",
   "login": "JevonCowell",
   "avatar_url": "https://avatars.githubusercontent.com/u/114682875?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey-bloom",
@@ -11,6 +11,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "e58ff645bf",
+      "message": "feat(valkey-operator): make ClusterRole aggregation optional (#376)",
+      "date": "2026-12-17",
+      "repo": "valkey-helm",
+      "pr_url": "https://github.com/valkey-io/valkey-helm/pull/376",
+      "commit_url": "https://github.com/valkey-io/valkey-helm/commit/e58ff645bf487a747a3810975f20996461205c40"
+    },
     {
       "sha": "5e1395c5c3",
       "message": "feat(valkey-operator): add extraVolumes and extraVolumeMounts (#378)",

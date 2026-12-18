@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1070,
-  "commit_count": 410,
-  "review_count": 660,
+  "score": 1072,
+  "commit_count": 411,
+  "review_count": 661,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -21,6 +21,14 @@
       "repo": "valkey-json",
       "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
       "commit_url": "https://github.com/valkey-io/valkey-json/commit/59192c44b59c97050c0488547be31f288995fd91"
+    },
+    {
+      "sha": "b36dda5160",
+      "message": "Fix leaked rehashing overhead after shrinking rehashing is aborted (#6015)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6015",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b36dda51604ef080eb54c34858d235fbe3225a8c"
     },
     {
       "sha": "c8f6ed2978",
@@ -3311,6 +3319,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/6011",
       "commit_url": "https://github.com/valkey-io/valkey/commit/b2ced9779a31e2d320313b35d00ef92a7ee2a9af"
+    },
+    {
+      "sha": "eeac9ee82f",
+      "message": "Send the snapshot's repl-stream-db in dual-channel $ENDOFF (#6030)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6030",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/eeac9ee82f56c792e4aeb0b558d0a5c7295f2483"
     },
     {
       "sha": "9ffca7c031",

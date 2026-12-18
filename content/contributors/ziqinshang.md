@@ -2,15 +2,39 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 29,
+  "score": 32,
   "commit_count": 0,
-  "review_count": 29,
+  "review_count": 32,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
   ],
   "commit_list": [],
   "review_list": [
+    {
+      "sha": "aeeb76de2e",
+      "message": "test(node): give the IAM test request a TLS mode and run the native unit tests in CI (#8296)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8296",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/aeeb76de2e9935bbdcb3a9b63b0721551ea6e194"
+    },
+    {
+      "sha": "a8e7b2368d",
+      "message": "fix(core, ffi): stop a cancelled script call from running under another script's hash (#8134)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8134",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a8e7b2368d5fd32d89020202647fe41f5823e301"
+    },
+    {
+      "sha": "56064460bc",
+      "message": "ci(node): publish older npm release lines under latest-MAJOR.MINOR (#8278)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8278",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/56064460bc2e8ffd4309e2dd13818abd7817f420"
+    },
     {
       "sha": "44ea820f11",
       "message": "fix(java): honor every GeoSearchParam option in the Jedis compatibility layer (#7194)",

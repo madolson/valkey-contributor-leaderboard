@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1367,
-  "commit_count": 164,
-  "review_count": 1203,
+  "score": 1372,
+  "commit_count": 165,
+  "review_count": 1207,
   "repos": [
     "libvalkey",
     "valkey",
@@ -28,6 +28,14 @@
       "repo": "valkey-json",
       "pr_url": "https://github.com/valkey-io/valkey-json/pull/137",
       "commit_url": "https://github.com/valkey-io/valkey-json/commit/608394ed95c5f210666ca0893a41054883516573"
+    },
+    {
+      "sha": "c303aebf82",
+      "message": "Relicense simulated-valkey to MIT (#377)",
+      "date": "2026-12-17",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/377",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/c303aebf8241c07313a4a790a931067c1c7cdeeb"
     },
     {
       "sha": "b09abcd169",
@@ -1342,6 +1350,38 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/6011",
       "commit_url": "https://github.com/valkey-io/valkey/commit/b2ced9779a31e2d320313b35d00ef92a7ee2a9af"
+    },
+    {
+      "sha": "285207e3db",
+      "message": "Module Bug Fix: ZSET.ADD and ZSET.INCRBY with XX flags can leave an empty sorted set (#6049)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6049",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/285207e3dba0c8f4391276b556c222bb0df3e1d4"
+    },
+    {
+      "sha": "b36dda5160",
+      "message": "Fix leaked rehashing overhead after shrinking rehashing is aborted (#6015)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6015",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b36dda51604ef080eb54c34858d235fbe3225a8c"
+    },
+    {
+      "sha": "b36dda5160",
+      "message": "Fix leaked rehashing overhead after shrinking rehashing is aborted (#6015)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6015",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b36dda51604ef080eb54c34858d235fbe3225a8c"
+    },
+    {
+      "sha": "eeac9ee82f",
+      "message": "Send the snapshot's repl-stream-db in dual-channel $ENDOFF (#6030)",
+      "date": "2026-12-17",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6030",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/eeac9ee82f56c792e4aeb0b558d0a5c7295f2483"
     },
     {
       "sha": "c8f6ed2978",

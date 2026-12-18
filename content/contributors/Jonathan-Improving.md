@@ -2,8 +2,8 @@
   "title": "Jonathan-Improving",
   "login": "Jonathan-Improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/235582407?v=4",
-  "score": 47,
-  "commit_count": 34,
+  "score": 48,
+  "commit_count": 35,
   "review_count": 13,
   "repos": [
     "valkey-developer-resources",
@@ -14,6 +14,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "71b8acfaa5",
+      "message": "test(node): unskip FT.AGGREGATE module tests now that bare * is supported (#8075)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8075",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/71b8acfaa580a35d6146a4a630f7ff647fc3d91e"
+    },
     {
       "sha": "3c53319d3e",
       "message": "feat(php): add COUNT_DISTINCTISH and QUANTILE FT.AGGREGATE reducers (#529)",

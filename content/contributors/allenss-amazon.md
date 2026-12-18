@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 400,
+  "score": 401,
   "commit_count": 115,
-  "review_count": 285,
+  "review_count": 286,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "566bcd48c2",
+      "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
     {
       "sha": "80cd0e80b8",
       "message": "fix(aggregate): compute STDDEV with Welford's update (#1827)",

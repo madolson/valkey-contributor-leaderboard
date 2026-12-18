@@ -2739,6 +2739,14 @@
   ],
   "review_list": [
     {
+      "sha": "b1e57106c6",
+      "message": "Compare command names by their full length in the command tables (#6027)",
+      "date": "2026-12-18",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6027",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b1e57106c64b40abe7c3195d0e0393a9b2438edf"
+    },
+    {
       "sha": "c8f6ed2978",
       "message": "Fix empty shard reconfiguration after CLUSTER RESET SOFT / REPLICATE NO ONE (#2989)",
       "date": "2026-12-16",

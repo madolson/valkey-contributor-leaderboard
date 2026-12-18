@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 165,
+  "score": 167,
   "commit_count": 52,
-  "review_count": 113,
+  "review_count": 115,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -431,6 +431,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e0180febab",
+      "message": "feat(core): typed FalkorDB graph queries with plain values (#8151)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8151",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e0180febabe70740642da912f0cd1b52ce8cb37b"
+    },
+    {
+      "sha": "84575169d9",
+      "message": "fix: round time spans up so positive values are never sent as 0 (#738)",
+      "date": "2026-12-17",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/738",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/84575169d976da65ce2b907cd7947b03c97da2ac"
+    },
     {
       "sha": "1252fbcc37",
       "message": "refactor(rdma): own fi_info lists and borrow their entries (#8153)",
