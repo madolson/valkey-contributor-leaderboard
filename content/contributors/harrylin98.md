@@ -2,9 +2,9 @@
   "title": "harrylin98",
   "login": "harrylin98",
   "avatar_url": "https://avatars.githubusercontent.com/u/49881386?v=4",
-  "score": 25,
+  "score": 26,
   "commit_count": 20,
-  "review_count": 5,
+  "review_count": 6,
   "repos": [
     "valkey",
     "valkey-doc"
@@ -172,6 +172,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6a3f40e843",
+      "message": "rollback #5338, throttling using backlog size (#6038)",
+      "date": "2026-12-18",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6038",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6a3f40e843f4374a7d165c2a8dd1fb75590f04d1"
+    },
     {
       "sha": "0be4771957",
       "message": "Skip unblocked clients in processPendingCommandAndInputBuffer (#5438)",

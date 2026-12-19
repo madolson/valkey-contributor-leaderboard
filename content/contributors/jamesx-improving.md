@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 543,
-  "commit_count": 89,
-  "review_count": 454,
+  "score": 557,
+  "commit_count": 90,
+  "review_count": 467,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "466eb8e962",
+      "message": "docs: add a Performance Tuning page and document GLIDE_TOKIO_WORKER_THREADS (#432)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/432",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/466eb8e9629f1a0ce37cf548c603d4ded6ad0cf5"
+    },
     {
       "sha": "3c38248f71",
       "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",
@@ -727,6 +735,110 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b9ba262d03",
+      "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8155",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b9ba262d03ff3058a5addb7e112b590dcb210ac1"
+    },
+    {
+      "sha": "b4c4664025",
+      "message": "feat(core, node): add connectInBackground for non-blocking client creation with fail-fast commands (#8175)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8175",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b4c4664025878118600e4e2460296128b2696e0d"
+    },
+    {
+      "sha": "b6e6c8c5a0",
+      "message": "fix(core): preserve connection state across failed batches (#7731)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7731",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b6e6c8c5a0ae2c75bc5fd2c26fd4a9253af154b2"
+    },
+    {
+      "sha": "9495ff9a84",
+      "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8285",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9495ff9a84c1a9944c385672f94d54f0c1d7efa5"
+    },
+    {
+      "sha": "3d1ab91e2a",
+      "message": "ci(ort): use the verified ORT release instead of building from source (#8191)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8191",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3d1ab91e2ad51fe2385e4303d35b72b046d99fa5"
+    },
+    {
+      "sha": "46d52df4d0",
+      "message": "ci(ort): use a shallow target checkout for pull requests (#8190)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8190",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/46d52df4d079f49e2ac09f853d1000fda92a6bd5"
+    },
+    {
+      "sha": "25a5e67df5",
+      "message": "fix(list): accept the variadic keys form in blPop() and brPop() (#569)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/569",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/25a5e67df50fc77249c49fd540db8d62690e20c4"
+    },
+    {
+      "sha": "623ea2406c",
+      "message": "fix(packaging): honor an exported CARGO_BUILD_JOBS in the Rust build (#560)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/560",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/623ea2406c210ea5090927a0ce75e7b4ead9bd0b"
+    },
+    {
+      "sha": "2dad3e89f4",
+      "message": "feat: throw on a closed client with OPT_THROW_ON_IO_ERROR and deprecate returning false (#543)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/543",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dad3e89f4af6d586d156a7f3438eeee1a1920c8"
+    },
+    {
+      "sha": "6088859718",
+      "message": "feat(pubsub): add OPT_PSUBSCRIBE_PHPREDIS_ORDER to call psubscribe() callbacks in PHPRedis order (#542)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/542",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/6088859718f383b7f174200f97184757513ef899"
+    },
+    {
+      "sha": "d1a3f07b55",
+      "message": "feat: add OPT_SCAN SCAN_FINISHED_FALSE so scan(), sScan(), hScan() and zScan() can return false for a finished \"0\" iterator (#541)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/541",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d1a3f07b55eaafccad660523a9d1d1c40ff42826"
+    },
+    {
+      "sha": "cc5d7e55c0",
+      "message": "fix(ruby): accept an array of keys in lmpop and blmpop (#494)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/494",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/cc5d7e55c0e241edb010b53f95f60ce8008b055d"
+    },
+    {
+      "sha": "571366aa5a",
+      "message": "ci(ruby): report unverified pull request commits (#505)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/505",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/571366aa5a24a23e1b0b0acaa14ce2f4ea2a51de"
+    },
     {
       "sha": "16a6c4bf0b",
       "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",

@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 463,
-  "commit_count": 180,
-  "review_count": 283,
+  "score": 473,
+  "commit_count": 184,
+  "review_count": 289,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,38 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "2636116e81",
+      "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7852",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2636116e814955311c4cda30839488433f0514a0"
+    },
+    {
+      "sha": "79187c6810",
+      "message": "Add C# and PHP resilience configuration examples (#440)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/440",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/79187c68105e42e8235f7175c59fe036a6fef8bf"
+    },
+    {
+      "sha": "b041807d4c",
+      "message": "Remove status rows from client comparison tables (#437)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/437",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/b041807d4cc4d531f566d72b7764ef543caad73a"
+    },
+    {
+      "sha": "571366aa5a",
+      "message": "ci(ruby): report unverified pull request commits (#505)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/505",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/571366aa5a24a23e1b0b0acaa14ce2f4ea2a51de"
+    },
     {
       "sha": "7a7e7010f3",
       "message": "docs: update Node.js requirement on the API landing page (#423)",
@@ -1458,6 +1490,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b4c4664025",
+      "message": "feat(core, node): add connectInBackground for non-blocking client creation with fail-fast commands (#8175)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8175",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b4c4664025878118600e4e2460296128b2696e0d"
+    },
+    {
+      "sha": "b6e6c8c5a0",
+      "message": "fix(core): preserve connection state across failed batches (#7731)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7731",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b6e6c8c5a0ae2c75bc5fd2c26fd4a9253af154b2"
+    },
+    {
+      "sha": "5824321705",
+      "message": "fix(core): fail client creation at once when the server rejects CLIENT TRACKING (#8142)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8142",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/58243217058df190a681480df8abae5e6d3e39f9"
+    },
+    {
+      "sha": "d3bff25861",
+      "message": "ci(docs): detect MDX formatting drift (#412)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/412",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/d3bff25861531c3feeed2e80e5deb4074b81ad04"
+    },
+    {
+      "sha": "466eb8e962",
+      "message": "docs: add a Performance Tuning page and document GLIDE_TOKIO_WORKER_THREADS (#432)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/432",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/466eb8e9629f1a0ce37cf548c603d4ded6ad0cf5"
+    },
+    {
+      "sha": "cc5d7e55c0",
+      "message": "fix(ruby): accept an array of keys in lmpop and blmpop (#494)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/494",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/cc5d7e55c0e241edb010b53f95f60ce8008b055d"
+    },
     {
       "sha": "16a6c4bf0b",
       "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",

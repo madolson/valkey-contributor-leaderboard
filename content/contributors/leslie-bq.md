@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 115,
-  "commit_count": 26,
-  "review_count": 89,
+  "score": 124,
+  "commit_count": 27,
+  "review_count": 97,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "81aaf1f53e",
+      "message": "fix(batch): don't add an uninitialised value to exec() results (#583)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/583",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/81aaf1f53ebc227a0b3a76631d962ccb9f5ad2f0"
+    },
     {
       "sha": "e33a9a224d",
       "message": "docs: define commit, PR and issue title types and scopes (#547)",
@@ -223,6 +231,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5824321705",
+      "message": "fix(core): fail client creation at once when the server rejects CLIENT TRACKING (#8142)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8142",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/58243217058df190a681480df8abae5e6d3e39f9"
+    },
+    {
+      "sha": "25a5e67df5",
+      "message": "fix(list): accept the variadic keys form in blPop() and brPop() (#569)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/569",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/25a5e67df50fc77249c49fd540db8d62690e20c4"
+    },
+    {
+      "sha": "623ea2406c",
+      "message": "fix(packaging): honor an exported CARGO_BUILD_JOBS in the Rust build (#560)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/560",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/623ea2406c210ea5090927a0ce75e7b4ead9bd0b"
+    },
+    {
+      "sha": "2dad3e89f4",
+      "message": "feat: throw on a closed client with OPT_THROW_ON_IO_ERROR and deprecate returning false (#543)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/543",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dad3e89f4af6d586d156a7f3438eeee1a1920c8"
+    },
+    {
+      "sha": "2dad3e89f4",
+      "message": "feat: throw on a closed client with OPT_THROW_ON_IO_ERROR and deprecate returning false (#543)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/543",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dad3e89f4af6d586d156a7f3438eeee1a1920c8"
+    },
+    {
+      "sha": "6088859718",
+      "message": "feat(pubsub): add OPT_PSUBSCRIBE_PHPREDIS_ORDER to call psubscribe() callbacks in PHPRedis order (#542)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/542",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/6088859718f383b7f174200f97184757513ef899"
+    },
+    {
+      "sha": "d1a3f07b55",
+      "message": "feat: add OPT_SCAN SCAN_FINISHED_FALSE so scan(), sScan(), hScan() and zScan() can return false for a finished \"0\" iterator (#541)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/541",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d1a3f07b55eaafccad660523a9d1d1c40ff42826"
+    },
+    {
+      "sha": "d5e2e0830b",
+      "message": "chore(deps): bump valkey-glide to 16a6c4bf0 (#557)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/557",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d5e2e0830b62ae2832d3e04fe815b6e584670a4e"
+    },
     {
       "sha": "c3b1903c2e",
       "message": "fix(java): free native memory of large responses right away (#7901)",

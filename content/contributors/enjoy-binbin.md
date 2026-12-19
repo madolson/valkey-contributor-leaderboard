@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1072,
+  "score": 1073,
   "commit_count": 411,
-  "review_count": 661,
+  "review_count": 662,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -3304,6 +3304,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6a3f40e843",
+      "message": "rollback #5338, throttling using backlog size (#6038)",
+      "date": "2026-12-18",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6038",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6a3f40e843f4374a7d165c2a8dd1fb75590f04d1"
+    },
     {
       "sha": "3b5625790b",
       "message": "Document cluster-replica-priority in the Replica rank section (#5989)",

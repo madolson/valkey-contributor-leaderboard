@@ -1,16 +1,33 @@
 {
   "title": "ziqinshang",
   "login": "ziqinshang",
-  "avatar_url": "https://github.com/ziqinshang.png?size=64",
-  "score": 32,
-  "commit_count": 0,
-  "review_count": 32,
+  "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
+  "score": 34,
+  "commit_count": 1,
+  "review_count": 33,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
   ],
-  "commit_list": [],
+  "commit_list": [
+    {
+      "sha": "9495ff9a84",
+      "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8285",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9495ff9a84c1a9944c385672f94d54f0c1d7efa5"
+    }
+  ],
   "review_list": [
+    {
+      "sha": "b9ba262d03",
+      "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8155",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b9ba262d03ff3058a5addb7e112b590dcb210ac1"
+    },
     {
       "sha": "aeeb76de2e",
       "message": "test(node): give the IAM test request a TLS mode and run the native unit tests in CI (#8296)",

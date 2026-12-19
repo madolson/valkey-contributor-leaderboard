@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 401,
+  "score": 403,
   "commit_count": 115,
-  "review_count": 286,
+  "review_count": 288,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -942,6 +942,22 @@
       "repo": "valkey-search",
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1684",
       "commit_url": "https://github.com/valkey-io/valkey-search/commit/566bcd48c288d692e3bad3d8d98037a645709c72"
+    },
+    {
+      "sha": "4310f758a7",
+      "message": "Scanner::PopDouble: copy only the numeric token before strtod (#1812)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1812",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/4310f758a7f0bfd88e9a79e5767f1785a6e62a08"
+    },
+    {
+      "sha": "3bc95d30eb",
+      "message": "Use a larger cron migration batch under memory pressure (#1826)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1826",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/3bc95d30ebe808d2d0d48f2feeb3dec10f54a3c5"
     },
     {
       "sha": "80cd0e80b8",

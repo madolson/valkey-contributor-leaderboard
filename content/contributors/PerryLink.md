@@ -2,13 +2,21 @@
   "title": "PerryLink",
   "login": "PerryLink",
   "avatar_url": "https://avatars.githubusercontent.com/u/255665900?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "e697bb3e2a",
+      "message": "fix: don't recycle dedicated DoMulti commands before a retry (#265)",
+      "date": "2026-12-18",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/265",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/e697bb3e2aacb6f1bd90ce988ebf250a60988ae9"
+    },
     {
       "sha": "4cb42c3b36",
       "message": "fix(mux): close a wire that was dialed while the mux was closing (#249)",

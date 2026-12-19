@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 656,
-  "commit_count": 224,
-  "review_count": 432,
+  "score": 662,
+  "commit_count": 226,
+  "review_count": 436,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "b9ba262d03",
+      "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8155",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b9ba262d03ff3058a5addb7e112b590dcb210ac1"
+    },
+    {
+      "sha": "b4c4664025",
+      "message": "feat(core, node): add connectInBackground for non-blocking client creation with fail-fast commands (#8175)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8175",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b4c4664025878118600e4e2460296128b2696e0d"
+    },
     {
       "sha": "16a6c4bf0b",
       "message": "ci(python): build the sync wheels' FFI library once and skip the unused Homebrew protobuf (#8303)",
@@ -1809,6 +1825,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2636116e81",
+      "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7852",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2636116e814955311c4cda30839488433f0514a0"
+    },
+    {
+      "sha": "9495ff9a84",
+      "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8285",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9495ff9a84c1a9944c385672f94d54f0c1d7efa5"
+    },
+    {
+      "sha": "08b96d43f4",
+      "message": "build(deps): bump rstest from 0.27.0 to 0.28.0 in /ffi (#7476)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7476",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/08b96d43f42f5340348ed8df2ebd70b4a50e278c"
+    },
+    {
+      "sha": "ced6ea2e3c",
+      "message": "build(deps): bump gungraun from 0.19.4 to 0.20.1 in /glide-core (#7478)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7478",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ced6ea2e3cfb073571bd422817bf2ecc8df8fa71"
+    },
+    {
+      "sha": "3d1ab91e2a",
+      "message": "ci(ort): use the verified ORT release instead of building from source (#8191)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8191",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3d1ab91e2ad51fe2385e4303d35b72b046d99fa5"
+    },
+    {
+      "sha": "46d52df4d0",
+      "message": "ci(ort): use a shallow target checkout for pull requests (#8190)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8190",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/46d52df4d079f49e2ac09f853d1000fda92a6bd5"
+    },
     {
       "sha": "71b8acfaa5",
       "message": "test(node): unskip FT.AGGREGATE module tests now that bare * is supported (#8075)",

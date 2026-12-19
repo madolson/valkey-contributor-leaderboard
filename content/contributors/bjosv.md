@@ -2,9 +2,9 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 371,
-  "commit_count": 149,
-  "review_count": 222,
+  "score": 373,
+  "commit_count": 150,
+  "review_count": 223,
   "repos": [
     "libvalkey",
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "19d5d45e3f",
+      "message": "Add REUSE 3.3 compliance for machine-readable licensing and SBOM generation (#320)",
+      "date": "2026-12-18",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/320",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/19d5d45e3fbeb968e22953c0cb52f2190c341c19"
+    },
     {
       "sha": "478bcddf10",
       "message": "fix: failover is complete only once the target owns slots (#790)",
@@ -1207,6 +1215,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "529639e7e1",
+      "message": "ci: run CI and publish images for release branches (#872)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/872",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/529639e7e1328e466cc57741af3e54df7f33556b"
+    },
     {
       "sha": "c303aebf82",
       "message": "Relicense simulated-valkey to MIT (#377)",

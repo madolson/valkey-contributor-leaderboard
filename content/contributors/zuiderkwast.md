@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1372,
+  "score": 1375,
   "commit_count": 165,
-  "review_count": 1207,
+  "review_count": 1210,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1343,6 +1343,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "19d5d45e3f",
+      "message": "Add REUSE 3.3 compliance for machine-readable licensing and SBOM generation (#320)",
+      "date": "2026-12-18",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/320",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/19d5d45e3fbeb968e22953c0cb52f2190c341c19"
+    },
+    {
+      "sha": "19d5d45e3f",
+      "message": "Add REUSE 3.3 compliance for machine-readable licensing and SBOM generation (#320)",
+      "date": "2026-12-18",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/320",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/19d5d45e3fbeb968e22953c0cb52f2190c341c19"
+    },
+    {
+      "sha": "19d5d45e3f",
+      "message": "Add REUSE 3.3 compliance for machine-readable licensing and SBOM generation (#320)",
+      "date": "2026-12-18",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/320",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/19d5d45e3fbeb968e22953c0cb52f2190c341c19"
+    },
     {
       "sha": "b2ced9779a",
       "message": "Label docs-only PRs and request docs team review (#6011)",

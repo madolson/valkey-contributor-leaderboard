@@ -2,8 +2,8 @@
   "title": "melancholictheory",
   "login": "melancholictheory",
   "avatar_url": "https://avatars.githubusercontent.com/u/61789920?v=4",
-  "score": 32,
-  "commit_count": 31,
+  "score": 33,
+  "commit_count": 32,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "c95c3f3fc9",
+      "message": "fix(acl): handle unresolvable user password Secrets per user (#870)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/870",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c95c3f3fc9edf7c919e5a0b54c002a3d99d0a07a"
+    },
     {
       "sha": "d208a41243",
       "message": "fix(cluster): wait for replica sync before rolling next replica or primary (#854)",

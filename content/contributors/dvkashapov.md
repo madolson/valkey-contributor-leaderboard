@@ -2,9 +2,9 @@
   "title": "dvkashapov",
   "login": "dvkashapov",
   "avatar_url": "https://avatars.githubusercontent.com/u/81564730?v=4",
-  "score": 145,
+  "score": 146,
   "commit_count": 27,
-  "review_count": 118,
+  "review_count": 119,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -232,6 +232,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "28ef3f38ba",
+      "message": "Fix line breaks handling in errors",
+      "date": "2026-12-18",
+      "repo": "valkey-luau",
+      "pr_url": "https://github.com/valkey-io/valkey-luau/pull/52",
+      "commit_url": "https://github.com/valkey-io/valkey-luau/commit/28ef3f38baea0df6bdc7ffbce821d6511d6b2baf"
+    },
     {
       "sha": "7612e1c7f0",
       "message": "Use relaxed stores for two atomics written on every command (#5816)",

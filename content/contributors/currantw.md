@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 468,
+  "score": 470,
   "commit_count": 257,
-  "review_count": 211,
+  "review_count": 213,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2073,6 +2073,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "08b96d43f4",
+      "message": "build(deps): bump rstest from 0.27.0 to 0.28.0 in /ffi (#7476)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7476",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/08b96d43f42f5340348ed8df2ebd70b4a50e278c"
+    },
+    {
+      "sha": "ced6ea2e3c",
+      "message": "build(deps): bump gungraun from 0.19.4 to 0.20.1 in /glide-core (#7478)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7478",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ced6ea2e3cfb073571bd422817bf2ecc8df8fa71"
+    },
+    {
+      "sha": "79187c6810",
+      "message": "Add C# and PHP resilience configuration examples (#440)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/440",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/79187c68105e42e8235f7175c59fe036a6fef8bf"
+    },
+    {
+      "sha": "b041807d4c",
+      "message": "Remove status rows from client comparison tables (#437)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/437",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/b041807d4cc4d531f566d72b7764ef543caad73a"
+    },
     {
       "sha": "636f170782",
       "message": "ci(ffi): run Miri tests in parallel with native tests (#8160)",

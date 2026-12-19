@@ -2,13 +2,21 @@
   "title": "gunreddyg-debug",
   "login": "gunreddyg-debug",
   "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
-  "score": 6,
-  "commit_count": 6,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "eb7b0bc820",
+      "message": "feat(valkeycompat): add Valkey 9.2 command APIs, ErrNoScript and XReadArgs.ID (#248)",
+      "date": "2026-12-18",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/248",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/eb7b0bc8202c31872fe3923fc4c3e9391cc02e9b"
+    },
     {
       "sha": "8efcc58db9",
       "message": "feat(cluster): learn slot owners from MOVED replies (#209)",

@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 177,
+  "score": 178,
   "commit_count": 58,
-  "review_count": 119,
+  "review_count": 120,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -478,6 +478,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "35efcb4882",
+      "message": "Make aof-multi-part tests compatible with Tcl 8.5 (#5926)",
+      "date": "2026-12-18",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5926",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/35efcb488253b368ceaf429950f23895ad3f8a37"
+    },
     {
       "sha": "4e62a7a4dd",
       "message": "Restore the replication offset from the AOF after a restart (#5425)",

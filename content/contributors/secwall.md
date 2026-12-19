@@ -2,8 +2,8 @@
   "title": "secwall",
   "login": "secwall",
   "avatar_url": "https://avatars.githubusercontent.com/u/1869308?v=4",
-  "score": 52,
-  "commit_count": 49,
+  "score": 53,
+  "commit_count": 50,
   "review_count": 3,
   "repos": [
     "valkey",
@@ -12,6 +12,14 @@
     "valkey-luau"
   ],
   "commit_list": [
+    {
+      "sha": "28ef3f38ba",
+      "message": "Fix line breaks handling in errors",
+      "date": "2026-12-18",
+      "repo": "valkey-luau",
+      "pr_url": "https://github.com/valkey-io/valkey-luau/pull/52",
+      "commit_url": "https://github.com/valkey-io/valkey-luau/commit/28ef3f38baea0df6bdc7ffbce821d6511d6b2baf"
+    },
     {
       "sha": "3f2b5f43c0",
       "message": "Skip new debug test from upstream (#41)",

@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 167,
-  "commit_count": 52,
-  "review_count": 115,
+  "score": 171,
+  "commit_count": 54,
+  "review_count": 117,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "3d1ab91e2a",
+      "message": "ci(ort): use the verified ORT release instead of building from source (#8191)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8191",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3d1ab91e2ad51fe2385e4303d35b72b046d99fa5"
+    },
+    {
+      "sha": "46d52df4d0",
+      "message": "ci(ort): use a shallow target checkout for pull requests (#8190)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8190",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/46d52df4d079f49e2ac09f853d1000fda92a6bd5"
+    },
     {
       "sha": "903a20e91f",
       "message": "ci: Enforce clean git worktrees across workflows (#7025)",
@@ -431,6 +447,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2636116e81",
+      "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7852",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2636116e814955311c4cda30839488433f0514a0"
+    },
+    {
+      "sha": "b9ba262d03",
+      "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8155",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b9ba262d03ff3058a5addb7e112b590dcb210ac1"
+    },
     {
       "sha": "e0180febab",
       "message": "feat(core): typed FalkorDB graph queries with plain values (#8151)",

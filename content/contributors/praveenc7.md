@@ -2,14 +2,22 @@
   "title": "praveenc7",
   "login": "praveenc7",
   "avatar_url": "https://avatars.githubusercontent.com/u/180790988?v=4",
-  "score": 20,
-  "commit_count": 20,
+  "score": 21,
+  "commit_count": 21,
   "review_count": 0,
   "repos": [
     "valkey-helm",
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "824ee4c460",
+      "message": "fix: stop a finished pod from holding the system-password cutover (#821)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/821",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/824ee4c4607b645831f71e46bc5b177e97559151"
+    },
     {
       "sha": "32903b150f",
       "message": "fix: fill the httpGet, grpc and serviceAccount defaults the API server stores (#825)",

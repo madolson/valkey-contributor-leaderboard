@@ -2,14 +2,22 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 8,
-  "commit_count": 8,
+  "score": 9,
+  "commit_count": 9,
   "review_count": 0,
   "repos": [
     "valkey-glide",
     "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "d3bff25861",
+      "message": "ci(docs): detect MDX formatting drift (#412)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/412",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/d3bff25861531c3feeed2e80e5deb4074b81ad04"
+    },
     {
       "sha": "d7522c45f1",
       "message": "docs(node): correct ioredis migration examples (#425)",

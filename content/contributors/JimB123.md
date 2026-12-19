@@ -2,8 +2,8 @@
   "title": "JimB123",
   "login": "JimB123",
   "avatar_url": "https://avatars.githubusercontent.com/u/7267136?v=4",
-  "score": 130,
-  "commit_count": 34,
+  "score": 131,
+  "commit_count": 35,
   "review_count": 96,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-doc"
   ],
   "commit_list": [
+    {
+      "sha": "6a3f40e843",
+      "message": "rollback #5338, throttling using backlog size (#6038)",
+      "date": "2026-12-18",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6038",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6a3f40e843f4374a7d165c2a8dd1fb75590f04d1"
+    },
     {
       "sha": "cad0a86226",
       "message": "Merge pull request #135 from valkey-io/valkey-bundle-update",

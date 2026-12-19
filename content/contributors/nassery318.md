@@ -2,9 +2,9 @@
   "title": "nassery318",
   "login": "nassery318",
   "avatar_url": "https://avatars.githubusercontent.com/u/86083902?v=4",
-  "score": 181,
+  "score": 182,
   "commit_count": 130,
-  "review_count": 51,
+  "review_count": 52,
   "repos": [
     "valkey-admin"
   ],
@@ -1051,6 +1051,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9e26f49de9",
+      "message": "Refactor to one metrics collector per cluster, with collector accounts and an access check for each user (#649)",
+      "date": "2026-12-18",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/649",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/9e26f49de9ba890c759a48221f5bcb77901e0130"
+    },
     {
       "sha": "43fb184f7f",
       "message": "Authenticate collector requests and fix key decoding in hot keys, command logs and big keys (#640)",

@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 11,
-  "commit_count": 11,
+  "score": 12,
+  "commit_count": 12,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "b6e6c8c5a0",
+      "message": "fix(core): preserve connection state across failed batches (#7731)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7731",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b6e6c8c5a0ae2c75bc5fd2c26fd4a9253af154b2"
+    },
     {
       "sha": "6828a99441",
       "message": "fix(core): mark HTTL, HPTTL, HEXPIRETIME, HPEXPIRETIME as readonly (#7717)",

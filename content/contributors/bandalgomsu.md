@@ -2,8 +2,8 @@
   "title": "bandalgomsu",
   "login": "bandalgomsu",
   "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-  "score": 42,
-  "commit_count": 42,
+  "score": 43,
+  "commit_count": 43,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "3bc95d30eb",
+      "message": "Use a larger cron migration batch under memory pressure (#1826)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1826",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/3bc95d30ebe808d2d0d48f2feeb3dec10f54a3c5"
+    },
     {
       "sha": "d83472278d",
       "message": "Fix flaky eviction test under random eviction policies (#1466)",

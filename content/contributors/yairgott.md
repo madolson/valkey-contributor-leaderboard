@@ -2,9 +2,9 @@
   "title": "yairgott",
   "login": "yairgott",
   "avatar_url": "https://avatars.githubusercontent.com/u/19560967?v=4",
-  "score": 142,
+  "score": 143,
   "commit_count": 43,
-  "review_count": 99,
+  "review_count": 100,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -359,6 +359,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3bc95d30eb",
+      "message": "Use a larger cron migration batch under memory pressure (#1826)",
+      "date": "2026-12-18",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1826",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/3bc95d30ebe808d2d0d48f2feeb3dec10f54a3c5"
+    },
     {
       "sha": "49a4a70048",
       "message": "Round calloc's total, not each element, to 16 bytes (#1818)",

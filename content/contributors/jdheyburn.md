@@ -2,9 +2,9 @@
   "title": "jdheyburn",
   "login": "jdheyburn",
   "avatar_url": "https://avatars.githubusercontent.com/u/34041368?v=4",
-  "score": 302,
-  "commit_count": 110,
-  "review_count": 192,
+  "score": 305,
+  "commit_count": 111,
+  "review_count": 194,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "529639e7e1",
+      "message": "ci: run CI and publish images for release branches (#872)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/872",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/529639e7e1328e466cc57741af3e54df7f33556b"
+    },
     {
       "sha": "c1f326f2c8",
       "message": "feat(valkey-resources): add global.imagePullSecrets and image pull policies (#333)",
@@ -895,6 +903,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "c95c3f3fc9",
+      "message": "fix(acl): handle unresolvable user password Secrets per user (#870)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/870",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/c95c3f3fc9edf7c919e5a0b54c002a3d99d0a07a"
+    },
+    {
+      "sha": "824ee4c460",
+      "message": "fix: stop a finished pod from holding the system-password cutover (#821)",
+      "date": "2026-12-18",
+      "repo": "valkey-operator",
+      "pr_url": "https://github.com/valkey-io/valkey-operator/pull/821",
+      "commit_url": "https://github.com/valkey-io/valkey-operator/commit/824ee4c4607b645831f71e46bc5b177e97559151"
+    },
     {
       "sha": "e58ff645bf",
       "message": "feat(valkey-operator): make ClusterRole aggregation optional (#376)",

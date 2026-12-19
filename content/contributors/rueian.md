@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 100,
+  "score": 102,
   "commit_count": 9,
-  "review_count": 91,
+  "review_count": 93,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e697bb3e2a",
+      "message": "fix: don't recycle dedicated DoMulti commands before a retry (#265)",
+      "date": "2026-12-18",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/265",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/e697bb3e2aacb6f1bd90ce988ebf250a60988ae9"
+    },
+    {
+      "sha": "eb7b0bc820",
+      "message": "feat(valkeycompat): add Valkey 9.2 command APIs, ErrNoScript and XReadArgs.ID (#248)",
+      "date": "2026-12-18",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/248",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/eb7b0bc8202c31872fe3923fc4c3e9391cc02e9b"
+    },
     {
       "sha": "4cb42c3b36",
       "message": "fix(mux): close a wire that was dialed while the mux was closing (#249)",

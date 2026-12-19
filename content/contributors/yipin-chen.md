@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1025,
+  "score": 1030,
   "commit_count": 45,
-  "review_count": 980,
+  "review_count": 985,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9495ff9a84",
+      "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8285",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9495ff9a84c1a9944c385672f94d54f0c1d7efa5"
+    },
+    {
+      "sha": "5824321705",
+      "message": "fix(core): fail client creation at once when the server rejects CLIENT TRACKING (#8142)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8142",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/58243217058df190a681480df8abae5e6d3e39f9"
+    },
+    {
+      "sha": "79187c6810",
+      "message": "Add C# and PHP resilience configuration examples (#440)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/440",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/79187c68105e42e8235f7175c59fe036a6fef8bf"
+    },
+    {
+      "sha": "b041807d4c",
+      "message": "Remove status rows from client comparison tables (#437)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/437",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/b041807d4cc4d531f566d72b7764ef543caad73a"
+    },
+    {
+      "sha": "81aaf1f53e",
+      "message": "fix(batch): don't add an uninitialised value to exec() results (#583)",
+      "date": "2026-12-18",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/583",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/81aaf1f53ebc227a0b3a76631d962ccb9f5ad2f0"
+    },
     {
       "sha": "3c38248f71",
       "message": "fix(python): include the README in the valkey-glide package metadata (#8295)",
