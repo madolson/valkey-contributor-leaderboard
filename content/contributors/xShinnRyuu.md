@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 662,
+  "score": 663,
   "commit_count": 226,
-  "review_count": 436,
+  "review_count": 437,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -1832,6 +1832,14 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7852",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2636116e814955311c4cda30839488433f0514a0"
+    },
+    {
+      "sha": "3eb15bfb51",
+      "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7958",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3eb15bfb51e8089e6526c94b2c268728bf723f33"
     },
     {
       "sha": "9495ff9a84",

@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 403,
+  "score": 404,
   "commit_count": 115,
-  "review_count": 288,
+  "review_count": 289,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "133c754740",
+      "message": "Share HNSW tombstones across indexes on RDB load (#1706)",
+      "date": "2026-12-19",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1706",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/133c7547405c843a3548151a2bfe824377493b56"
+    },
     {
       "sha": "566bcd48c2",
       "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",

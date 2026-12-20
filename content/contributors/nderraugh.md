@@ -2,8 +2,8 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 171,
-  "commit_count": 54,
+  "score": 172,
+  "commit_count": 55,
   "review_count": 117,
   "repos": [
     "valkey-glide",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "3eb15bfb51",
+      "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7958",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3eb15bfb51e8089e6526c94b2c268728bf723f33"
+    },
     {
       "sha": "3d1ab91e2a",
       "message": "ci(ort): use the verified ORT release instead of building from source (#8191)",

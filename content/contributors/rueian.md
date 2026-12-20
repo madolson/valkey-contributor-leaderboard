@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 102,
+  "score": 105,
   "commit_count": 9,
-  "review_count": 93,
+  "review_count": 96,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9a40bcf1e7",
+      "message": "fix: preserve transaction boundaries during ConnLifetime recovery (#251)",
+      "date": "2026-12-19",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/251",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/9a40bcf1e7f8f295ed3adb9bfd188d3f618b701a"
+    },
+    {
+      "sha": "05c0699f6b",
+      "message": "docs: add security scanning and benchmarking guides (#261)",
+      "date": "2026-12-19",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/261",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/05c0699f6b142aae6364187feada14fb6e649027"
+    },
+    {
+      "sha": "6bd229bfe3",
+      "message": "fix(om): do not write an empty hash field for versionless schemas (#258)",
+      "date": "2026-12-19",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/258",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/6bd229bfe30babbfd8cced45bfbf6c1ba95192d5"
+    },
     {
       "sha": "e697bb3e2a",
       "message": "fix: don't recycle dedicated DoMulti commands before a retry (#265)",

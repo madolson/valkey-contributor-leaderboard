@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 557,
+  "score": 558,
   "commit_count": 90,
-  "review_count": 467,
+  "review_count": 468,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3eb15bfb51",
+      "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",
+      "date": "2026-12-19",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7958",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3eb15bfb51e8089e6526c94b2c268728bf723f33"
+    },
     {
       "sha": "b9ba262d03",
       "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",

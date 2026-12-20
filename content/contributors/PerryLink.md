@@ -2,13 +2,21 @@
   "title": "PerryLink",
   "login": "PerryLink",
   "avatar_url": "https://avatars.githubusercontent.com/u/255665900?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "6bd229bfe3",
+      "message": "fix(om): do not write an empty hash field for versionless schemas (#258)",
+      "date": "2026-12-19",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/258",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/6bd229bfe30babbfd8cced45bfbf6c1ba95192d5"
+    },
     {
       "sha": "e697bb3e2a",
       "message": "fix: don't recycle dedicated DoMulti commands before a retry (#265)",

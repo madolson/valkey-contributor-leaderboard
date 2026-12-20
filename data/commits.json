@@ -237495,6 +237495,105 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey-search/pull/1826"
+    },
+    {
+      "sha": "3eb15bfb51e8089e6526c94b2c268728bf723f33",
+      "author_login": "nderraugh",
+      "author_id": 970382,
+      "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
+      "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",
+      "date": "2026-12-19T23:43:07Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "xShinnRyuu",
+          "date": "2026-12-18T22:34:44Z"
+        },
+        {
+          "login": "jamesx-improving",
+          "date": "2026-12-18T23:37:07Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7958"
+    },
+    {
+      "sha": "9a40bcf1e7f8f295ed3adb9bfd188d3f618b701a",
+      "author_login": "doitforme",
+      "author_id": 120587606,
+      "avatar_url": "https://avatars.githubusercontent.com/u/120587606?v=4",
+      "message": "fix: preserve transaction boundaries during ConnLifetime recovery (#251)",
+      "date": "2026-12-19T22:36:02Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-19T22:21:04Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/251"
+    },
+    {
+      "sha": "05c0699f6b142aae6364187feada14fb6e649027",
+      "author_login": "mnalawade-10",
+      "author_id": 345181567,
+      "avatar_url": "https://avatars.githubusercontent.com/u/345181567?v=4",
+      "message": "docs: add security scanning and benchmarking guides (#261)",
+      "date": "2026-12-19T22:12:48Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-19T22:12:35Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/261"
+    },
+    {
+      "sha": "6bd229bfe30babbfd8cced45bfbf6c1ba95192d5",
+      "author_login": "PerryLink",
+      "author_id": 255665900,
+      "avatar_url": "https://avatars.githubusercontent.com/u/255665900?v=4",
+      "message": "fix(om): do not write an empty hash field for versionless schemas (#258)",
+      "date": "2026-12-19T18:25:00Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2026-12-19T18:07:00Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/258"
+    },
+    {
+      "sha": "133c7547405c843a3548151a2bfe824377493b56",
+      "author_login": "bandalgomsu",
+      "author_id": 121839239,
+      "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
+      "message": "Share HNSW tombstones across indexes on RDB load (#1706)",
+      "date": "2026-12-19T23:45:47Z",
+      "repo": "valkey-search",
+      "reviewed": [
+        {
+          "login": "VoletiRam",
+          "date": "2026-12-12T00:50:19Z"
+        },
+        {
+          "login": "allenss-amazon",
+          "date": "2026-12-19T17:24:38Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1706"
+    },
+    {
+      "sha": "52c97ca08eda14f6d7977082dc80c55f9cb773ce",
+      "author_login": "adam-fowler",
+      "author_id": 9382567,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
+      "message": "Fix shutdown SubscriptionConnectionStateMachine doesn't set shutdown state (#428)",
+      "date": "2026-12-19T17:53:22Z",
+      "repo": "valkey-swift",
+      "reviewed": false,
+      "pr_url": ""
     }
   ]
 }

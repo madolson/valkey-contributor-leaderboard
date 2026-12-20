@@ -2,8 +2,8 @@
   "title": "bandalgomsu",
   "login": "bandalgomsu",
   "avatar_url": "https://avatars.githubusercontent.com/u/121839239?v=4",
-  "score": 43,
-  "commit_count": 43,
+  "score": 44,
+  "commit_count": 44,
   "review_count": 0,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "133c754740",
+      "message": "Share HNSW tombstones across indexes on RDB load (#1706)",
+      "date": "2026-12-19",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1706",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/133c7547405c843a3548151a2bfe824377493b56"
+    },
     {
       "sha": "3bc95d30eb",
       "message": "Use a larger cron migration batch under memory pressure (#1826)",

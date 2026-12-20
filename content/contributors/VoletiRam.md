@@ -2,9 +2,9 @@
   "title": "VoletiRam",
   "login": "VoletiRam",
   "avatar_url": "https://avatars.githubusercontent.com/u/90425341?v=4",
-  "score": 70,
+  "score": 71,
   "commit_count": 27,
-  "review_count": 43,
+  "review_count": 44,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -231,6 +231,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "133c754740",
+      "message": "Share HNSW tombstones across indexes on RDB load (#1706)",
+      "date": "2026-12-19",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1706",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/133c7547405c843a3548151a2bfe824377493b56"
+    },
     {
       "sha": "ff8dc488a2",
       "message": "Enable background shard reply in cluster mode fanout (#1661)",

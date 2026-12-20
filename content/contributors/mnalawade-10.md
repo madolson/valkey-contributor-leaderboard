@@ -2,13 +2,21 @@
   "title": "mnalawade-10",
   "login": "mnalawade-10",
   "avatar_url": "https://avatars.githubusercontent.com/u/345181567?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "05c0699f6b",
+      "message": "docs: add security scanning and benchmarking guides (#261)",
+      "date": "2026-12-19",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/261",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/05c0699f6b142aae6364187feada14fb6e649027"
+    },
     {
       "sha": "f925a2764c",
       "message": "docs: refresh the benchmark comparison with go-redis and GLIDE (#237)",
