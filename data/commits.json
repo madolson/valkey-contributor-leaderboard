@@ -237594,6 +237594,28 @@
       "repo": "valkey-swift",
       "reviewed": false,
       "pr_url": ""
+    },
+    {
+      "sha": "86bd0ff28fecd1b474f2c5fd0c8fe254941511d3",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "Bump github/codeql-action from 4.39.6 to 4.39.7",
+      "date": "2026-12-20T12:24:19Z",
+      "repo": "valkey-luau",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "db1db259bfb01ada8470c300494f54761b94bb42",
+      "author_login": "adam-fowler",
+      "author_id": 9382567,
+      "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
+      "message": "Fix crash when client subscribing after shutdown (#429)",
+      "date": "2026-12-20T12:51:53Z",
+      "repo": "valkey-swift",
+      "reviewed": false,
+      "pr_url": ""
     }
   ]
 }
