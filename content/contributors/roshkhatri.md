@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 513,
+  "score": 514,
   "commit_count": 188,
-  "review_count": 325,
+  "review_count": 326,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1527,6 +1527,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "bd47948f8f",
+      "message": "Update BusyBox in Alpine runtime images (#197)",
+      "date": "2026-12-21",
+      "repo": "valkey-container",
+      "pr_url": "https://github.com/valkey-io/valkey-container/pull/197",
+      "commit_url": "https://github.com/valkey-io/valkey-container/commit/bd47948f8fece91c8675f416493f570dab8a73da"
+    },
     {
       "sha": "17eb897f2c",
       "message": "License docs/ as CC-BY-SA-4.0 with REUSE.toml",

@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 370,
+  "score": 371,
   "commit_count": 98,
-  "review_count": 272,
+  "review_count": 273,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fabd20c02d",
+      "message": "Count every consumer group in the stream lazyfree effort (#5579)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5579",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fabd20c02d333031f161bc408d4586286d93a1f7"
+    },
     {
       "sha": "045a563194",
       "message": "hotkeys: correct the documented bound on a stale RENAME/MOVE/SWAPDB e\u2026 (#4812)",

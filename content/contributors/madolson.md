@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1230,
+  "score": 1235,
   "commit_count": 339,
-  "review_count": 891,
+  "review_count": 896,
   "repos": [
     ".github",
     "assets",
@@ -2738,6 +2738,46 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2f51335a6a",
+      "message": "Reset per-node slot info before generating slot ranges (#5268)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5268",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2f51335a6a695df3b57a2691eacfe87945e38941"
+    },
+    {
+      "sha": "2f51335a6a",
+      "message": "Reset per-node slot info before generating slot ranges (#5268)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5268",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2f51335a6a695df3b57a2691eacfe87945e38941"
+    },
+    {
+      "sha": "2f51335a6a",
+      "message": "Reset per-node slot info before generating slot ranges (#5268)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5268",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2f51335a6a695df3b57a2691eacfe87945e38941"
+    },
+    {
+      "sha": "6def7acd03",
+      "message": "Keep key and pattern lengths in size_t for hashing and glob matching (#5267)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5267",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6def7acd03c0fee825a4e331d8824f41b6dbd290"
+    },
+    {
+      "sha": "6def7acd03",
+      "message": "Keep key and pattern lengths in size_t for hashing and glob matching (#5267)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5267",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6def7acd03c0fee825a4e331d8824f41b6dbd290"
+    },
     {
       "sha": "b1e57106c6",
       "message": "Compare command names by their full length in the command tables (#6027)",

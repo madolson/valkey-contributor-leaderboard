@@ -2,8 +2,8 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 373,
-  "commit_count": 150,
+  "score": 376,
+  "commit_count": 153,
   "review_count": 223,
   "repos": [
     "libvalkey",
@@ -13,6 +13,30 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "ebe8a30f02",
+      "message": "Apply connect_timeout to TLS handshake (#299)",
+      "date": "2026-12-21",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/299",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/ebe8a30f02e8a6250e58a3e41daaa370a1dde0b2"
+    },
+    {
+      "sha": "45a4cffd93",
+      "message": "Avoid \"(null)\" in SSL_connect error message",
+      "date": "2026-12-21",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/375",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/45a4cffd93af4f6043dcb89d62db9013c2818895"
+    },
+    {
+      "sha": "0effd65eab",
+      "message": "ci: remove release-drafter",
+      "date": "2026-12-21",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/379",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/0effd65eab4b15a86854acdcae39521156bfee7b"
+    },
     {
       "sha": "19d5d45e3f",
       "message": "Add REUSE 3.3 compliance for machine-readable licensing and SBOM generation (#320)",

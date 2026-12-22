@@ -2,9 +2,9 @@
   "title": "pizhenwei",
   "login": "pizhenwei",
   "avatar_url": "https://avatars.githubusercontent.com/u/5586500?v=4",
-  "score": 47,
+  "score": 48,
   "commit_count": 33,
-  "review_count": 14,
+  "review_count": 15,
   "repos": [
     "libvalkey",
     "valkey",
@@ -277,6 +277,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7eba2388e2",
+      "message": "RDMA: post small requests inline (#362)",
+      "date": "2026-12-21",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/362",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/7eba2388e27d19c91902470c49b43cea2550075c"
+    },
     {
       "sha": "ba2ecac1b3",
       "message": "fix: Harden RDMA recv against peer-supplied length (#352)",

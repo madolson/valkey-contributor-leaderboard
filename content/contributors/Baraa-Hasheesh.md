@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 139,
+  "score": 140,
   "commit_count": 56,
-  "review_count": 83,
+  "review_count": 84,
   "repos": [
     "valkey",
     "valkey-container",
@@ -461,6 +461,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fabd20c02d",
+      "message": "Count every consumer group in the stream lazyfree effort (#5579)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5579",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fabd20c02d333031f161bc408d4586286d93a1f7"
+    },
     {
       "sha": "def22ead2a",
       "message": "Load RDB sets without O(N^2) listpack duplicate checks (#5698)",

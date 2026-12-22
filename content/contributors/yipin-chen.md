@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1030,
+  "score": 1036,
   "commit_count": 45,
-  "review_count": 985,
+  "review_count": 991,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,54 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4d4a54d379",
+      "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8140",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4d4a54d37982bd3e5ed7af8ffea9797d043e9b7b"
+    },
+    {
+      "sha": "d30ae10dce",
+      "message": "fix(command): deprecate unknown set() options (#505)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/505",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d30ae10dce50c669c1e72b1d0818788256c4aa5a"
+    },
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "f3aba3fa04",
+      "message": "ci: add polyglot trigger (#490)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/490",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3aba3fa0410fa84fbb5e697dad3366928f7f263"
+    },
+    {
+      "sha": "620808c49a",
+      "message": "ci: start resp-bench performance and stability runs for a release (#491)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/491",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/620808c49a14e61e0f01e24ba514cc4c16853e1f"
+    },
+    {
+      "sha": "620808c49a",
+      "message": "ci: start resp-bench performance and stability runs for a release (#491)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/491",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/620808c49a14e61e0f01e24ba514cc4c16853e1f"
+    },
     {
       "sha": "9495ff9a84",
       "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",

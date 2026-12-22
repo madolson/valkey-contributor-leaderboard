@@ -2,9 +2,9 @@
   "title": "nilanshu-sharma",
   "login": "nilanshu-sharma",
   "avatar_url": "https://avatars.githubusercontent.com/u/220134298?v=4",
-  "score": 133,
+  "score": 134,
   "commit_count": 15,
-  "review_count": 118,
+  "review_count": 119,
   "repos": [
     "valkey",
     "valkey-swift"
@@ -132,6 +132,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f9f135efa5",
+      "message": "Sentinel and Cluster documentation (#426)",
+      "date": "2026-12-21",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/426",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/f9f135efa52ef11ffb0d5374d06dab587c70e5aa"
+    },
     {
       "sha": "299763d52c",
       "message": "Sentinel timers (#422)",

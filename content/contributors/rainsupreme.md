@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 246,
-  "commit_count": 53,
-  "review_count": 193,
+  "score": 249,
+  "commit_count": 55,
+  "review_count": 194,
   "repos": [
     "valkey",
     "valkey-container",
@@ -14,6 +14,22 @@
     "valkey-skills"
   ],
   "commit_list": [
+    {
+      "sha": "2f51335a6a",
+      "message": "Reset per-node slot info before generating slot ranges (#5268)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5268",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2f51335a6a695df3b57a2691eacfe87945e38941"
+    },
+    {
+      "sha": "6def7acd03",
+      "message": "Keep key and pattern lengths in size_t for hashing and glob matching (#5267)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5267",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6def7acd03c0fee825a4e331d8824f41b6dbd290"
+    },
     {
       "sha": "6abc88aad8",
       "message": "Add a flaky-test checklist to tests/README.md (#4895)",
@@ -440,6 +456,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9bf65d1a6a",
+      "message": "Prefetch entries in hashtable scan (SCAN, HSCAN, SSCAN, ZSCAN) (#4776)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4776",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9bf65d1a6a14bcbf0ff0c40514725f1f49a0700e"
+    },
     {
       "sha": "f21336a1d6",
       "message": "Sanitize CR/LF in shebang and FUNCTION LOAD/RESTORE errors (#4122)",

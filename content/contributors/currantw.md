@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 470,
+  "score": 471,
   "commit_count": 257,
-  "review_count": 213,
+  "review_count": 214,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -2073,6 +2073,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "807cfdd4b3",
+      "message": "build(deps): bump rstest from 0.27.0 to 0.29.1 in /glide-core (#7477)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7477",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/807cfdd4b3c92e5d0c39522565c86a9bf9e97bf0"
+    },
+    {
+      "sha": "07cc0b8569",
+      "message": "build(deps): bump the OpenTelemetry crates to 0.33.1 (#8373)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8373",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/07cc0b85691ee31a5a167ca38414b97a6853cfe6"
+    },
+    {
+      "sha": "14e358a76d",
+      "message": "Bump Microsoft.NET.Test.Sdk and 2 others (#752)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/14e358a76dfd6a921707220776d992d76c7c97db"
+    },
+    {
+      "sha": "b0d59d7dd6",
+      "message": "build(deps): bump the patch-updates group with 2 updates (#749)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/749",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b0d59d7dd6d040d0439802e8d39f1a06c8caf61c"
+    },
+    {
+      "sha": "75b15a73bd",
+      "message": "build(deps): bump valkey-glide from `18423e4` to `16a6c4b` (#754)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/754",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/75b15a73bdaa12d010a4d7506f2f97f9df043611"
+    },
+    {
+      "sha": "4f127cddac",
+      "message": "build(deps): bump tokio from 1.54.1 to 1.54.2 in /rust in the patch-updates group (#753)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/753",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/4f127cddace848c20aae95386856094d4b112a6f"
+    },
+    {
+      "sha": "7de01cc502",
+      "message": "Bump the patch-updates group with 2 updates (#751)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/751",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7de01cc50257332270d98993492fb128f50c9602"
+    },
+    {
+      "sha": "651a24a9be",
+      "message": "build(deps): bump taiki-e/install-action from 2.90.16 to 2.91.1 in the minor-updates group (#750)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/750",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/651a24a9be721b5872a1dbd0fa7c25f6195d8698"
+    },
     {
       "sha": "08b96d43f4",
       "message": "build(deps): bump rstest from 0.27.0 to 0.28.0 in /ffi (#7476)",

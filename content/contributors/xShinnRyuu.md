@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 663,
-  "commit_count": 226,
-  "review_count": 437,
+  "score": 669,
+  "commit_count": 227,
+  "review_count": 442,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "07cc0b8569",
+      "message": "build(deps): bump the OpenTelemetry crates to 0.33.1 (#8373)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8373",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/07cc0b85691ee31a5a167ca38414b97a6853cfe6"
+    },
     {
       "sha": "b9ba262d03",
       "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
@@ -1825,6 +1833,102 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4d4a54d379",
+      "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8140",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4d4a54d37982bd3e5ed7af8ffea9797d043e9b7b"
+    },
+    {
+      "sha": "807cfdd4b3",
+      "message": "build(deps): bump rstest from 0.27.0 to 0.29.1 in /glide-core (#7477)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7477",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/807cfdd4b3c92e5d0c39522565c86a9bf9e97bf0"
+    },
+    {
+      "sha": "14e358a76d",
+      "message": "Bump Microsoft.NET.Test.Sdk and 2 others (#752)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/752",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/14e358a76dfd6a921707220776d992d76c7c97db"
+    },
+    {
+      "sha": "b0d59d7dd6",
+      "message": "build(deps): bump the patch-updates group with 2 updates (#749)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/749",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b0d59d7dd6d040d0439802e8d39f1a06c8caf61c"
+    },
+    {
+      "sha": "75b15a73bd",
+      "message": "build(deps): bump valkey-glide from `18423e4` to `16a6c4b` (#754)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/754",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/75b15a73bdaa12d010a4d7506f2f97f9df043611"
+    },
+    {
+      "sha": "4f127cddac",
+      "message": "build(deps): bump tokio from 1.54.1 to 1.54.2 in /rust in the patch-updates group (#753)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/753",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/4f127cddace848c20aae95386856094d4b112a6f"
+    },
+    {
+      "sha": "7de01cc502",
+      "message": "Bump the patch-updates group with 2 updates (#751)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/751",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/7de01cc50257332270d98993492fb128f50c9602"
+    },
+    {
+      "sha": "651a24a9be",
+      "message": "build(deps): bump taiki-e/install-action from 2.90.16 to 2.91.1 in the minor-updates group (#750)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/750",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/651a24a9be721b5872a1dbd0fa7c25f6195d8698"
+    },
+    {
+      "sha": "33237a860a",
+      "message": "docs(java): document the client-side cache fastPath option (#436)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/436",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/33237a860a2027d2531b26414e758b8455154779"
+    },
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "f3aba3fa04",
+      "message": "ci: add polyglot trigger (#490)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/490",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3aba3fa0410fa84fbb5e697dad3366928f7f263"
+    },
     {
       "sha": "2636116e81",
       "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",

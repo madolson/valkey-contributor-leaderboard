@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 558,
+  "score": 562,
   "commit_count": 90,
-  "review_count": 468,
+  "review_count": 472,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "07cc0b8569",
+      "message": "build(deps): bump the OpenTelemetry crates to 0.33.1 (#8373)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8373",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/07cc0b85691ee31a5a167ca38414b97a6853cfe6"
+    },
+    {
+      "sha": "33237a860a",
+      "message": "docs(java): document the client-side cache fastPath option (#436)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/436",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/33237a860a2027d2531b26414e758b8455154779"
+    },
+    {
+      "sha": "34e97b5df7",
+      "message": "fix: record errors for getLastError() and queue array del()/unlink() (#561)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/561",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/34e97b5df74a8db8bc9b30632237eb432f434e0e"
+    },
+    {
+      "sha": "620808c49a",
+      "message": "ci: start resp-bench performance and stability runs for a release (#491)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/491",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/620808c49a14e61e0f01e24ba514cc4c16853e1f"
+    },
     {
       "sha": "3eb15bfb51",
       "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",

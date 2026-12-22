@@ -2,9 +2,9 @@
   "title": "jeremyprime",
   "login": "jeremyprime",
   "avatar_url": "https://avatars.githubusercontent.com/u/94406158?v=4",
-  "score": 403,
+  "score": 404,
   "commit_count": 118,
-  "review_count": 285,
+  "review_count": 286,
   "repos": [
     "spring-data-valkey",
     "valkey-glide",
@@ -960,6 +960,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4d4a54d379",
+      "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8140",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4d4a54d37982bd3e5ed7af8ffea9797d043e9b7b"
+    },
     {
       "sha": "d10ebc24d4",
       "message": "test(ffi): import TcpListener in the device region test (#8156)",

@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 124,
-  "commit_count": 27,
-  "review_count": 97,
+  "score": 130,
+  "commit_count": 29,
+  "review_count": 101,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "4d4a54d379",
+      "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8140",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4d4a54d37982bd3e5ed7af8ffea9797d043e9b7b"
+    },
+    {
+      "sha": "d30ae10dce",
+      "message": "fix(command): deprecate unknown set() options (#505)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/505",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d30ae10dce50c669c1e72b1d0818788256c4aa5a"
+    },
     {
       "sha": "81aaf1f53e",
       "message": "fix(batch): don't add an uninitialised value to exec() results (#583)",
@@ -231,6 +247,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6b455de970",
+      "message": "build(deps): bump the minor-updates group across 8 directories with 8 updates (#8363)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8363",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6b455de970495fe0f6ddeb97071962f69b67f070"
+    },
+    {
+      "sha": "34e97b5df7",
+      "message": "fix: record errors for getLastError() and queue array del()/unlink() (#561)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/561",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/34e97b5df74a8db8bc9b30632237eb432f434e0e"
+    },
+    {
+      "sha": "e09952b2b7",
+      "message": "ci(deps): Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#588)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/588",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e09952b2b7f6f168a8b8d66b0f538f45f379d6f0"
+    },
+    {
+      "sha": "e3bd71e5bb",
+      "message": "ci(deps): Bump Swatinem/rust-cache from eedcf2fb1c22f010a0eb66b92f378c110977f266 to df37377b3192c40600c03a34012e0a8131f55926 (#589)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/589",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e3bd71e5bb888865256de7a1880738134e15909c"
+    },
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "f3aba3fa04",
+      "message": "ci: add polyglot trigger (#490)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/490",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3aba3fa0410fa84fbb5e697dad3366928f7f263"
+    },
     {
       "sha": "5824321705",
       "message": "fix(core): fail client creation at once when the server rejects CLIENT TRACKING (#8142)",

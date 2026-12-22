@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 66,
-  "commit_count": 66,
+  "score": 67,
+  "commit_count": 67,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "34e97b5df7",
+      "message": "fix: record errors for getLastError() and queue array del()/unlink() (#561)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/561",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/34e97b5df74a8db8bc9b30632237eb432f434e0e"
+    },
     {
       "sha": "5824321705",
       "message": "fix(core): fail client creation at once when the server rejects CLIENT TRACKING (#8142)",

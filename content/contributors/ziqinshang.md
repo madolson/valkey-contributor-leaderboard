@@ -21,6 +21,14 @@
   ],
   "review_list": [
     {
+      "sha": "6b455de970",
+      "message": "build(deps): bump the minor-updates group across 8 directories with 8 updates (#8363)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8363",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6b455de970495fe0f6ddeb97071962f69b67f070"
+    },
+    {
       "sha": "b9ba262d03",
       "message": "feat(core): honor GLIDE_TOKIO_WORKER_THREADS in every GLIDE runtime (#8155)",
       "date": "2026-12-18",

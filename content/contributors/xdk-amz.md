@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 65,
+  "score": 66,
   "commit_count": 10,
-  "review_count": 55,
+  "review_count": 56,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2f51335a6a",
+      "message": "Reset per-node slot info before generating slot ranges (#5268)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5268",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/2f51335a6a695df3b57a2691eacfe87945e38941"
+    },
     {
       "sha": "577523092d",
       "message": "Configure jemalloc in the CMake build folder and not in the source tree (#5839)",

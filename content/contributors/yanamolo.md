@@ -2,8 +2,8 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 22,
-  "commit_count": 21,
+  "score": 23,
+  "commit_count": 22,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "fabd20c02d",
+      "message": "Count every consumer group in the stream lazyfree effort (#5579)",
+      "date": "2026-12-21",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5579",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fabd20c02d333031f161bc408d4586286d93a1f7"
+    },
     {
       "sha": "3b0c0b3487",
       "message": " Stale PRs job: pick which inactive pull requests are due for review (#174)",

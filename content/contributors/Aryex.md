@@ -2,8 +2,8 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 473,
-  "commit_count": 184,
+  "score": 476,
+  "commit_count": 187,
   "review_count": 289,
   "repos": [
     "spring-data-valkey",
@@ -16,6 +16,30 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "17607618b8",
+      "message": "ci: add AppSec security review trigger (#509)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/17607618b85d3d035a31bb1d6c5a31a1a9f73307"
+    },
+    {
+      "sha": "f3aba3fa04",
+      "message": "ci: add polyglot trigger (#490)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/490",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/f3aba3fa0410fa84fbb5e697dad3366928f7f263"
+    },
+    {
+      "sha": "620808c49a",
+      "message": "ci: start resp-bench performance and stability runs for a release (#491)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/491",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/620808c49a14e61e0f01e24ba514cc4c16853e1f"
+    },
     {
       "sha": "2636116e81",
       "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",
@@ -1490,6 +1514,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d79d352777",
+      "message": "chore(deps): Bump valkey-glide from `f342b57` to `ce26538` (#512)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/512",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/d79d3527776c7051231504eee34ff7e05f59753d"
+    },
+    {
+      "sha": "1c52e0b3c2",
+      "message": "chore(deps): Bump ruby/setup-ruby from 1.348.0 to 1.349.0 in the minor-updates group (#511)",
+      "date": "2026-12-21",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/511",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1c52e0b3c2a7ac5aa21ee46048b2b6665023ce16"
+    },
     {
       "sha": "b4c4664025",
       "message": "feat(core, node): add connectInBackground for non-blocking client creation with fail-fast commands (#8175)",
