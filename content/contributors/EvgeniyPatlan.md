@@ -2,8 +2,8 @@
   "title": "EvgeniyPatlan",
   "login": "EvgeniyPatlan",
   "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
-  "score": 19,
-  "commit_count": 14,
+  "score": 20,
+  "commit_count": 15,
   "review_count": 5,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "fc3448ab4c",
+      "message": "Don't report tarball builds as dirty when git is installed (#5735)",
+      "date": "2026-12-22",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5735",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/fc3448ab4c28eb1fe9cf4b7e17e04c08e5a188bb"
+    },
     {
       "sha": "e954c66d13",
       "message": "feat: list the Linux packages on the website release page (#85)",

@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 562,
+  "score": 580,
   "commit_count": 90,
-  "review_count": 472,
+  "review_count": 490,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,150 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6501a8433d",
+      "message": "feat(java): add an opt-in fastPath for client-side cache GET hits (#8116)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8116",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6501a8433d142ebac65c6b784a70b42b44a42457"
+    },
+    {
+      "sha": "6501a8433d",
+      "message": "feat(java): add an opt-in fastPath for client-side cache GET hits (#8116)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8116",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6501a8433d142ebac65c6b784a70b42b44a42457"
+    },
+    {
+      "sha": "9a1fb51f20",
+      "message": "perf(core): check a reply for an error before rebuilding it (#8154)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8154",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a1fb51f20fe9606efca79f0558162b0b52a1d7d"
+    },
+    {
+      "sha": "f373943a1f",
+      "message": "ci(python): build the macOS x86_64 wheels on Apple Silicon and test them on Intel (#8323)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8323",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f373943a1f78470f5975f99203b2d7315e0bcf6f"
+    },
+    {
+      "sha": "d834560fae",
+      "message": "fix(core)!: a scope acquire on a closed client or pool reports Closing, not Disconnect (#7976)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7976",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d834560fae2a047c7d1d53081ece5700961ed6df"
+    },
+    {
+      "sha": "af1ab46a41",
+      "message": "fix(core): correct timeout watchdog phase in cluster mode and label retry waits (#7970)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7970",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/af1ab46a41a2bbfbe8c701b6b8b4c33dfa60bd4f"
+    },
+    {
+      "sha": "2e335f7024",
+      "message": "test(core): match the full rejected-MULTI message in graph query tests (#8386)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8386",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2e335f70245ca0d25a8a0c195324d696ce473c46"
+    },
+    {
+      "sha": "1f86a1a652",
+      "message": "ci(engine): check the binary cache before cloning Valkey (#8186)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8186",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f86a1a652f7a7d29290813fed5d8374e8827160"
+    },
+    {
+      "sha": "5ba59afdc8",
+      "message": "fix(core): don't record a queued re-AUTH as applied (#8329)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8329",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5ba59afdc8741a944482ef9bceefb414921ed5eb"
+    },
+    {
+      "sha": "79489ecd1c",
+      "message": "ci(java): install protoc once per Java CI job (#8184)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8184",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/79489ecd1ccead2d4ef3c0e0d1663e2a1c9cb853"
+    },
+    {
+      "sha": "750d8dba5a",
+      "message": "fix(core): fail only the request, not the connection, when a reply nests more than 100 levels (#8208)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8208",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/750d8dba5aaedf73af3feaf4963a3e87b1a9ca28"
+    },
+    {
+      "sha": "3fdb9976db",
+      "message": "build: bump semver to 7.8.6 in utils and dependabot-deps (#8393)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8393",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3fdb9976dbf51e70da2e7f1f8025f4a4b4f06d2a"
+    },
+    {
+      "sha": "ffca555b6e",
+      "message": "fix(script): return false from script() and scriptShow() when they fail (#570)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/570",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ffca555b6e0b1088dd2c738d323a4b2416e22726"
+    },
+    {
+      "sha": "a04a7f6e44",
+      "message": "fix(script): accept the PHPRedis function('load', 'REPLACE', $code) form (#566)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/566",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a04a7f6e4473cc108cf36ae513d7d8f131f51c98"
+    },
+    {
+      "sha": "0bdfca6ba3",
+      "message": "fix: close a client after the running method returns, not during it (#585)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/585",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0bdfca6ba3d8789187f05c73ec2cb3855d30450b"
+    },
+    {
+      "sha": "0c0202e530",
+      "message": "docs(ruby): add code quality rubric (#488)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/488",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/0c0202e5306cc4cb02cb4b72107726c9bf47fc2a"
+    },
+    {
+      "sha": "0c0202e530",
+      "message": "docs(ruby): add code quality rubric (#488)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/488",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/0c0202e5306cc4cb02cb4b72107726c9bf47fc2a"
+    },
+    {
+      "sha": "a5ce2d86fb",
+      "message": "feat(ruby): add PubSub reconciliation configuration (#330)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/330",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a5ce2d86fbe2e0c52d67ea28e2205697610df424"
+    },
     {
       "sha": "07cc0b8569",
       "message": "build(deps): bump the OpenTelemetry crates to 0.33.1 (#8373)",

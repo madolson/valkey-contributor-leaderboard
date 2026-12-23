@@ -2,13 +2,37 @@
   "title": "barakb",
   "login": "barakb",
   "avatar_url": "https://avatars.githubusercontent.com/u/1074551?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "2e335f7024",
+      "message": "test(core): match the full rejected-MULTI message in graph query tests (#8386)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8386",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2e335f70245ca0d25a8a0c195324d696ce473c46"
+    },
+    {
+      "sha": "5ba59afdc8",
+      "message": "fix(core): don't record a queued re-AUTH as applied (#8329)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8329",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5ba59afdc8741a944482ef9bceefb414921ed5eb"
+    },
+    {
+      "sha": "750d8dba5a",
+      "message": "fix(core): fail only the request, not the connection, when a reply nests more than 100 levels (#8208)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8208",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/750d8dba5aaedf73af3feaf4963a3e87b1a9ca28"
+    },
     {
       "sha": "e0180febab",
       "message": "feat(core): typed FalkorDB graph queries with plain values (#8151)",

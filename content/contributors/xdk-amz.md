@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 66,
+  "score": 67,
   "commit_count": 10,
-  "review_count": 56,
+  "review_count": 57,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "4f0910f679",
+      "message": "Catch what committers keep correcting before the bot opens a fix (#197)",
+      "date": "2026-12-22",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/197",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/4f0910f6798db7e34a261f64cc63952563a9139d"
+    },
     {
       "sha": "2f51335a6a",
       "message": "Reset per-node slot info before generating slot ranges (#5268)",

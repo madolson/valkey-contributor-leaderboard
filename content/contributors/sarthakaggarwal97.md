@@ -2,8 +2,8 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 518,
-  "commit_count": 157,
+  "score": 521,
+  "commit_count": 160,
   "review_count": 361,
   "repos": [
     "valkey",
@@ -19,6 +19,30 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "f19a699233",
+      "message": "Recognise the bot's own reply in a review thread (#199)",
+      "date": "2026-12-23",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/199",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/f19a6992339a06c1c377cba0d8942c7e852c47ef"
+    },
+    {
+      "sha": "d949172d23",
+      "message": "Fix three faults in how the bot answers a review (#198)",
+      "date": "2026-12-22",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/198",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/d949172d23386b1303d2bf1d261ab2025975b630"
+    },
+    {
+      "sha": "4f0910f679",
+      "message": "Catch what committers keep correcting before the bot opens a fix (#197)",
+      "date": "2026-12-22",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/197",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/4f0910f6798db7e34a261f64cc63952563a9139d"
+    },
     {
       "sha": "a2aea06518",
       "message": "Stop signing the DCO as the bot, and name the model instead (#190)",

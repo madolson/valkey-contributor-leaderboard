@@ -2,9 +2,9 @@
   "title": "yipin-chen",
   "login": "yipin-chen",
   "avatar_url": "https://avatars.githubusercontent.com/u/169104400?v=4",
-  "score": 1036,
+  "score": 1040,
   "commit_count": 45,
-  "review_count": 991,
+  "review_count": 995,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -377,6 +377,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9a1fb51f20",
+      "message": "perf(core): check a reply for an error before rebuilding it (#8154)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8154",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a1fb51f20fe9606efca79f0558162b0b52a1d7d"
+    },
+    {
+      "sha": "a2490c5708",
+      "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
+    {
+      "sha": "a5ce2d86fb",
+      "message": "feat(ruby): add PubSub reconciliation configuration (#330)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/330",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a5ce2d86fbe2e0c52d67ea28e2205697610df424"
+    },
+    {
+      "sha": "322c136c2c",
+      "message": "feat(ruby): add GLIDE core logging (#486)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/486",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/322c136c2c94357705e8655be93f1a53a73fcb16"
+    },
     {
       "sha": "4d4a54d379",
       "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",

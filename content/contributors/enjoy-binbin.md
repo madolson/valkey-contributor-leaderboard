@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1073,
+  "score": 1075,
   "commit_count": 411,
-  "review_count": 662,
+  "review_count": 664,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -3304,6 +3304,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "192dfe539f",
+      "message": "Fix keys buffer leak in trackingRememberKeys() for pubsub commands (#6113)",
+      "date": "2026-12-23",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6113",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/192dfe539f867d567a097deba44e94f8c5d55d70"
+    },
+    {
+      "sha": "0bf57d2b4d",
+      "message": "Prevent unintended failover in AOF slot migration restart tests (#6124)",
+      "date": "2026-12-22",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6124",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/0bf57d2b4dd405c9b40d4c2bafebcbe67f854391"
+    },
     {
       "sha": "6a3f40e843",
       "message": "rollback #5338, throttling using backlog size (#6038)",

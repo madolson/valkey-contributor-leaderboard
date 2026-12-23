@@ -2,8 +2,8 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 471,
-  "commit_count": 257,
+  "score": 472,
+  "commit_count": 258,
   "review_count": 214,
   "repos": [
     "valkey-doc",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "a2490c5708",
+      "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
     {
       "sha": "84575169d9",
       "message": "fix: round time spans up so positive values are never sent as 0 (#738)",

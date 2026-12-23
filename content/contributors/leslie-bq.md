@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 130,
-  "commit_count": 29,
-  "review_count": 101,
+  "score": 138,
+  "commit_count": 30,
+  "review_count": 108,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "0bdfca6ba3",
+      "message": "fix: close a client after the running method returns, not during it (#585)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/585",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0bdfca6ba3d8789187f05c73ec2cb3855d30450b"
+    },
     {
       "sha": "4d4a54d379",
       "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",
@@ -247,6 +255,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a2490c5708",
+      "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
+    {
+      "sha": "2e335f7024",
+      "message": "test(core): match the full rejected-MULTI message in graph query tests (#8386)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8386",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2e335f70245ca0d25a8a0c195324d696ce473c46"
+    },
+    {
+      "sha": "ffca555b6e",
+      "message": "fix(script): return false from script() and scriptShow() when they fail (#570)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/570",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ffca555b6e0b1088dd2c738d323a4b2416e22726"
+    },
+    {
+      "sha": "a04a7f6e44",
+      "message": "fix(script): accept the PHPRedis function('load', 'REPLACE', $code) form (#566)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/566",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a04a7f6e4473cc108cf36ae513d7d8f131f51c98"
+    },
+    {
+      "sha": "0c0202e530",
+      "message": "docs(ruby): add code quality rubric (#488)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/488",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/0c0202e5306cc4cb02cb4b72107726c9bf47fc2a"
+    },
+    {
+      "sha": "322c136c2c",
+      "message": "feat(ruby): add GLIDE core logging (#486)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/486",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/322c136c2c94357705e8655be93f1a53a73fcb16"
+    },
+    {
+      "sha": "322c136c2c",
+      "message": "feat(ruby): add GLIDE core logging (#486)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/486",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/322c136c2c94357705e8655be93f1a53a73fcb16"
+    },
     {
       "sha": "6b455de970",
       "message": "build(deps): bump the minor-updates group across 8 directories with 8 updates (#8363)",

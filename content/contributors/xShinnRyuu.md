@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 669,
-  "commit_count": 227,
-  "review_count": 442,
+  "score": 678,
+  "commit_count": 232,
+  "review_count": 446,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,46 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "9a1fb51f20",
+      "message": "perf(core): check a reply for an error before rebuilding it (#8154)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8154",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9a1fb51f20fe9606efca79f0558162b0b52a1d7d"
+    },
+    {
+      "sha": "f373943a1f",
+      "message": "ci(python): build the macOS x86_64 wheels on Apple Silicon and test them on Intel (#8323)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8323",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f373943a1f78470f5975f99203b2d7315e0bcf6f"
+    },
+    {
+      "sha": "d834560fae",
+      "message": "fix(core)!: a scope acquire on a closed client or pool reports Closing, not Disconnect (#7976)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7976",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d834560fae2a047c7d1d53081ece5700961ed6df"
+    },
+    {
+      "sha": "af1ab46a41",
+      "message": "fix(core): correct timeout watchdog phase in cluster mode and label retry waits (#7970)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7970",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/af1ab46a41a2bbfbe8c701b6b8b4c33dfa60bd4f"
+    },
+    {
+      "sha": "3fdb9976db",
+      "message": "build: bump semver to 7.8.6 in utils and dependabot-deps (#8393)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8393",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3fdb9976dbf51e70da2e7f1f8025f4a4b4f06d2a"
+    },
     {
       "sha": "07cc0b8569",
       "message": "build(deps): bump the OpenTelemetry crates to 0.33.1 (#8373)",
@@ -1833,6 +1873,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6501a8433d",
+      "message": "feat(java): add an opt-in fastPath for client-side cache GET hits (#8116)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8116",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6501a8433d142ebac65c6b784a70b42b44a42457"
+    },
+    {
+      "sha": "a2490c5708",
+      "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
+    {
+      "sha": "1f86a1a652",
+      "message": "ci(engine): check the binary cache before cloning Valkey (#8186)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8186",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f86a1a652f7a7d29290813fed5d8374e8827160"
+    },
+    {
+      "sha": "79489ecd1c",
+      "message": "ci(java): install protoc once per Java CI job (#8184)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8184",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/79489ecd1ccead2d4ef3c0e0d1663e2a1c9cb853"
+    },
     {
       "sha": "4d4a54d379",
       "message": "fix(core): route HSCAN, SSCAN, ZSCAN and standalone SCAN to the primary (#8140)",

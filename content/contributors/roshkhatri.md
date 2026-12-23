@@ -2,9 +2,9 @@
   "title": "roshkhatri",
   "login": "roshkhatri",
   "avatar_url": "https://avatars.githubusercontent.com/u/117414976?v=4",
-  "score": 514,
+  "score": 517,
   "commit_count": 188,
-  "review_count": 326,
+  "review_count": 329,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -1527,6 +1527,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f19a699233",
+      "message": "Recognise the bot's own reply in a review thread (#199)",
+      "date": "2026-12-23",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/199",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/f19a6992339a06c1c377cba0d8942c7e852c47ef"
+    },
+    {
+      "sha": "054d28b859",
+      "message": "Avoid overlapping memory peaks in large-memory unit tests (#6133)",
+      "date": "2026-12-22",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6133",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/054d28b859beb8769604d15156a652fddd9f13d9"
+    },
+    {
+      "sha": "d949172d23",
+      "message": "Fix three faults in how the bot answers a review (#198)",
+      "date": "2026-12-22",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/198",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/d949172d23386b1303d2bf1d261ab2025975b630"
+    },
     {
       "sha": "bd47948f8f",
       "message": "Update BusyBox in Alpine runtime images (#197)",

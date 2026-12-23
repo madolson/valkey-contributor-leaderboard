@@ -2,8 +2,8 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 23,
-  "commit_count": 22,
+  "score": 24,
+  "commit_count": 23,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "7221fd4fd2",
+      "message": "Clamp freshnodes in clusterSendPing so the send block is not undersized (#6104)",
+      "date": "2026-12-22",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6104",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7221fd4fd2ad375516c1867db7b9ad17198dc956"
+    },
     {
       "sha": "fabd20c02d",
       "message": "Count every consumer group in the stream lazyfree effort (#5579)",

@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 67,
-  "commit_count": 67,
+  "score": 69,
+  "commit_count": 69,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "ffca555b6e",
+      "message": "fix(script): return false from script() and scriptShow() when they fail (#570)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/570",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/ffca555b6e0b1088dd2c738d323a4b2416e22726"
+    },
+    {
+      "sha": "a04a7f6e44",
+      "message": "fix(script): accept the PHPRedis function('load', 'REPLACE', $code) form (#566)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/566",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a04a7f6e4473cc108cf36ae513d7d8f131f51c98"
+    },
     {
       "sha": "34e97b5df7",
       "message": "fix: record errors for getLastError() and queue array del()/unlink() (#561)",

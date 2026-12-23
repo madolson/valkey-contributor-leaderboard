@@ -2,9 +2,9 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 34,
+  "score": 36,
   "commit_count": 1,
-  "review_count": 33,
+  "review_count": 35,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
@@ -20,6 +20,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "f373943a1f",
+      "message": "ci(python): build the macOS x86_64 wheels on Apple Silicon and test them on Intel (#8323)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8323",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f373943a1f78470f5975f99203b2d7315e0bcf6f"
+    },
+    {
+      "sha": "3fdb9976db",
+      "message": "build: bump semver to 7.8.6 in utils and dependabot-deps (#8393)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8393",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/3fdb9976dbf51e70da2e7f1f8025f4a4b4f06d2a"
+    },
     {
       "sha": "6b455de970",
       "message": "build(deps): bump the minor-updates group across 8 directories with 8 updates (#8363)",

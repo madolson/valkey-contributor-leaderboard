@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 476,
-  "commit_count": 187,
-  "review_count": 289,
+  "score": 481,
+  "commit_count": 190,
+  "review_count": 291,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,30 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "0c0202e530",
+      "message": "docs(ruby): add code quality rubric (#488)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/488",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/0c0202e5306cc4cb02cb4b72107726c9bf47fc2a"
+    },
+    {
+      "sha": "a5ce2d86fb",
+      "message": "feat(ruby): add PubSub reconciliation configuration (#330)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/330",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/a5ce2d86fbe2e0c52d67ea28e2205697610df424"
+    },
+    {
+      "sha": "322c136c2c",
+      "message": "feat(ruby): add GLIDE core logging (#486)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/486",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/322c136c2c94357705e8655be93f1a53a73fcb16"
+    },
     {
       "sha": "17607618b8",
       "message": "ci: add AppSec security review trigger (#509)",
@@ -1514,6 +1538,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d834560fae",
+      "message": "fix(core)!: a scope acquire on a closed client or pool reports Closing, not Disconnect (#7976)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7976",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/d834560fae2a047c7d1d53081ece5700961ed6df"
+    },
+    {
+      "sha": "af1ab46a41",
+      "message": "fix(core): correct timeout watchdog phase in cluster mode and label retry waits (#7970)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7970",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/af1ab46a41a2bbfbe8c701b6b8b4c33dfa60bd4f"
+    },
     {
       "sha": "d79d352777",
       "message": "chore(deps): Bump valkey-glide from `f342b57` to `ce26538` (#512)",

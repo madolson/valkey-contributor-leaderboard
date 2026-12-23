@@ -2,9 +2,9 @@
   "title": "nderraugh",
   "login": "nderraugh",
   "avatar_url": "https://avatars.githubusercontent.com/u/970382?v=4",
-  "score": 172,
-  "commit_count": 55,
-  "review_count": 117,
+  "score": 176,
+  "commit_count": 57,
+  "review_count": 119,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,22 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "1f86a1a652",
+      "message": "ci(engine): check the binary cache before cloning Valkey (#8186)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8186",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1f86a1a652f7a7d29290813fed5d8374e8827160"
+    },
+    {
+      "sha": "79489ecd1c",
+      "message": "ci(java): install protoc once per Java CI job (#8184)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8184",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/79489ecd1ccead2d4ef3c0e0d1663e2a1c9cb853"
+    },
     {
       "sha": "3eb15bfb51",
       "message": "fix(core): discard closed scoped connections and say so in the scope error (#7958)",
@@ -455,6 +471,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5ba59afdc8",
+      "message": "fix(core): don't record a queued re-AUTH as applied (#8329)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8329",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/5ba59afdc8741a944482ef9bceefb414921ed5eb"
+    },
+    {
+      "sha": "750d8dba5a",
+      "message": "fix(core): fail only the request, not the connection, when a reply nests more than 100 levels (#8208)",
+      "date": "2026-12-22",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8208",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/750d8dba5aaedf73af3feaf4963a3e87b1a9ca28"
+    },
     {
       "sha": "2636116e81",
       "message": "feat(ffi): add create_client_from_json, deprecate create_client_from_uri (#7852)",
