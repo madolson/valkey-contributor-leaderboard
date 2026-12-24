@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 404,
+  "score": 407,
   "commit_count": 115,
-  "review_count": 289,
+  "review_count": 292,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7d2aaf25d6",
+      "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",
+      "date": "2026-12-23",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1833",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/7d2aaf25d6bd2ed9c37ab985bc198bd0d53dbf5b"
+    },
+    {
+      "sha": "7d2aaf25d6",
+      "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",
+      "date": "2026-12-23",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1833",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/7d2aaf25d6bd2ed9c37ab985bc198bd0d53dbf5b"
+    },
+    {
+      "sha": "7d2aaf25d6",
+      "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",
+      "date": "2026-12-23",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1833",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/7d2aaf25d6bd2ed9c37ab985bc198bd0d53dbf5b"
+    },
     {
       "sha": "133c754740",
       "message": "Share HNSW tombstones across indexes on RDB load (#1706)",

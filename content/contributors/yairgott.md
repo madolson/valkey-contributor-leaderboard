@@ -2,9 +2,9 @@
   "title": "yairgott",
   "login": "yairgott",
   "avatar_url": "https://avatars.githubusercontent.com/u/19560967?v=4",
-  "score": 143,
+  "score": 144,
   "commit_count": 43,
-  "review_count": 100,
+  "review_count": 101,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -359,6 +359,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d0d87fadfe",
+      "message": "fix: make Google Benchmark opt-in (#1437)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1437",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d0d87fadfedde88eac14fe7162b81fdab18eddc0"
+    },
     {
       "sha": "3bc95d30eb",
       "message": "Use a larger cron migration batch under memory pressure (#1826)",

@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 69,
-  "commit_count": 69,
+  "score": 75,
+  "commit_count": 75,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,54 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "dbfa7e480e",
+      "message": "fix(core): count a closed cluster client's connections out of total_connections once (#8338)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8338",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbfa7e480e99c47e54c37bf387c83cbbab52eb52"
+    },
+    {
+      "sha": "70279e8b97",
+      "message": "fix: free the converted values of mset() and msetnx(), and send nothing when one throws (#581)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/581",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/70279e8b9790233ec25276ecfd09fc9dc12783a8"
+    },
+    {
+      "sha": "307f5655b9",
+      "message": "fix(pubsub): stop before sending when a channel's __toString() throws (#577)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/577",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/307f5655b97ff8590f7bb2983c4e31ef8bc68308"
+    },
+    {
+      "sha": "2dedc9dff4",
+      "message": "fix(cluster): validate routeByAddress ports and hosts (#579)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/579",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dedc9dff42c0f8382e008f88d97797f53b2d86c"
+    },
+    {
+      "sha": "9309393918",
+      "message": "fix(script): make fcall() and fcall_ro() $keys optional, as declared (#565)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/565",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/930939391893702ad65a18dd5a3d7610992fbdf7"
+    },
+    {
+      "sha": "118644677c",
+      "message": "feat: add PHPRedis OPT_COMPRESSION, the _pack() helpers and OPT_REPORT_SERIALIZER (#558)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/558",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/118644677c4c71b3e66f14ca079c8076af244b42"
+    },
     {
       "sha": "ffca555b6e",
       "message": "fix(script): return false from script() and scriptShow() when they fail (#570)",

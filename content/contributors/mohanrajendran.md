@@ -2,14 +2,30 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 46,
-  "commit_count": 21,
+  "score": 48,
+  "commit_count": 23,
   "review_count": 25,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "d0d87fadfe",
+      "message": "fix: make Google Benchmark opt-in (#1437)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1437",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d0d87fadfedde88eac14fe7162b81fdab18eddc0"
+    },
+    {
+      "sha": "7d2aaf25d6",
+      "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",
+      "date": "2026-12-23",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1833",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/7d2aaf25d6bd2ed9c37ab985bc198bd0d53dbf5b"
+    },
     {
       "sha": "80cd0e80b8",
       "message": "fix(aggregate): compute STDDEV with Welford's update (#1827)",

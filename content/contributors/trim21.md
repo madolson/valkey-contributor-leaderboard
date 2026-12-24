@@ -2,14 +2,23 @@
   "title": "trim21",
   "login": "trim21",
   "avatar_url": "https://avatars.githubusercontent.com/u/13553903?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "libvalkey",
+    "libvalkey-py",
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "e8a9f25de6",
+      "message": "chore(tests): skip CPython-specific gc tests on PyPy",
+      "date": "2026-10-20",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/89",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/e8a9f25de6158e53d366f760bc3f206671b4d1f7"
+    },
     {
       "sha": "4feb63d802",
       "message": "fix async-timeout env marker",

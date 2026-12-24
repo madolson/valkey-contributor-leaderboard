@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 580,
+  "score": 591,
   "commit_count": 90,
-  "review_count": 490,
+  "review_count": 501,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -766,6 +766,94 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8323",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f373943a1f78470f5975f99203b2d7315e0bcf6f"
+    },
+    {
+      "sha": "6557d85055",
+      "message": "feat(glide-telemetry): flush metrics on OpenTelemetry shutdown (#7719)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7719",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6557d85055ec3bf7f3d614a9615dcbe0e21d64cc"
+    },
+    {
+      "sha": "91c1dc5a6f",
+      "message": "feat(rust): expose recovery_requests_queue_size for cluster clients (#8331)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8331",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/91c1dc5a6f8da4178fd77304447df2fe5a8aa67d"
+    },
+    {
+      "sha": "dbfa7e480e",
+      "message": "fix(core): count a closed cluster client's connections out of total_connections once (#8338)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8338",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbfa7e480e99c47e54c37bf387c83cbbab52eb52"
+    },
+    {
+      "sha": "dbfa7e480e",
+      "message": "fix(core): count a closed cluster client's connections out of total_connections once (#8338)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8338",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbfa7e480e99c47e54c37bf387c83cbbab52eb52"
+    },
+    {
+      "sha": "af38576f60",
+      "message": "docs(node): pub/sub decoder and non-UTF-8 messages (#442)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/442",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/af38576f60dbb936a6369cc42d0549a2fe22ef6d"
+    },
+    {
+      "sha": "0f79a59211",
+      "message": "ci: fix flaky tests and setup failures in the nightly full-matrix run (#591)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/591",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0f79a5921179e7d7359a270e6441c59f152d7388"
+    },
+    {
+      "sha": "70279e8b97",
+      "message": "fix: free the converted values of mset() and msetnx(), and send nothing when one throws (#581)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/581",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/70279e8b9790233ec25276ecfd09fc9dc12783a8"
+    },
+    {
+      "sha": "307f5655b9",
+      "message": "fix(pubsub): stop before sending when a channel's __toString() throws (#577)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/577",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/307f5655b97ff8590f7bb2983c4e31ef8bc68308"
+    },
+    {
+      "sha": "2dedc9dff4",
+      "message": "fix(cluster): validate routeByAddress ports and hosts (#579)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/579",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dedc9dff42c0f8382e008f88d97797f53b2d86c"
+    },
+    {
+      "sha": "9309393918",
+      "message": "fix(script): make fcall() and fcall_ro() $keys optional, as declared (#565)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/565",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/930939391893702ad65a18dd5a3d7610992fbdf7"
+    },
+    {
+      "sha": "118644677c",
+      "message": "feat: add PHPRedis OPT_COMPRESSION, the _pack() helpers and OPT_REPORT_SERIALIZER (#558)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/558",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/118644677c4c71b3e66f14ca079c8076af244b42"
     },
     {
       "sha": "d834560fae",

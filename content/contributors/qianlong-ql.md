@@ -2,13 +2,21 @@
   "title": "qianlong-ql",
   "login": "qianlong-ql",
   "avatar_url": "https://avatars.githubusercontent.com/u/19184470?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-proxy"
   ],
   "commit_list": [
+    {
+      "sha": "468b744b80",
+      "message": "Fail fan-out sum aggregation on failed or invalid sub-requests (#109)",
+      "date": "2026-12-23",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/109",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/468b744b80ac89e672c1348e0d12646ba89fe316"
+    },
     {
       "sha": "c703c563ac",
       "message": "Fix silent truncation of fan-out commands beyond 256 keys (#82)",

@@ -2,9 +2,9 @@
   "title": "bogdanp05",
   "login": "bogdanp05",
   "avatar_url": "https://avatars.githubusercontent.com/u/7281856?v=4",
-  "score": 76,
+  "score": 78,
   "commit_count": 11,
-  "review_count": 65,
+  "review_count": 67,
   "repos": [
     "libvalkey-py",
     "one-time-for-planet",
@@ -104,6 +104,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ae7d407df6",
+      "message": "docs: ask contributors how they hit the problem",
+      "date": "2026-12-23",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/412",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/ae7d407df661d6c1cb46f98140e25afbdbf0e5dc"
+    },
+    {
+      "sha": "48eaaadc57",
+      "message": "tests: fix failures on macOS",
+      "date": "2026-12-23",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/411",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/48eaaadc57d1dde7a10b42ad5737934b56fa11f9"
+    },
     {
       "sha": "685c4f655c",
       "message": "Accept None for nx and xx in SET",

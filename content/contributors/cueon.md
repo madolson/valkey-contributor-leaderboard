@@ -2,13 +2,21 @@
   "title": "cueon",
   "login": "cueon",
   "avatar_url": "https://avatars.githubusercontent.com/u/63178849?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "af48ac2d99",
+      "message": "Move baseport below the Linux ephemeral port range (#6086)",
+      "date": "2026-12-23",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6086",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/af48ac2d99c29c669af23c5b2c1671f3ea6aaa0e"
+    },
     {
       "sha": "8e0a08f74f",
       "message": "Fix FAST expire cycle ignoring a high stale percentage (#5734)",

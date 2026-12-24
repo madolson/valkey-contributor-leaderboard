@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 12,
-  "commit_count": 12,
+  "score": 13,
+  "commit_count": 13,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "6557d85055",
+      "message": "feat(glide-telemetry): flush metrics on OpenTelemetry shutdown (#7719)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7719",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6557d85055ec3bf7f3d614a9615dcbe0e21d64cc"
+    },
     {
       "sha": "b6e6c8c5a0",
       "message": "fix(core): preserve connection state across failed batches (#7731)",

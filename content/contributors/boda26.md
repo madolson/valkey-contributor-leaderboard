@@ -2,9 +2,9 @@
   "title": "boda26",
   "login": "boda26",
   "avatar_url": "https://avatars.githubusercontent.com/u/54991825?v=4",
-  "score": 107,
+  "score": 108,
   "commit_count": 61,
-  "review_count": 46,
+  "review_count": 47,
   "repos": [
     "valkey-perf-benchmark",
     "valkey-search"
@@ -500,6 +500,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ab74d84c67",
+      "message": "ci: run unit and integration tests on arm64 (#1581)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1581",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ab74d84c67dc6ea68b0ac10c70d57731d756f2f1"
+    },
     {
       "sha": "566bcd48c2",
       "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",

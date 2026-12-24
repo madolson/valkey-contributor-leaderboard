@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 178,
+  "score": 179,
   "commit_count": 58,
-  "review_count": 120,
+  "review_count": 121,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -478,6 +478,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "23212cc2b1",
+      "message": "Support aof-integrity-check with bio-aof-offload-enabled (#6095)",
+      "date": "2026-12-23",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6095",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/23212cc2b1d79de9a9ddf832ae823bd75b3c5448"
+    },
     {
       "sha": "35efcb4882",
       "message": "Make aof-multi-part tests compatible with Tcl 8.5 (#5926)",

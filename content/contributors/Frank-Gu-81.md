@@ -2,8 +2,8 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 103,
-  "commit_count": 37,
+  "score": 104,
+  "commit_count": 38,
   "review_count": 66,
   "repos": [
     "valkey-bundle",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "ab74d84c67",
+      "message": "ci: run unit and integration tests on arm64 (#1581)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1581",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ab74d84c67dc6ea68b0ac10c70d57731d756f2f1"
+    },
     {
       "sha": "5a464d2c95",
       "message": "valkey-search 1.3.0 GA doc update (#519)",

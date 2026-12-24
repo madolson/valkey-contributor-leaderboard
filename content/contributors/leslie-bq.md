@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 138,
-  "commit_count": 30,
-  "review_count": 108,
+  "score": 143,
+  "commit_count": 31,
+  "review_count": 112,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "0f79a59211",
+      "message": "ci: fix flaky tests and setup failures in the nightly full-matrix run (#591)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/591",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0f79a5921179e7d7359a270e6441c59f152d7388"
+    },
     {
       "sha": "0bdfca6ba3",
       "message": "fix: close a client after the running method returns, not during it (#585)",
@@ -262,6 +270,38 @@
       "repo": "valkey-glide-csharp",
       "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
       "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
+    {
+      "sha": "307f5655b9",
+      "message": "fix(pubsub): stop before sending when a channel's __toString() throws (#577)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/577",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/307f5655b97ff8590f7bb2983c4e31ef8bc68308"
+    },
+    {
+      "sha": "2dedc9dff4",
+      "message": "fix(cluster): validate routeByAddress ports and hosts (#579)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/579",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/2dedc9dff42c0f8382e008f88d97797f53b2d86c"
+    },
+    {
+      "sha": "9309393918",
+      "message": "fix(script): make fcall() and fcall_ro() $keys optional, as declared (#565)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/565",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/930939391893702ad65a18dd5a3d7610992fbdf7"
+    },
+    {
+      "sha": "118644677c",
+      "message": "feat: add PHPRedis OPT_COMPRESSION, the _pack() helpers and OPT_REPORT_SERIALIZER (#558)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/558",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/118644677c4c71b3e66f14ca079c8076af244b42"
     },
     {
       "sha": "2e335f7024",

@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 37,
+  "score": 38,
   "commit_count": 5,
-  "review_count": 32,
+  "review_count": 33,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "468b744b80",
+      "message": "Fail fan-out sum aggregation on failed or invalid sub-requests (#109)",
+      "date": "2026-12-23",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/109",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/468b744b80ac89e672c1348e0d12646ba89fe316"
+    },
     {
       "sha": "045a563194",
       "message": "hotkeys: correct the documented bound on a stale RENAME/MOVE/SWAPDB e\u2026 (#4812)",

@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 678,
+  "score": 681,
   "commit_count": 232,
-  "review_count": 446,
+  "review_count": 449,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -1888,6 +1888,30 @@
       "repo": "valkey-glide-csharp",
       "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/746",
       "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/a2490c5708a20a46fffc8f7cf2dc94feecb98ac3"
+    },
+    {
+      "sha": "91c1dc5a6f",
+      "message": "feat(rust): expose recovery_requests_queue_size for cluster clients (#8331)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8331",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/91c1dc5a6f8da4178fd77304447df2fe5a8aa67d"
+    },
+    {
+      "sha": "dbfa7e480e",
+      "message": "fix(core): count a closed cluster client's connections out of total_connections once (#8338)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8338",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbfa7e480e99c47e54c37bf387c83cbbab52eb52"
+    },
+    {
+      "sha": "af38576f60",
+      "message": "docs(node): pub/sub decoder and non-UTF-8 messages (#442)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/442",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/af38576f60dbb936a6369cc42d0549a2fe22ef6d"
     },
     {
       "sha": "1f86a1a652",

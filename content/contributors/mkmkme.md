@@ -2,9 +2,9 @@
   "title": "mkmkme",
   "login": "mkmkme",
   "avatar_url": "https://avatars.githubusercontent.com/u/4062234?v=4",
-  "score": 137,
-  "commit_count": 38,
-  "review_count": 99,
+  "score": 140,
+  "commit_count": 40,
+  "review_count": 100,
   "repos": [
     "libvalkey",
     "libvalkey-py",
@@ -12,6 +12,22 @@
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "ae7d407df6",
+      "message": "docs: ask contributors how they hit the problem",
+      "date": "2026-12-23",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/412",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/ae7d407df661d6c1cb46f98140e25afbdbf0e5dc"
+    },
+    {
+      "sha": "48eaaadc57",
+      "message": "tests: fix failures on macOS",
+      "date": "2026-12-23",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/411",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/48eaaadc57d1dde7a10b42ad5737934b56fa11f9"
+    },
     {
       "sha": "713309211b",
       "message": "Merge pull request #379 from valkey-io/mkmkme/fix-pubsub-test-flakiness",
@@ -341,6 +357,14 @@
       "repo": "valkey-py",
       "pr_url": "https://github.com/valkey-io/valkey-py/pull/381",
       "commit_url": "https://github.com/valkey-io/valkey-py/commit/81b57f74f92bbefab9949b89af4d8a91a3810bc1"
+    },
+    {
+      "sha": "e8a9f25de6",
+      "message": "chore(tests): skip CPython-specific gc tests on PyPy",
+      "date": "2026-10-20",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/89",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/e8a9f25de6158e53d366f760bc3f206671b4d1f7"
     },
     {
       "sha": "8057bf64ea",

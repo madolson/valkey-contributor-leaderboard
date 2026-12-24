@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 192,
+  "score": 195,
   "commit_count": 49,
-  "review_count": 143,
+  "review_count": 146,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -407,6 +407,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "ab74d84c67",
+      "message": "ci: run unit and integration tests on arm64 (#1581)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1581",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/ab74d84c67dc6ea68b0ac10c70d57731d756f2f1"
+    },
+    {
+      "sha": "d0d87fadfe",
+      "message": "fix: make Google Benchmark opt-in (#1437)",
+      "date": "2026-12-24",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1437",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d0d87fadfedde88eac14fe7162b81fdab18eddc0"
+    },
+    {
+      "sha": "7d2aaf25d6",
+      "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",
+      "date": "2026-12-23",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1833",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/7d2aaf25d6bd2ed9c37ab985bc198bd0d53dbf5b"
+    },
     {
       "sha": "a26f0801f9",
       "message": "fix(info): restore deprecated vector_externing INFO fields, always 0 (#1814)",

@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 481,
-  "commit_count": 190,
-  "review_count": 291,
+  "score": 483,
+  "commit_count": 191,
+  "review_count": 292,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "af38576f60",
+      "message": "docs(node): pub/sub decoder and non-UTF-8 messages (#442)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide-docs",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-docs/pull/442",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-docs/commit/af38576f60dbb936a6369cc42d0549a2fe22ef6d"
+    },
     {
       "sha": "0c0202e530",
       "message": "docs(ruby): add code quality rubric (#488)",
@@ -1538,6 +1546,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6557d85055",
+      "message": "feat(glide-telemetry): flush metrics on OpenTelemetry shutdown (#7719)",
+      "date": "2026-12-23",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7719",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/6557d85055ec3bf7f3d614a9615dcbe0e21d64cc"
+    },
     {
       "sha": "d834560fae",
       "message": "fix(core)!: a scope acquire on a closed client or pool reports Closing, not Disconnect (#7976)",
