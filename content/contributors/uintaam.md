@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 75,
-  "commit_count": 75,
+  "score": 78,
+  "commit_count": 78,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,30 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "88dcd0ff26",
+      "message": "fix(core): fail standalone client creation at once when the server's TLS certificate fails verification (#8350)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8350",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88dcd0ff2655c3ac3c76e3ae81558f16f2407580"
+    },
+    {
+      "sha": "c2a9b7e942",
+      "message": "feat(cluster): add _masters() and accept PHPRedis [host, port] routes (#563)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/563",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c2a9b7e942744542a9ca1dd938a7cb8a3d185da9"
+    },
+    {
+      "sha": "a65dbeac84",
+      "message": "feat(script): add OPT_SCRIPT_NIL_AS_FALSE to return a Lua nil from ValkeyGlide::eval() as false, as PHPRedis does (#564)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/564",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a65dbeac847f15ca01a2c017d975a0812312d68c"
+    },
     {
       "sha": "dbfa7e480e",
       "message": "fix(core): count a closed cluster client's connections out of total_connections once (#8338)",

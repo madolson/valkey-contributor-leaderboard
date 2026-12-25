@@ -2,17 +2,26 @@
   "title": "rlunar",
   "login": "rlunar",
   "avatar_url": "https://avatars.githubusercontent.com/u/2453805?v=4",
-  "score": 28,
-  "commit_count": 15,
+  "score": 29,
+  "commit_count": 16,
   "review_count": 13,
   "repos": [
     "valkey-bundle",
     "valkey-doc",
     "valkey-glide-php",
     "valkey-io.github.io",
+    "valkey-py",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "1f47be8e6f",
+      "message": "test: replace mocked DELEX/SET IFEQ tests with live-server tests",
+      "date": "2026-12-18",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/409",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/1f47be8e6fc6cfd8b0cab8a4c3d4a30c0bef49bd"
+    },
     {
       "sha": "bd38ecdb63",
       "message": "Add ValkeyConf China Shanghai 2026 event page (#826)",

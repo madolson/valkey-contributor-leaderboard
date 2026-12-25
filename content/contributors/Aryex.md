@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 483,
+  "score": 487,
   "commit_count": 191,
-  "review_count": 292,
+  "review_count": 296,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1546,6 +1546,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2db4323adc",
+      "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8367",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2db4323adc409d68161b673de86dffd46b802902"
+    },
+    {
+      "sha": "456abe4595",
+      "message": "fix(core): count each standalone connection out of total_connections once (#8270)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8270",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/456abe4595e8f5744f1a89f67961bf35cc45d3ff"
+    },
+    {
+      "sha": "500c918a4d",
+      "message": "ci: remove use-self-hosted macOS runner option (#517)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/517",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/500c918a4d4aaec88f41da767cf044701275cba6"
+    },
+    {
+      "sha": "e1c2321ddb",
+      "message": "chore(ruby): remove unused create_client FFI binding (#518)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/518",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/e1c2321ddb3734c98ce22cc6ffd891a8f744f4f4"
+    },
     {
       "sha": "6557d85055",
       "message": "feat(glide-telemetry): flush metrics on OpenTelemetry shutdown (#7719)",

@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 143,
+  "score": 146,
   "commit_count": 31,
-  "review_count": 112,
+  "review_count": 115,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -263,6 +263,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2db4323adc",
+      "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8367",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2db4323adc409d68161b673de86dffd46b802902"
+    },
+    {
+      "sha": "a4451ada27",
+      "message": "style(core): fix rustfmt and clippy drift for Rust 1.101 (#8460)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a4451ada2757d5a9021c8bef2deeb0b8876af0c1"
+    },
+    {
+      "sha": "a65dbeac84",
+      "message": "feat(script): add OPT_SCRIPT_NIL_AS_FALSE to return a Lua nil from ValkeyGlide::eval() as false, as PHPRedis does (#564)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/564",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a65dbeac847f15ca01a2c017d975a0812312d68c"
+    },
     {
       "sha": "a2490c5708",
       "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",

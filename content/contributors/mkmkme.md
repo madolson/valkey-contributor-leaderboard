@@ -2,9 +2,9 @@
   "title": "mkmkme",
   "login": "mkmkme",
   "avatar_url": "https://avatars.githubusercontent.com/u/4062234?v=4",
-  "score": 140,
-  "commit_count": 40,
-  "review_count": 100,
+  "score": 143,
+  "commit_count": 42,
+  "review_count": 101,
   "repos": [
     "libvalkey",
     "libvalkey-py",
@@ -12,6 +12,22 @@
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "b8a7103bb7",
+      "message": "Merge pull request #92 from trim21/bug-encoding-lifetime",
+      "date": "2026-12-24",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/92",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/b8a7103bb7a60f81e00121ba73407edc6b9e04e4"
+    },
+    {
+      "sha": "4a67ae6ef8",
+      "message": "Merge pull request #413 from valkey-io/pubsub-pool-deadlock",
+      "date": "2026-12-24",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/413",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/4a67ae6ef8ac882c3ba9800c769f63a66dcff0cd"
+    },
     {
       "sha": "ae7d407df6",
       "message": "docs: ask contributors how they hit the problem",
@@ -334,6 +350,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1f47be8e6f",
+      "message": "test: replace mocked DELEX/SET IFEQ tests with live-server tests",
+      "date": "2026-12-18",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/409",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/1f47be8e6fc6cfd8b0cab8a4c3d4a30c0bef49bd"
+    },
     {
       "sha": "668cd5f0d2",
       "message": "Accept the new XINFO GROUPS lag in test_xgroup_create_entries_read",

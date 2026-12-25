@@ -2,9 +2,9 @@
   "title": "bogdanp05",
   "login": "bogdanp05",
   "avatar_url": "https://avatars.githubusercontent.com/u/7281856?v=4",
-  "score": 78,
+  "score": 81,
   "commit_count": 11,
-  "review_count": 67,
+  "review_count": 70,
   "repos": [
     "libvalkey-py",
     "one-time-for-planet",
@@ -104,6 +104,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b8a7103bb7",
+      "message": "Merge pull request #92 from trim21/bug-encoding-lifetime",
+      "date": "2026-12-24",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/92",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/b8a7103bb7a60f81e00121ba73407edc6b9e04e4"
+    },
+    {
+      "sha": "30fcca7a7d",
+      "message": "Use sds for the reader's encoding and errors copies",
+      "date": "2026-12-24",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/92",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/30fcca7a7d89def8abe536b5c2240d70ffec7881"
+    },
+    {
+      "sha": "4a67ae6ef8",
+      "message": "Merge pull request #413 from valkey-io/pubsub-pool-deadlock",
+      "date": "2026-12-24",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/413",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/4a67ae6ef8ac882c3ba9800c769f63a66dcff0cd"
+    },
     {
       "sha": "ae7d407df6",
       "message": "docs: ask contributors how they hit the problem",

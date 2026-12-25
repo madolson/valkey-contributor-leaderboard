@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 591,
+  "score": 600,
   "commit_count": 90,
-  "review_count": 501,
+  "review_count": 510,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,78 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "2db4323adc",
+      "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8367",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2db4323adc409d68161b673de86dffd46b802902"
+    },
+    {
+      "sha": "88dcd0ff26",
+      "message": "fix(core): fail standalone client creation at once when the server's TLS certificate fails verification (#8350)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8350",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88dcd0ff2655c3ac3c76e3ae81558f16f2407580"
+    },
+    {
+      "sha": "88dcd0ff26",
+      "message": "fix(core): fail standalone client creation at once when the server's TLS certificate fails verification (#8350)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8350",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88dcd0ff2655c3ac3c76e3ae81558f16f2407580"
+    },
+    {
+      "sha": "135439f84c",
+      "message": "feat(rust,python): typed FalkorDB graph queries (R1a bindings) (#8381)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/135439f84c89319776bfe5aba3a3fc126a5272c5"
+    },
+    {
+      "sha": "135439f84c",
+      "message": "feat(rust,python): typed FalkorDB graph queries (R1a bindings) (#8381)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/135439f84c89319776bfe5aba3a3fc126a5272c5"
+    },
+    {
+      "sha": "456abe4595",
+      "message": "fix(core): count each standalone connection out of total_connections once (#8270)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8270",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/456abe4595e8f5744f1a89f67961bf35cc45d3ff"
+    },
+    {
+      "sha": "cc1b197f24",
+      "message": "ci: limit rustfmt to the binding's own crate (#769)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/769",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cc1b197f24abd7b3f91e918fb43e9be9cc620ac3"
+    },
+    {
+      "sha": "c2a9b7e942",
+      "message": "feat(cluster): add _masters() and accept PHPRedis [host, port] routes (#563)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/563",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/c2a9b7e942744542a9ca1dd938a7cb8a3d185da9"
+    },
+    {
+      "sha": "a65dbeac84",
+      "message": "feat(script): add OPT_SCRIPT_NIL_AS_FALSE to return a Lua nil from ValkeyGlide::eval() as false, as PHPRedis does (#564)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/564",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a65dbeac847f15ca01a2c017d975a0812312d68c"
+    },
     {
       "sha": "6501a8433d",
       "message": "feat(java): add an opt-in fastPath for client-side cache GET hits (#8116)",

@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 472,
-  "commit_count": 258,
-  "review_count": 214,
+  "score": 474,
+  "commit_count": 259,
+  "review_count": 215,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "a4451ada27",
+      "message": "style(core): fix rustfmt and clippy drift for Rust 1.101 (#8460)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a4451ada2757d5a9021c8bef2deeb0b8876af0c1"
+    },
     {
       "sha": "a2490c5708",
       "message": "fix(client): expose `WatchAsync`, `UnwatchAsync`, and `SelectAsync` on client and database interfaces (#746)",
@@ -2081,6 +2089,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cc1b197f24",
+      "message": "ci: limit rustfmt to the binding's own crate (#769)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/769",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cc1b197f24abd7b3f91e918fb43e9be9cc620ac3"
+    },
     {
       "sha": "807cfdd4b3",
       "message": "build(deps): bump rstest from 0.27.0 to 0.29.1 in /glide-core (#7477)",

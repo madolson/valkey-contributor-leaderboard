@@ -2,13 +2,21 @@
   "title": "barakb",
   "login": "barakb",
   "avatar_url": "https://avatars.githubusercontent.com/u/1074551?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 6,
+  "commit_count": 6,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "135439f84c",
+      "message": "feat(rust,python): typed FalkorDB graph queries (R1a bindings) (#8381)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/135439f84c89319776bfe5aba3a3fc126a5272c5"
+    },
     {
       "sha": "2e335f7024",
       "message": "test(core): match the full rejected-MULTI message in graph query tests (#8386)",

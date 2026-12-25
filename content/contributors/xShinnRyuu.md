@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 681,
-  "commit_count": 232,
-  "review_count": 449,
+  "score": 689,
+  "commit_count": 237,
+  "review_count": 452,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,46 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "2db4323adc",
+      "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8367",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2db4323adc409d68161b673de86dffd46b802902"
+    },
+    {
+      "sha": "456abe4595",
+      "message": "fix(core): count each standalone connection out of total_connections once (#8270)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8270",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/456abe4595e8f5744f1a89f67961bf35cc45d3ff"
+    },
+    {
+      "sha": "cc1b197f24",
+      "message": "ci: limit rustfmt to the binding's own crate (#769)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/769",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/cc1b197f24abd7b3f91e918fb43e9be9cc620ac3"
+    },
+    {
+      "sha": "500c918a4d",
+      "message": "ci: remove use-self-hosted macOS runner option (#517)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/517",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/500c918a4d4aaec88f41da767cf044701275cba6"
+    },
+    {
+      "sha": "e1c2321ddb",
+      "message": "chore(ruby): remove unused create_client FFI binding (#518)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/518",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/e1c2321ddb3734c98ce22cc6ffd891a8f744f4f4"
+    },
     {
       "sha": "9a1fb51f20",
       "message": "perf(core): check a reply for an error before rebuilding it (#8154)",
@@ -1873,6 +1913,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "88dcd0ff26",
+      "message": "fix(core): fail standalone client creation at once when the server's TLS certificate fails verification (#8350)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8350",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88dcd0ff2655c3ac3c76e3ae81558f16f2407580"
+    },
+    {
+      "sha": "135439f84c",
+      "message": "feat(rust,python): typed FalkorDB graph queries (R1a bindings) (#8381)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8381",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/135439f84c89319776bfe5aba3a3fc126a5272c5"
+    },
+    {
+      "sha": "a4451ada27",
+      "message": "style(core): fix rustfmt and clippy drift for Rust 1.101 (#8460)",
+      "date": "2026-12-24",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8460",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a4451ada2757d5a9021c8bef2deeb0b8876af0c1"
+    },
     {
       "sha": "6501a8433d",
       "message": "feat(java): add an opt-in fastPath for client-side cache GET hits (#8116)",

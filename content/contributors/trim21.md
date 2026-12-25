@@ -2,8 +2,8 @@
   "title": "trim21",
   "login": "trim21",
   "avatar_url": "https://avatars.githubusercontent.com/u/13553903?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 4,
+  "commit_count": 4,
   "review_count": 0,
   "repos": [
     "libvalkey",
@@ -11,6 +11,14 @@
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "30fcca7a7d",
+      "message": "Use sds for the reader's encoding and errors copies",
+      "date": "2026-12-24",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/92",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/30fcca7a7d89def8abe536b5c2240d70ffec7881"
+    },
     {
       "sha": "e8a9f25de6",
       "message": "chore(tests): skip CPython-specific gc tests on PyPy",
