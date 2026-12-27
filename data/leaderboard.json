@@ -44,7 +44,7 @@
       "name": "Viktor S\u00f6derqvist",
       "company": "Ericsson Software Technology",
       "commits": 165,
-      "reviews": 1235,
+      "reviews": 1238,
       "per_repo": {
         "libvalkey": {
           "2024-06": [
@@ -267,7 +267,7 @@
           ],
           "2026-12": [
             1,
-            27
+            30
           ]
         },
         "valkey-bloom": {
@@ -533,7 +533,7 @@
           ]
         }
       },
-      "score": 1400,
+      "score": 1403,
       "repos": [
         "libvalkey",
         "valkey",
@@ -21673,6 +21673,31 @@
       ]
     },
     {
+      "login": "vish-chan",
+      "id": 10235864,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10235864?v=4",
+      "name": "Vishal Chand",
+      "company": "AWS",
+      "commits": 4,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-11": [
+            1,
+            0
+          ],
+          "2026-12": [
+            3,
+            0
+          ]
+        }
+      },
+      "score": 4,
+      "repos": [
+        "valkey"
+      ]
+    },
+    {
       "login": "gkorland",
       "id": 753206,
       "avatar_url": "https://avatars.githubusercontent.com/u/753206?v=4",
@@ -24759,6 +24784,34 @@
       ]
     },
     {
+      "login": "kovan",
+      "id": 217326,
+      "avatar_url": "https://avatars.githubusercontent.com/u/217326?v=4",
+      "name": "Kit Dallege",
+      "company": "",
+      "commits": 2,
+      "reviews": 0,
+      "per_repo": {
+        "valkey": {
+          "2026-12": [
+            1,
+            0
+          ]
+        },
+        "valkey-doc": {
+          "2026-05": [
+            1,
+            0
+          ]
+        }
+      },
+      "score": 2,
+      "repos": [
+        "valkey",
+        "valkey-doc"
+      ]
+    },
+    {
       "login": "apolIinaria",
       "id": 149688034,
       "avatar_url": "https://avatars.githubusercontent.com/u/149688034?v=4",
@@ -25715,31 +25768,6 @@
         "valkey": {
           "2026-11": [
             2,
-            0
-          ]
-        }
-      },
-      "score": 2,
-      "repos": [
-        "valkey"
-      ]
-    },
-    {
-      "login": "vish-chan",
-      "id": 10235864,
-      "avatar_url": "https://avatars.githubusercontent.com/u/10235864?v=4",
-      "name": "Vishal Chand",
-      "company": "AWS",
-      "commits": 2,
-      "reviews": 0,
-      "per_repo": {
-        "valkey": {
-          "2026-11": [
-            1,
-            0
-          ],
-          "2026-12": [
-            1,
             0
           ]
         }
@@ -30462,27 +30490,6 @@
       "score": 1,
       "repos": [
         "valkey-operator"
-      ]
-    },
-    {
-      "login": "kovan",
-      "id": 217326,
-      "avatar_url": "https://avatars.githubusercontent.com/u/217326?v=4",
-      "name": "Kit Dallege",
-      "company": "",
-      "commits": 1,
-      "reviews": 0,
-      "per_repo": {
-        "valkey-doc": {
-          "2026-05": [
-            1,
-            0
-          ]
-        }
-      },
-      "score": 1,
-      "repos": [
-        "valkey-doc"
       ]
     },
     {
