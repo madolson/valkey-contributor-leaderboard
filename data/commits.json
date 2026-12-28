@@ -240089,6 +240089,84 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey/pull/5954"
+    },
+    {
+      "sha": "510f1ca178848600e6cc76301624dbf7e302b1a5",
+      "author_login": "mcollina",
+      "author_id": 52195,
+      "avatar_url": "https://avatars.githubusercontent.com/u/52195?v=4",
+      "message": "fix: ignore an empty tls option in connection URLs (#95)",
+      "date": "2026-12-27T12:58:59Z",
+      "repo": "iovalkey",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "55c9afae8fe6bb7d1cc776de8864b16f913c2cf0",
+      "author_login": "mcollina",
+      "author_id": 52195,
+      "avatar_url": "https://avatars.githubusercontent.com/u/52195?v=4",
+      "message": "fix: enable TLS for valkeys:// and rediss:// cluster startup nodes (#94)",
+      "date": "2026-12-27T12:13:20Z",
+      "repo": "iovalkey",
+      "reviewed": false,
+      "pr_url": ""
+    },
+    {
+      "sha": "1008509b591a42bd3847d99b3bc74c2ab52cb86c",
+      "author_login": "Kaushik-Daksh",
+      "author_id": 300770099,
+      "avatar_url": "https://avatars.githubusercontent.com/u/300770099?v=4",
+      "message": "Fix hash field expiration docs typos (#5949)",
+      "date": "2026-12-28T02:47:13Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Andriciuc",
+          "date": "2026-12-14T10:01:19Z"
+        },
+        {
+          "login": "enjoy-binbin",
+          "date": "2026-12-28T02:46:32Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5949"
+    },
+    {
+      "sha": "80c7ee4404d30832d6246ad258a1cd3325a8abea",
+      "author_login": "Anik-tB",
+      "author_id": 224273405,
+      "avatar_url": "https://avatars.githubusercontent.com/u/224273405?v=4",
+      "message": "Count every command of a sequence in valkey-benchmark --rps (#6211)",
+      "date": "2026-12-27T09:24:30Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "zuiderkwast",
+          "date": "2026-12-27T03:12:12Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6211"
+    },
+    {
+      "sha": "8017f0c409338e08e77d66a7150f93e648fc1c0c",
+      "author_login": "mohanrajendran",
+      "author_id": 4929558,
+      "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
+      "message": "fix(index): number text fields in alias order on every node (#1781)",
+      "date": "2026-12-28T00:19:46Z",
+      "repo": "valkey-search",
+      "reviewed": [
+        {
+          "login": "allenss-amazon",
+          "date": "2026-11-30T21:49:31Z"
+        },
+        {
+          "login": "BCathcart",
+          "date": "2026-12-28T00:19:38Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1781"
     }
   ]
 }

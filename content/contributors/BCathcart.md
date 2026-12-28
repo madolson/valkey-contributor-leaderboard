@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 195,
+  "score": 196,
   "commit_count": 49,
-  "review_count": 146,
+  "review_count": 147,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -407,6 +407,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8017f0c409",
+      "message": "fix(index): number text fields in alias order on every node (#1781)",
+      "date": "2026-12-28",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1781",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/8017f0c409338e08e77d66a7150f93e648fc1c0c"
+    },
     {
       "sha": "ab74d84c67",
       "message": "ci: run unit and integration tests on arm64 (#1581)",

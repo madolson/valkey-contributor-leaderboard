@@ -2,14 +2,22 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 48,
-  "commit_count": 23,
+  "score": 49,
+  "commit_count": 24,
   "review_count": 25,
   "repos": [
     "valkey-json",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "8017f0c409",
+      "message": "fix(index): number text fields in alias order on every node (#1781)",
+      "date": "2026-12-28",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1781",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/8017f0c409338e08e77d66a7150f93e648fc1c0c"
+    },
     {
       "sha": "d0d87fadfe",
       "message": "fix: make Google Benchmark opt-in (#1437)",

@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 407,
+  "score": 408,
   "commit_count": 115,
-  "review_count": 292,
+  "review_count": 293,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -935,6 +935,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8017f0c409",
+      "message": "fix(index): number text fields in alias order on every node (#1781)",
+      "date": "2026-12-28",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1781",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/8017f0c409338e08e77d66a7150f93e648fc1c0c"
+    },
     {
       "sha": "7d2aaf25d6",
       "message": "fix(expr): evaluate left-associative operator chains in a loop (#1833)",

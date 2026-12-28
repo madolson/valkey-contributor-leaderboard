@@ -2,9 +2,9 @@
   "title": "Andriciuc",
   "login": "Andriciuc",
   "avatar_url": "https://avatars.githubusercontent.com/u/9531841?v=4",
-  "score": 60,
+  "score": 61,
   "commit_count": 30,
-  "review_count": 30,
+  "review_count": 31,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -254,6 +254,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1008509b59",
+      "message": "Fix hash field expiration docs typos (#5949)",
+      "date": "2026-12-28",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5949",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/1008509b591a42bd3847d99b3bc74c2ab52cb86c"
+    },
     {
       "sha": "21950fca92",
       "message": "Add blog post for forkless save and full sync (#796)",

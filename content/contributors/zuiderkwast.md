@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1403,
+  "score": 1404,
   "commit_count": 165,
-  "review_count": 1238,
+  "review_count": 1239,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1366,6 +1366,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5954",
       "commit_url": "https://github.com/valkey-io/valkey/commit/3b0f2e39ebf442c252ca847b888fcb3663b6c586"
+    },
+    {
+      "sha": "80c7ee4404",
+      "message": "Count every command of a sequence in valkey-benchmark --rps (#6211)",
+      "date": "2026-12-27",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6211",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/80c7ee4404d30832d6246ad258a1cd3325a8abea"
     },
     {
       "sha": "87394a14af",
