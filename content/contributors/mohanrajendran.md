@@ -2,9 +2,9 @@
   "title": "mohanrajendran",
   "login": "mohanrajendran",
   "avatar_url": "https://avatars.githubusercontent.com/u/4929558?v=4",
-  "score": 49,
+  "score": 50,
   "commit_count": 24,
-  "review_count": 25,
+  "review_count": 26,
   "repos": [
     "valkey-json",
     "valkey-search"
@@ -204,6 +204,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5522c2430e",
+      "message": "Release parked writers to a time-quota-ignoring holder (#1783) (#1788)",
+      "date": "2026-12-29",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1788",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/5522c2430e6a345cf5e12145bf2b501258d363ac"
+    },
     {
       "sha": "98c6e85551",
       "message": "Reject odd PARAMS counts in FT.AGGREGATE and FT.HYBRID (#1813)",

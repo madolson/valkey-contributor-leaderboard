@@ -2,9 +2,9 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 169,
+  "score": 171,
   "commit_count": 86,
-  "review_count": 83,
+  "review_count": 85,
   "repos": [
     "valkey-admin"
   ],
@@ -699,6 +699,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "47844539b1",
+      "message": "fix(key-browser): add raw mode to the string value editor (#613)",
+      "date": "2026-12-28",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/653",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/47844539b161c3c00ac97ae71e5d355a74598e8b"
+    },
+    {
+      "sha": "657481ac0e",
+      "message": "fix(send-command): reset command index to 0 on send instead of window.length (#647) (#654)",
+      "date": "2026-12-28",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/654",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/657481ac0e84519eeb77dcfd5a6b930330292f48"
+    },
     {
       "sha": "e0a310e1c6",
       "message": "fix: preserve binary Send Command replies (#620)",

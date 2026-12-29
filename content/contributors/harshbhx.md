@@ -2,13 +2,21 @@
   "title": "harshbhx",
   "login": "harshbhx",
   "avatar_url": "https://avatars.githubusercontent.com/u/155092207?v=4",
-  "score": 1,
-  "commit_count": 1,
+  "score": 2,
+  "commit_count": 2,
   "review_count": 0,
   "repos": [
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "d5f143c3f0",
+      "message": "fix(ruby): stop exec and discard from swallowing unrelated errors (#513)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/513",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/d5f143c3f09ebf19603a8ffadf1558a6941b4cfe"
+    },
     {
       "sha": "cc5d7e55c0",
       "message": "fix(ruby): accept an array of keys in lmpop and blmpop (#494)",

@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 146,
+  "score": 152,
   "commit_count": 31,
-  "review_count": 115,
+  "review_count": 121,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -263,6 +263,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0a194ea53d",
+      "message": "fix(core): ignore out-of-range slots in CLUSTER SLOTS and MOVED replies (#8417)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8417",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0a194ea53dd7c5e2acb4b23dcf1eecf64e90857f"
+    },
+    {
+      "sha": "9d4675233d",
+      "message": "fix(ffi): stop printing every failed sync command to stderr (#8400)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9d4675233d49dee8de320419ea16d52ad07e6918"
+    },
+    {
+      "sha": "eb6295acd6",
+      "message": "test(core): fix shared-cluster flakes in cluster_client_tests (#8107)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8107",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/eb6295acd67e6fb84fa8f90bfb34fc4e9238fcab"
+    },
+    {
+      "sha": "d6cda0f4fa",
+      "message": "ci(deps): Bump softprops/action-gh-release from 3.0.6 to 3.1.0 (#606)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/606",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/d6cda0f4fa1064fbffa24ea95b96ef964df3d249"
+    },
+    {
+      "sha": "533605f5f2",
+      "message": "ci(deps): Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 (#604)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/604",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/533605f5f2ff4f2e841999f5acc43da1b4b62e75"
+    },
+    {
+      "sha": "a7d313f6d5",
+      "message": "test: check that OPT_PREFIX reaches every key-taking command (#562)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/562",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a7d313f6d53f994cd256da78fe95156ab92f121c"
+    },
+    {
+      "sha": "1f93282235",
+      "message": "ci(deps): Bump Swatinem/rust-cache from df37377b3192c40600c03a34012e0a8131f55926 to 770a4141d216c808f6a0edd5ce7e70f2a7731e2f (#605)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/605",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/1f93282235976239c33aab7bc63b87e2c287f760"
+    },
+    {
+      "sha": "5b65150b53",
+      "message": "ci(deps): Bump shivammathur/setup-php from 2.40.0 to 2.41.0 (#607)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/607",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/5b65150b538d591858e2a0a0621d3d99e473089c"
+    },
+    {
+      "sha": "1a473c081f",
+      "message": "ci: print the resp-bench run ID (#523)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/523",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1a473c081f451589c0013b0c1539ef597e4029d5"
+    },
+    {
+      "sha": "d5f143c3f0",
+      "message": "fix(ruby): stop exec and discard from swallowing unrelated errors (#513)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/513",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/d5f143c3f09ebf19603a8ffadf1558a6941b4cfe"
+    },
     {
       "sha": "2db4323adc",
       "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",

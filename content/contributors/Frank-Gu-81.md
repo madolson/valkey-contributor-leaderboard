@@ -2,9 +2,9 @@
   "title": "Frank-Gu-81",
   "login": "Frank-Gu-81",
   "avatar_url": "https://avatars.githubusercontent.com/u/93494304?v=4",
-  "score": 104,
+  "score": 105,
   "commit_count": 38,
-  "review_count": 66,
+  "review_count": 67,
   "repos": [
     "valkey-bundle",
     "valkey-ci-agent",
@@ -319,6 +319,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d0e8a0185a",
+      "message": "Validate every field of index schemas loaded from outside the module (#1800)",
+      "date": "2026-12-28",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1800",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d0e8a0185a6ca85031283004f044ddbd8e49b0a9"
+    },
     {
       "sha": "8fe95df384",
       "message": "Fix uninitialized reads and broken tests found by valgrind (#1793)",

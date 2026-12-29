@@ -2,13 +2,29 @@
   "title": "gunreddyg-debug",
   "login": "gunreddyg-debug",
   "avatar_url": "https://avatars.githubusercontent.com/u/308844601?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 9,
+  "commit_count": 9,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "6563f5b634",
+      "message": "test: add e2e tests for Valkey 8.0-9.2 commands and cluster-databases (#263)",
+      "date": "2026-12-29",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/263",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/6563f5b6349b6799b83701400d6fc975d52987e1"
+    },
+    {
+      "sha": "16582244c6",
+      "message": "docs(valkeycompat): add go-redis to valkey-go migration guide (#260)",
+      "date": "2026-12-29",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/260",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/16582244c67f16db561099ba71199e19209afdee"
+    },
     {
       "sha": "eb7b0bc820",
       "message": "feat(valkeycompat): add Valkey 9.2 command APIs, ErrNoScript and XReadArgs.ID (#248)",

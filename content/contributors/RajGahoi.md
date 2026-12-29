@@ -2,14 +2,22 @@
   "title": "RajGahoi",
   "login": "RajGahoi",
   "avatar_url": "https://avatars.githubusercontent.com/u/191273099?v=4",
-  "score": 13,
-  "commit_count": 13,
+  "score": 14,
+  "commit_count": 14,
   "review_count": 0,
   "repos": [
     "valkey-admin",
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "657481ac0e",
+      "message": "fix(send-command): reset command index to 0 on send instead of window.length (#647) (#654)",
+      "date": "2026-12-28",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/654",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/657481ac0e84519eeb77dcfd5a6b930330292f48"
+    },
     {
       "sha": "6557d85055",
       "message": "feat(glide-telemetry): flush metrics on OpenTelemetry shutdown (#7719)",

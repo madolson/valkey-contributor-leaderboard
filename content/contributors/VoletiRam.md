@@ -2,8 +2,8 @@
   "title": "VoletiRam",
   "login": "VoletiRam",
   "avatar_url": "https://avatars.githubusercontent.com/u/90425341?v=4",
-  "score": 71,
-  "commit_count": 27,
+  "score": 72,
+  "commit_count": 28,
   "review_count": 44,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkeymodule-rs"
   ],
   "commit_list": [
+    {
+      "sha": "5522c2430e",
+      "message": "Release parked writers to a time-quota-ignoring holder (#1783) (#1788)",
+      "date": "2026-12-29",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1788",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/5522c2430e6a345cf5e12145bf2b501258d363ac"
+    },
     {
       "sha": "566bcd48c2",
       "message": "Bound per-shard content in FT.SEARCH fan-out  (#1684)",

@@ -2,8 +2,8 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 689,
-  "commit_count": 237,
+  "score": 693,
+  "commit_count": 241,
   "review_count": 452,
   "repos": [
     ".github",
@@ -15,6 +15,38 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "b72cd45997",
+      "message": "test(python): send the unkillable tests' SCRIPT KILL and FUNCTION KILL only to the busy node (#8066)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8066",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b72cd459977acb5aca2c13e0ec876096776c7e40"
+    },
+    {
+      "sha": "0a194ea53d",
+      "message": "fix(core): ignore out-of-range slots in CLUSTER SLOTS and MOVED replies (#8417)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8417",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0a194ea53dd7c5e2acb4b23dcf1eecf64e90857f"
+    },
+    {
+      "sha": "9d4675233d",
+      "message": "fix(ffi): stop printing every failed sync command to stderr (#8400)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8400",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/9d4675233d49dee8de320419ea16d52ad07e6918"
+    },
+    {
+      "sha": "eb6295acd6",
+      "message": "test(core): fix shared-cluster flakes in cluster_client_tests (#8107)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8107",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/eb6295acd67e6fb84fa8f90bfb34fc4e9238fcab"
+    },
     {
       "sha": "2db4323adc",
       "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",

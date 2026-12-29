@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 487,
-  "commit_count": 191,
-  "review_count": 296,
+  "score": 489,
+  "commit_count": 192,
+  "review_count": 297,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -16,6 +16,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "1a473c081f",
+      "message": "ci: print the resp-bench run ID (#523)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/523",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/1a473c081f451589c0013b0c1539ef597e4029d5"
+    },
     {
       "sha": "af38576f60",
       "message": "docs(node): pub/sub decoder and non-UTF-8 messages (#442)",
@@ -1546,6 +1554,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "d5f143c3f0",
+      "message": "fix(ruby): stop exec and discard from swallowing unrelated errors (#513)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/513",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/d5f143c3f09ebf19603a8ffadf1558a6941b4cfe"
+    },
+    {
+      "sha": "7fc95d6c84",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/semgrep.yml from ab360f80e357bc61fd50bec9147a5a7fc1ed1747 to 2db4323adc409d68161b673de86dffd46b802902 (#526)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/526",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/7fc95d6c848d27dbbbf83cbf1e6ed4e032d53083"
+    },
+    {
+      "sha": "9ceab47764",
+      "message": "chore(deps): Bump valkey-io/valkey-glide/.github/workflows/git-secrets-scan.yml from ab360f80e357bc61fd50bec9147a5a7fc1ed1747 to 2db4323adc409d68161b673de86dffd46b802902 (#525)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/525",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/9ceab47764958a0a49d3a37939f6ffa77833f49e"
+    },
+    {
+      "sha": "bd84ade380",
+      "message": "chore(deps): Bump aws-actions/configure-aws-credentials from 6.3.2 to 6.3.3 in the patch-updates group (#524)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/524",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/bd84ade3807571b78f711a796076eb7ec5d8ccea"
+    },
     {
       "sha": "2db4323adc",
       "message": "build(python): stop building the unused PyO3 module into the async wheel (#8367)",

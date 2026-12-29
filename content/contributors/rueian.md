@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 105,
+  "score": 107,
   "commit_count": 9,
-  "review_count": 96,
+  "review_count": 98,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6563f5b634",
+      "message": "test: add e2e tests for Valkey 8.0-9.2 commands and cluster-databases (#263)",
+      "date": "2026-12-29",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/263",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/6563f5b6349b6799b83701400d6fc975d52987e1"
+    },
+    {
+      "sha": "16582244c6",
+      "message": "docs(valkeycompat): add go-redis to valkey-go migration guide (#260)",
+      "date": "2026-12-29",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/260",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/16582244c67f16db561099ba71199e19209afdee"
+    },
     {
       "sha": "9a40bcf1e7",
       "message": "fix: preserve transaction boundaries during ConnLifetime recovery (#251)",

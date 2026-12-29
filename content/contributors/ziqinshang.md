@@ -2,9 +2,9 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 36,
+  "score": 37,
   "commit_count": 1,
-  "review_count": 35,
+  "review_count": 36,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
@@ -20,6 +20,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b72cd45997",
+      "message": "test(python): send the unkillable tests' SCRIPT KILL and FUNCTION KILL only to the busy node (#8066)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8066",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b72cd459977acb5aca2c13e0ec876096776c7e40"
+    },
     {
       "sha": "f373943a1f",
       "message": "ci(python): build the macOS x86_64 wheels on Apple Silicon and test them on Intel (#8323)",

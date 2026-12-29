@@ -2,8 +2,8 @@
   "title": "uintaam",
   "login": "uintaam",
   "avatar_url": "https://avatars.githubusercontent.com/u/295346?v=4",
-  "score": 78,
-  "commit_count": 78,
+  "score": 79,
+  "commit_count": 79,
   "review_count": 0,
   "repos": [
     "valkey-glide",
@@ -11,6 +11,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "a7d313f6d5",
+      "message": "test: check that OPT_PREFIX reaches every key-taking command (#562)",
+      "date": "2026-12-28",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/562",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/a7d313f6d53f994cd256da78fe95156ab92f121c"
+    },
     {
       "sha": "88dcd0ff26",
       "message": "fix(core): fail standalone client creation at once when the server's TLS certificate fails verification (#8350)",

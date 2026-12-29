@@ -2,9 +2,9 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 408,
-  "commit_count": 115,
-  "review_count": 293,
+  "score": 410,
+  "commit_count": 116,
+  "review_count": 294,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "d0e8a0185a",
+      "message": "Validate every field of index schemas loaded from outside the module (#1800)",
+      "date": "2026-12-28",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1800",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/d0e8a0185a6ca85031283004f044ddbd8e49b0a9"
+    },
     {
       "sha": "e528b35de4",
       "message": "Catch uninitialized variables: member-init clang-tidy gate and pattern stack init (#1789)",
@@ -935,6 +943,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "5522c2430e",
+      "message": "Release parked writers to a time-quota-ignoring holder (#1783) (#1788)",
+      "date": "2026-12-29",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1788",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/5522c2430e6a345cf5e12145bf2b501258d363ac"
+    },
     {
       "sha": "8017f0c409",
       "message": "fix(index): number text fields in alias order on every node (#1781)",

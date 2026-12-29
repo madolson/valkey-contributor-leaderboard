@@ -2,9 +2,9 @@
   "title": "adam-fowler",
   "login": "adam-fowler",
   "avatar_url": "https://avatars.githubusercontent.com/u/9382567?v=4",
-  "score": 191,
+  "score": 192,
   "commit_count": 148,
-  "review_count": 43,
+  "review_count": 44,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -1199,6 +1199,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0e96865d78",
+      "message": "Set connected state before writing HELLO (#431)",
+      "date": "2026-12-28",
+      "repo": "valkey-swift",
+      "pr_url": "https://github.com/valkey-io/valkey-swift/pull/431",
+      "commit_url": "https://github.com/valkey-io/valkey-swift/commit/0e96865d78bac9f2cf0bfcbb3cd9e1c5d740de94"
+    },
     {
       "sha": "578b5ea844",
       "message": "Integrate swift-metrics (#392)",
