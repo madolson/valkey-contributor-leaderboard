@@ -2,13 +2,29 @@
   "title": "eliblight",
   "login": "eliblight",
   "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
-  "score": 5,
-  "commit_count": 5,
+  "score": 7,
+  "commit_count": 7,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "8ad19dca40",
+      "message": "Simplify aclSelectorIterator and remove its maybe-uninitialized warning (#6187)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6187",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8ad19dca408c630922f6cf97d4959642704b6827"
+    },
+    {
+      "sha": "8787746062",
+      "message": "Check the string2l result when listing thread ids in the crash report (#6201)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6201",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/878774606247eef6791bb22d7c43bbe002e688c2"
+    },
     {
       "sha": "50110639f6",
       "message": "Fix crash in VM_GetClientInfoById for a client without a connection (#5713)",

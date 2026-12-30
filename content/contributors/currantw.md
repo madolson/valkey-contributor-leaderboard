@@ -2,8 +2,8 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 474,
-  "commit_count": 259,
+  "score": 475,
+  "commit_count": 260,
   "review_count": 215,
   "repos": [
     "valkey-doc",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "bdab930ec4",
+      "message": "build: move CS1573 suppression to `.editorconfig` and document XML doc rules (#761)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/761",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/bdab930ec455493b6104aedccad06f0b9e5f43c3"
+    },
     {
       "sha": "a4451ada27",
       "message": "style(core): fix rustfmt and clippy drift for Rust 1.101 (#8460)",
@@ -2089,6 +2097,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8ba58dde55",
+      "message": "build(deps): bump the patch-updates group with 4 updates (#772)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/772",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/8ba58dde55082989fddf5418e0c8db9fef478f33"
+    },
+    {
+      "sha": "58ed2d86f9",
+      "message": "Bump the patch-updates group with 1 update (#773)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/773",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/58ed2d86f90b7f08e858bf24cae5ac8040793ba0"
+    },
+    {
+      "sha": "273249e3a4",
+      "message": "build(deps): bump tokio from 1.54.2 to 1.55.0 in /rust in the minor-updates group (#775)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/775",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/273249e3a4f12c69181dcd5a49dab7d70ad95732"
+    },
+    {
+      "sha": "43e053fcc2",
+      "message": "build(deps): bump valkey-glide from `16a6c4b` to `2db4323` (#774)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/774",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/43e053fcc2d66e8427e1798fac8538060612b085"
+    },
     {
       "sha": "cc1b197f24",
       "message": "ci: limit rustfmt to the binding's own crate (#769)",

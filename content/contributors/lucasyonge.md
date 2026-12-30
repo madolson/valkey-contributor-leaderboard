@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 38,
+  "score": 40,
   "commit_count": 5,
-  "review_count": 33,
+  "review_count": 35,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a7c3c0d7c2",
+      "message": "Fix bind listening on every interface for values that aren't IPv4 (#112)",
+      "date": "2026-12-29",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/112",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/a7c3c0d7c2dcaffd2e3a2dfb1e9b35fa7032660e"
+    },
+    {
+      "sha": "c5abc0720e",
+      "message": "Parse pipelined client input in place (#105)",
+      "date": "2026-12-29",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/105",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/c5abc0720edc90e46e2397a1b68dc681af1424fb"
+    },
     {
       "sha": "468b744b80",
       "message": "Fail fan-out sum aggregation on failed or invalid sub-requests (#109)",

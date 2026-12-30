@@ -2,8 +2,8 @@
   "title": "Nikhil-Manglore",
   "login": "Nikhil-Manglore",
   "avatar_url": "https://avatars.githubusercontent.com/u/46588759?v=4",
-  "score": 260,
-  "commit_count": 97,
+  "score": 261,
+  "commit_count": 98,
   "review_count": 163,
   "repos": [
     "valkey",
@@ -23,6 +23,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "9987e2bd6e",
+      "message": "Generate release.h in the CMake build folder (#5860)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5860",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9987e2bd6ee2ffa4283f68f968e117a78406ce93"
+    },
     {
       "sha": "2083c425a9",
       "message": "Only rewrite commands.def and fmtargs.h when their content changes (#5861)",

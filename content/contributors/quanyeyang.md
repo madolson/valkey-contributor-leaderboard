@@ -2,9 +2,9 @@
   "title": "quanyeyang",
   "login": "quanyeyang",
   "avatar_url": "https://avatars.githubusercontent.com/u/155656201?v=4",
-  "score": 31,
+  "score": 32,
   "commit_count": 23,
-  "review_count": 8,
+  "review_count": 9,
   "repos": [
     "libvalkey",
     "valkey",
@@ -197,6 +197,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "af9a8f9144",
+      "message": "Fix outdated RDMA startup options and config name in RDMA.md (#6163)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6163",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/af9a8f9144a27e81f0d37445ba4ed0e4427d0ab9"
+    },
     {
       "sha": "b72ba78bf2",
       "message": "Move prepareClientToWrite out of loop for HMGET command (#4831)",

@@ -2,9 +2,9 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 37,
+  "score": 39,
   "commit_count": 1,
-  "review_count": 36,
+  "review_count": 38,
   "repos": [
     "valkey-glide",
     "valkey-glide-ruby"
@@ -20,6 +20,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "0d7b073d4c",
+      "message": "fix(go): return a nil row for each missing GeoPos member (#8508)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8508",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7b073d4c0cc5875d94484f9be55baa69f60080"
+    },
+    {
+      "sha": "dbc129e71d",
+      "message": "test(core): remove the fixed 300 ms sleep from IAM server setup (#8506)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8506",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbc129e71d861f91181a4ed8acc60a712a5a9d29"
+    },
     {
       "sha": "b72cd45997",
       "message": "test(python): send the unkillable tests' SCRIPT KILL and FUNCTION KILL only to the busy node (#8066)",

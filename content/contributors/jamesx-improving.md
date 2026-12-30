@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 604,
+  "score": 608,
   "commit_count": 90,
-  "review_count": 514,
+  "review_count": 518,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fe28e1c5f1",
+      "message": "ci(java): install Corretto instead of Temurin in every setup-java step (#8463)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8463",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fe28e1c5f18c85e69fc6a9c88b66a7a0d9fa6839"
+    },
+    {
+      "sha": "2e4a3748fd",
+      "message": "fix(java): keep SslVerifyMode.INSECURE with a connection timeout and reject a custom HostnameVerifier next to SslOptions in the Jedis compatibility layers (#8398)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8398",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2e4a3748fdc0c377a45c064ac494a252f1e73a7b"
+    },
+    {
+      "sha": "bdab930ec4",
+      "message": "build: move CS1573 suppression to `.editorconfig` and document XML doc rules (#761)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/761",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/bdab930ec455493b6104aedccad06f0b9e5f43c3"
+    },
+    {
+      "sha": "bdab930ec4",
+      "message": "build: move CS1573 suppression to `.editorconfig` and document XML doc rules (#761)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/761",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/bdab930ec455493b6104aedccad06f0b9e5f43c3"
+    },
     {
       "sha": "b72cd45997",
       "message": "test(python): send the unkillable tests' SCRIPT KILL and FUNCTION KILL only to the busy node (#8066)",

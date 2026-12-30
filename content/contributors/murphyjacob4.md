@@ -2,9 +2,9 @@
   "title": "murphyjacob4",
   "login": "murphyjacob4",
   "avatar_url": "https://avatars.githubusercontent.com/u/22739141?v=4",
-  "score": 179,
+  "score": 180,
   "commit_count": 58,
-  "review_count": 121,
+  "review_count": 122,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -478,6 +478,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "dda9128cfd",
+      "message": "Make aof-disable-auto-gc a public config (#5739)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5739",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dda9128cfd7cc3be733dd3a9178cc0ddf925c4bd"
+    },
     {
       "sha": "23212cc2b1",
       "message": "Support aof-integrity-check with bio-aof-offload-enabled (#6095)",

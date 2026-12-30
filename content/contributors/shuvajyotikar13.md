@@ -2,13 +2,21 @@
   "title": "shuvajyotikar13",
   "login": "shuvajyotikar13",
   "avatar_url": "https://avatars.githubusercontent.com/u/33064034?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "a3b46ec5c3",
+      "message": "Replace flaky replication flow-control test with unit test (#5323)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5323",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a3b46ec5c37171cc4ca0f0254d52894e0c6bcc0a"
+    },
     {
       "sha": "a70408edf3",
       "message": "Validate cluster module message lengths before allocation (#5269)",

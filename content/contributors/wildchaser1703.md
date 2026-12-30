@@ -1,0 +1,30 @@
+{
+  "title": "wildchaser1703",
+  "login": "wildchaser1703",
+  "avatar_url": "https://avatars.githubusercontent.com/u/53348090?v=4",
+  "score": 2,
+  "commit_count": 2,
+  "review_count": 0,
+  "repos": [
+    "valkey-glide"
+  ],
+  "commit_list": [
+    {
+      "sha": "0d7b073d4c",
+      "message": "fix(go): return a nil row for each missing GeoPos member (#8508)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8508",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d7b073d4c0cc5875d94484f9be55baa69f60080"
+    },
+    {
+      "sha": "dbc129e71d",
+      "message": "test(core): remove the fixed 300 ms sleep from IAM server setup (#8506)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8506",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/dbc129e71d861f91181a4ed8acc60a712a5a9d29"
+    }
+  ],
+  "review_list": []
+}

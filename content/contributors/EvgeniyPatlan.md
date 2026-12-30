@@ -2,17 +2,26 @@
   "title": "EvgeniyPatlan",
   "login": "EvgeniyPatlan",
   "avatar_url": "https://avatars.githubusercontent.com/u/18436759?v=4",
-  "score": 20,
-  "commit_count": 15,
+  "score": 21,
+  "commit_count": 16,
   "review_count": 5,
   "repos": [
     "valkey",
     "valkey-go",
     "valkey-ldap",
     "valkey-luajit",
+    "valkey-proxy",
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "a7c3c0d7c2",
+      "message": "Fix bind listening on every interface for values that aren't IPv4 (#112)",
+      "date": "2026-12-29",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/112",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/a7c3c0d7c2dcaffd2e3a2dfb1e9b35fa7032660e"
+    },
     {
       "sha": "fc3448ab4c",
       "message": "Don't report tarball builds as dirty when git is installed (#5735)",

@@ -2,9 +2,9 @@
   "title": "eifrah-aws",
   "login": "eifrah-aws",
   "avatar_url": "https://avatars.githubusercontent.com/u/170855270?v=4",
-  "score": 232,
-  "commit_count": 104,
-  "review_count": 128,
+  "score": 235,
+  "commit_count": 105,
+  "review_count": 130,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -15,6 +15,14 @@
     "valkey-test-framework"
   ],
   "commit_list": [
+    {
+      "sha": "5237f75981",
+      "message": "Fix flaky cluster setup: send CLUSTER MEET again after a dropped handshake (#5924)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5924",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5237f75981d663c4be04ac89bcf6d3a9d607f663"
+    },
     {
       "sha": "9ffca7c031",
       "message": "Fix rdb dir-change bgsave test under --log-req-res (#5783)",
@@ -849,6 +857,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9987e2bd6e",
+      "message": "Generate release.h in the CMake build folder (#5860)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5860",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9987e2bd6ee2ffa4283f68f968e117a78406ce93"
+    },
+    {
+      "sha": "9987e2bd6e",
+      "message": "Generate release.h in the CMake build folder (#5860)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5860",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9987e2bd6ee2ffa4283f68f968e117a78406ce93"
+    },
     {
       "sha": "2083c425a9",
       "message": "Only rewrite commands.def and fmtargs.h when their content changes (#5861)",

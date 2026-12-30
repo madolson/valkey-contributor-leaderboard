@@ -2,14 +2,22 @@
   "title": "charsyam",
   "login": "charsyam",
   "avatar_url": "https://avatars.githubusercontent.com/u/439301?v=4",
-  "score": 26,
-  "commit_count": 18,
+  "score": 27,
+  "commit_count": 19,
   "review_count": 8,
   "repos": [
     "valkey",
     "valkey-proxy"
   ],
   "commit_list": [
+    {
+      "sha": "c5abc0720e",
+      "message": "Parse pipelined client input in place (#105)",
+      "date": "2026-12-29",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/105",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/c5abc0720edc90e46e2397a1b68dc681af1424fb"
+    },
     {
       "sha": "b530548717",
       "message": "Fix buffered command payload limit (#96)",

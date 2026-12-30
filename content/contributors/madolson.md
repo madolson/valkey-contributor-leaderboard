@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1235,
+  "score": 1246,
   "commit_count": 339,
-  "review_count": 896,
+  "review_count": 907,
   "repos": [
     ".github",
     "assets",
@@ -2738,6 +2738,94 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "9987e2bd6e",
+      "message": "Generate release.h in the CMake build folder (#5860)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5860",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9987e2bd6ee2ffa4283f68f968e117a78406ce93"
+    },
+    {
+      "sha": "56c332ceeb",
+      "message": "perf(siphash): vectorize 8-byte lowercase in siphash_nocase via SWAR (#6230)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6230",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/56c332ceeb614d01781aabf0fd57dd95752809ee"
+    },
+    {
+      "sha": "dba2cf3d4b",
+      "message": "Fix query buffer limit log reading past the client's buffer (#6107)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6107",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/dba2cf3d4b37d3f61b8cd67368013559bcffcaaa"
+    },
+    {
+      "sha": "c9ff6de1c6",
+      "message": "src/socket.c: fix compiling on macOS < 10.11 (#5552)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5552",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c9ff6de1c617a0d5f903afd16bf516f94b7a4476"
+    },
+    {
+      "sha": "143686c93a",
+      "message": "Build fpconv with -O3 instead of -Os (#6004)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6004",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/143686c93af1decf0f92032af23925d29ca41f3b"
+    },
+    {
+      "sha": "4cf3eb2c63",
+      "message": "Fix flaky manual-takeover resync test: scale dataset under valgrind (#5927)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5927",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4cf3eb2c6354c4b11ab13629ebb981e7c8410e1d"
+    },
+    {
+      "sha": "9f281cdf8c",
+      "message": "Fix flaky replica-migration-slow: NOREPLICAS aborts rebalance on a replica stall (#6134)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6134",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9f281cdf8c6b01e9f35e209e6f485d1f5ab7f8d9"
+    },
+    {
+      "sha": "5237f75981",
+      "message": "Fix flaky cluster setup: send CLUSTER MEET again after a dropped handshake (#5924)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5924",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/5237f75981d663c4be04ac89bcf6d3a9d607f663"
+    },
+    {
+      "sha": "b80b5e07ed",
+      "message": "Fix flaky RESP BGREWRITEAOF test: primary PING hits loading replica (#5947)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5947",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b80b5e07ed1550be631d0908f9ec7edbaf8ddf1c"
+    },
+    {
+      "sha": "af9a8f9144",
+      "message": "Fix outdated RDMA startup options and config name in RDMA.md (#6163)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6163",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/af9a8f9144a27e81f0d37445ba4ed0e4427d0ab9"
+    },
+    {
+      "sha": "8ad19dca40",
+      "message": "Simplify aclSelectorIterator and remove its maybe-uninitialized warning (#6187)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6187",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8ad19dca408c630922f6cf97d4959642704b6827"
+    },
     {
       "sha": "2f51335a6a",
       "message": "Reset per-node slot info before generating slot ranges (#5268)",

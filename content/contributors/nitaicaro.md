@@ -2,8 +2,8 @@
   "title": "nitaicaro",
   "login": "nitaicaro",
   "avatar_url": "https://avatars.githubusercontent.com/u/42576749?v=4",
-  "score": 25,
-  "commit_count": 19,
+  "score": 26,
+  "commit_count": 20,
   "review_count": 6,
   "repos": [
     "valkey",
@@ -11,6 +11,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "88be786fa2",
+      "message": "Prefer forkless over dual channel (#5952)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5952",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/88be786fa23717d248ccc56cbf44bee0730f5916"
+    },
     {
       "sha": "21950fca92",
       "message": "Add blog post for forkless save and full sync (#796)",

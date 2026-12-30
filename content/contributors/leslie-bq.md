@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 152,
+  "score": 154,
   "commit_count": 31,
-  "review_count": 121,
+  "review_count": 123,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -263,6 +263,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fe28e1c5f1",
+      "message": "ci(java): install Corretto instead of Temurin in every setup-java step (#8463)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8463",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fe28e1c5f18c85e69fc6a9c88b66a7a0d9fa6839"
+    },
+    {
+      "sha": "2e4a3748fd",
+      "message": "fix(java): keep SslVerifyMode.INSECURE with a connection timeout and reject a custom HostnameVerifier next to SslOptions in the Jedis compatibility layers (#8398)",
+      "date": "2026-12-29",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8398",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/2e4a3748fdc0c377a45c064ac494a252f1e73a7b"
+    },
     {
       "sha": "0a194ea53d",
       "message": "fix(core): ignore out-of-range slots in CLUSTER SLOTS and MOVED replies (#8417)",

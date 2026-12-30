@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 140,
+  "score": 142,
   "commit_count": 56,
-  "review_count": 84,
+  "review_count": 86,
   "repos": [
     "valkey",
     "valkey-container",
@@ -461,6 +461,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a3b46ec5c3",
+      "message": "Replace flaky replication flow-control test with unit test (#5323)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5323",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a3b46ec5c37171cc4ca0f0254d52894e0c6bcc0a"
+    },
+    {
+      "sha": "c9ff6de1c6",
+      "message": "src/socket.c: fix compiling on macOS < 10.11 (#5552)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5552",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/c9ff6de1c617a0d5f903afd16bf516f94b7a4476"
+    },
     {
       "sha": "fabd20c02d",
       "message": "Count every consumer group in the stream lazyfree effort (#5579)",

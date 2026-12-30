@@ -2,9 +2,9 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 249,
+  "score": 250,
   "commit_count": 55,
-  "review_count": 194,
+  "review_count": 195,
   "repos": [
     "valkey",
     "valkey-container",
@@ -456,6 +456,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "a3b46ec5c3",
+      "message": "Replace flaky replication flow-control test with unit test (#5323)",
+      "date": "2026-12-29",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5323",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a3b46ec5c37171cc4ca0f0254d52894e0c6bcc0a"
+    },
     {
       "sha": "9bf65d1a6a",
       "message": "Prefetch entries in hashtable scan (SCAN, HSCAN, SSCAN, ZSCAN) (#4776)",

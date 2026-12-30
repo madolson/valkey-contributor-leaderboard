@@ -2,13 +2,29 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 171,
-  "commit_count": 86,
+  "score": 173,
+  "commit_count": 88,
   "review_count": 85,
   "repos": [
     "valkey-admin"
   ],
   "commit_list": [
+    {
+      "sha": "ab5953bc5b",
+      "message": "Fix the desktop WebSocket so another local user cannot take it over (#667)",
+      "date": "2026-12-30",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/667",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/ab5953bc5b7dc31c18b72b7b9f453272237b93e9"
+    },
+    {
+      "sha": "d1ee40f31f",
+      "message": "Give each client profile its own clients and cluster records (#666)",
+      "date": "2026-12-29",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/666",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/d1ee40f31f16c38e18ab6714108839ea7331e6cc"
+    },
     {
       "sha": "9e26f49de9",
       "message": "Refactor to one metrics collector per cluster, with collector accounts and an access check for each user (#649)",
