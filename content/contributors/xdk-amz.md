@@ -2,9 +2,9 @@
   "title": "xdk-amz",
   "login": "xdk-amz",
   "avatar_url": "https://avatars.githubusercontent.com/u/202004444?v=4",
-  "score": 67,
+  "score": 69,
   "commit_count": 10,
-  "review_count": 57,
+  "review_count": 59,
   "repos": [
     "valkey",
     "valkey-ci-agent",
@@ -95,6 +95,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3e72f5aef5",
+      "message": "Process pending command batches while scripts yield (#5271)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5271",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3e72f5aef5647a4828caeabe9dada4c57dee93ab"
+    },
+    {
+      "sha": "17942366ee",
+      "message": "Let the bot run its fix, and stop it opening duplicate fixes (#205)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/205",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/17942366ee1c3be81ca9319e169a6b0fe26664ef"
+    },
     {
       "sha": "4f0910f679",
       "message": "Catch what committers keep correcting before the bot opens a fix (#197)",

@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 154,
-  "commit_count": 31,
-  "review_count": 123,
+  "score": 158,
+  "commit_count": 32,
+  "review_count": 126,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "7e2b12a657",
+      "message": "test: skip the WATCH-in-MULTI prefix check only on Valkey 8.0+ (#611)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/611",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/7e2b12a657f37ce671eb6faf10fa1cda58db1534"
+    },
     {
       "sha": "0f79a59211",
       "message": "ci: fix flaky tests and setup failures in the nightly full-matrix run (#591)",
@@ -263,6 +271,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3b7f656c3f",
+      "message": "refactor(core): remove unnecessary `unsafe` code (#763)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/763",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/3b7f656c3f1f27c2a342c3a245ea265fc6c61051"
+    },
+    {
+      "sha": "b791148955",
+      "message": "feat(config): default `refreshTopologyFromInitialNodes` to `true` (#779)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/779",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b79114895536a6f38f36117ba23929243b43516c"
+    },
+    {
+      "sha": "0caafd7efd",
+      "message": "chore(deps): bump valkey-glide to fe28e1c5f (#608)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/608",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0caafd7efd7291745cc58eb0b13ba287e98b1843"
+    },
     {
       "sha": "fe28e1c5f1",
       "message": "ci(java): install Corretto instead of Temurin in every setup-java step (#8463)",

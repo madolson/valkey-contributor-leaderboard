@@ -2,8 +2,8 @@
   "title": "yanamolo",
   "login": "yanamolo",
   "avatar_url": "https://avatars.githubusercontent.com/u/59420437?v=4",
-  "score": 24,
-  "commit_count": 23,
+  "score": 25,
+  "commit_count": 24,
   "review_count": 1,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "3bba8279fc",
+      "message": "Stale PRs CI: Ask Claude about stale PRs, check its citations, and add a dry run (#191)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/191",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/3bba8279fc2423ef7e10c58078836d3aba6f5bc3"
+    },
     {
       "sha": "7221fd4fd2",
       "message": "Clamp freshnodes in clusterSendPing so the send block is not undersized (#6104)",

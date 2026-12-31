@@ -2,9 +2,9 @@
   "title": "BCathcart",
   "login": "BCathcart",
   "avatar_url": "https://avatars.githubusercontent.com/u/31714723?v=4",
-  "score": 196,
+  "score": 197,
   "commit_count": 49,
-  "review_count": 147,
+  "review_count": 148,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -407,6 +407,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "cc1a5d6a60",
+      "message": "test: retry FT.INFO while replica is loading in test_rdb_load_error_cleanup (#1932)",
+      "date": "2026-12-31",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1932",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/cc1a5d6a601b2ef5a3e21e8735855d393ae8190b"
+    },
     {
       "sha": "8017f0c409",
       "message": "fix(index): number text fields in alias order on every node (#1781)",

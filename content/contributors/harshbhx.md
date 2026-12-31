@@ -2,13 +2,21 @@
   "title": "harshbhx",
   "login": "harshbhx",
   "avatar_url": "https://avatars.githubusercontent.com/u/155092207?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "dbb6048f94",
+      "message": "fix(ruby): raise Valkey errors for closing and unknown core error codes (#527)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/527",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/dbb6048f94231a23e9b35927969a96ac387eff85"
+    },
     {
       "sha": "d5f143c3f0",
       "message": "fix(ruby): stop exec and discard from swallowing unrelated errors (#513)",

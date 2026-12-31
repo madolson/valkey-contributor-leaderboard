@@ -2,8 +2,8 @@
   "title": "allenss-amazon",
   "login": "allenss-amazon",
   "avatar_url": "https://avatars.githubusercontent.com/u/179737276?v=4",
-  "score": 410,
-  "commit_count": 116,
+  "score": 411,
+  "commit_count": 117,
   "review_count": 294,
   "repos": [
     "valkey",
@@ -13,6 +13,14 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "cc1a5d6a60",
+      "message": "test: retry FT.INFO while replica is loading in test_rdb_load_error_cleanup (#1932)",
+      "date": "2026-12-31",
+      "repo": "valkey-search",
+      "pr_url": "https://github.com/valkey-io/valkey-search/pull/1932",
+      "commit_url": "https://github.com/valkey-io/valkey-search/commit/cc1a5d6a601b2ef5a3e21e8735855d393ae8190b"
+    },
     {
       "sha": "d0e8a0185a",
       "message": "Validate every field of index schemas loaded from outside the module (#1800)",

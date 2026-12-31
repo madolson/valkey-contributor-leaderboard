@@ -2,8 +2,8 @@
   "title": "rainsupreme",
   "login": "rainsupreme",
   "avatar_url": "https://avatars.githubusercontent.com/u/20649182?v=4",
-  "score": 250,
-  "commit_count": 55,
+  "score": 251,
+  "commit_count": 56,
   "review_count": 195,
   "repos": [
     "valkey",
@@ -14,6 +14,14 @@
     "valkey-skills"
   ],
   "commit_list": [
+    {
+      "sha": "6b810b7c93",
+      "message": "Fix LeakSanitizer exit hang in tests caused by unconditional SIGCONT (#5136)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5136",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6b810b7c93c2a38c2c70654787792ec8cad93723"
+    },
     {
       "sha": "2f51335a6a",
       "message": "Reset per-node slot info before generating slot ranges (#5268)",

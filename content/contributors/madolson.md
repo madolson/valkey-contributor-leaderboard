@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1246,
-  "commit_count": 339,
-  "review_count": 907,
+  "score": 1250,
+  "commit_count": 341,
+  "review_count": 909,
   "repos": [
     ".github",
     "assets",
@@ -24,6 +24,22 @@
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "8cca7e2838",
+      "message": "Don't log async pushes as the next command's reply (#6296)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6296",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8cca7e2838ce0d60c7584924cdb16528ce50ccbf"
+    },
+    {
+      "sha": "624c392e9c",
+      "message": "Detect reply-schema failures re-raised by the pool, and runner shutdowns (#196)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/196",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/624c392e9c057438c93aecff74f9eb9966123a6d"
+    },
     {
       "sha": "3b5625790b",
       "message": "Document cluster-replica-priority in the Replica rank section (#5989)",
@@ -2745,6 +2761,54 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5860",
       "commit_url": "https://github.com/valkey-io/valkey/commit/9987e2bd6ee2ffa4283f68f968e117a78406ce93"
+    },
+    {
+      "sha": "6b810b7c93",
+      "message": "Fix LeakSanitizer exit hang in tests caused by unconditional SIGCONT (#5136)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5136",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6b810b7c93c2a38c2c70654787792ec8cad93723"
+    },
+    {
+      "sha": "93f96ac64d",
+      "message": "Wait for config epochs to settle before migrating slot 0 back in test (#6276)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6276",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/93f96ac64d0766d7f72b6421d428063cca4d8915"
+    },
+    {
+      "sha": "3e72f5aef5",
+      "message": "Process pending command batches while scripts yield (#5271)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5271",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3e72f5aef5647a4828caeabe9dada4c57dee93ab"
+    },
+    {
+      "sha": "50bc688383",
+      "message": "Use the default cluster node timeout in the hashexpire cluster tests (#6071)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6071",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/50bc6883834e639c3f0ea8b94691b294e9b7878a"
+    },
+    {
+      "sha": "982d89456a",
+      "message": "Retry test client connects that report address already in use (#6227)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6227",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/982d89456a9721455b2ebfc3ba4509a9df3a2967"
+    },
+    {
+      "sha": "6a52786ffd",
+      "message": "Fix aof-disable-auto-gc history test on Tcl 8.5 (#6274)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6274",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/6a52786ffda98921c2490c7fed0eeb92b479ef87"
     },
     {
       "sha": "56c332ceeb",

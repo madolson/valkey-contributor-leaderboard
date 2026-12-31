@@ -2,9 +2,9 @@
   "title": "Aryex",
   "login": "Aryex",
   "avatar_url": "https://avatars.githubusercontent.com/u/35547559?v=4",
-  "score": 489,
+  "score": 490,
   "commit_count": 192,
-  "review_count": 297,
+  "review_count": 298,
   "repos": [
     "spring-data-valkey",
     "valkey-doc",
@@ -1554,6 +1554,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e1ff13f1e1",
+      "message": "chore(deps): bump valkey-glide submodule to fe28e1c (#528)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/528",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/e1ff13f1e11cd08ba104ba0e5fceb3c014c047fd"
+    },
     {
       "sha": "d5f143c3f0",
       "message": "fix(ruby): stop exec and discard from swallowing unrelated errors (#513)",

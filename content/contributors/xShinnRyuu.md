@@ -2,9 +2,9 @@
   "title": "xShinnRyuu",
   "login": "xShinnRyuu",
   "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
-  "score": 698,
-  "commit_count": 243,
-  "review_count": 455,
+  "score": 705,
+  "commit_count": 247,
+  "review_count": 458,
   "repos": [
     ".github",
     "spring-data-valkey",
@@ -15,6 +15,38 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "1921a1cb79",
+      "message": "fix(core): keep every root certificate when an entry lacks a trailing newline (#8566)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8566",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1921a1cb79ea818a1e378012e785925226ed1ddd"
+    },
+    {
+      "sha": "fb49ef5123",
+      "message": "perf(core): return an HGETALL map as is when it needs no conversion (#8408)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8408",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb49ef5123d723794753c9c4849ca63067e73f78"
+    },
+    {
+      "sha": "0caafd7efd",
+      "message": "chore(deps): bump valkey-glide to fe28e1c5f (#608)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/608",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/0caafd7efd7291745cc58eb0b13ba287e98b1843"
+    },
+    {
+      "sha": "e1ff13f1e1",
+      "message": "chore(deps): bump valkey-glide submodule to fe28e1c (#528)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/528",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/e1ff13f1e11cd08ba104ba0e5fceb3c014c047fd"
+    },
     {
       "sha": "fe28e1c5f1",
       "message": "ci(java): install Corretto instead of Temurin in every setup-java step (#8463)",
@@ -1961,6 +1993,158 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7cce096db3",
+      "message": "build(deps): bump the patch-updates group across 8 directories with 13 updates (#8601)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8601",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7cce096db3388b480dc9d6a6d314ed368a5aee2d"
+    },
+    {
+      "sha": "e9df19a86d",
+      "message": "fix(core): return a TypeError for invalid UTF-8 in LOLWUT bulk replies (#8509)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e9df19a86d1f9d8de8958db998f197630a539a86"
+    },
+    {
+      "sha": "0d743eb747",
+      "message": "build(deps): bump rand from 0.8.8 to 0.10.3 in /benchmarks/rust (#7228)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7228",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/0d743eb747e1f92e2cdc783801adca9124a0e0b6"
+    },
+    {
+      "sha": "92726b6038",
+      "message": "build(deps): bump tokio-retry2 from 0.6.2 to 0.9.1 in /glide-core (#7220)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7220",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/92726b603828bb98c4ad1b0955587bb03f183ed3"
+    },
+    {
+      "sha": "ba9e2f6637",
+      "message": "build(deps): bump lru from 0.18.4 to 0.19.3 in /glide-core/redis-rs (#7480)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7480",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ba9e2f66378d2d98762e80d4eda14ecd796a46ba"
+    },
+    {
+      "sha": "a11b631e2a",
+      "message": "build(deps): bump the minor-updates group across 1 directory with 8 updates (#7327)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7327",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a11b631e2aece9d9c1c95f5cccd6444bbdbc9115"
+    },
+    {
+      "sha": "f60d20fe8c",
+      "message": "build(deps): bump rand from 0.8.6 to 0.10.3 in /glide-logger (#7229)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7229",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/f60d20fe8c0924bbf9ea2a26305a5a2b0c8f4dfb"
+    },
+    {
+      "sha": "368f9f9e6f",
+      "message": "build(deps): bump tracing from 0.1.44 to 0.1.45 in /node/rust-client in the patch-updates group across 1 directory (#8521)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8521",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/368f9f9e6f439069c9aeaca40cc0d84b0f2704c6"
+    },
+    {
+      "sha": "ef89071e5a",
+      "message": "build(deps): bump aws-actions/configure-aws-credentials from 4.3.1 to 6.3.3 (#8475)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8475",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/ef89071e5a532e983cb4dcc2477bb2a9d49647f7"
+    },
+    {
+      "sha": "bcc400832b",
+      "message": "build(deps-dev): bump es-toolkit from 1.47.0 to 1.54.0 in /node/rust-client in the npm_and_yarn group across 1 directory (#8409)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8409",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcc400832bb5f8ed1f2f712adcf5ac3bdcc08009"
+    },
+    {
+      "sha": "b50651fd4b",
+      "message": "build(deps-dev): bump @napi-rs/cli from 3.11.1 to 3.12.0 in /node in the minor-updates group across 1 directory (#8256)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8256",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/b50651fd4be503daff22e4b6b120ac45d84b9df4"
+    },
+    {
+      "sha": "8006b20968",
+      "message": "build(deps-dev): bump the patch-updates group across 1 directory with 2 updates (#8387)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8387",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8006b2096879023c56630908f8c97d9d567847fe"
+    },
+    {
+      "sha": "1ccd864d65",
+      "message": "build(deps-dev): bump @types/node from 26.6.11 to 26.6.12 in /node/pm-and-types-tests/depend-on-glide-dependent in the patch-updates group across 1 directory (#8389)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8389",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1ccd864d65899479935be79563b0ac52872a01b4"
+    },
+    {
+      "sha": "8030593ec3",
+      "message": "build(deps): bump the minor-updates group across 1 directory with 3 updates (#8522)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8522",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8030593ec34cd6c9dee2671ac0809304e3c6395f"
+    },
+    {
+      "sha": "fcbdd0073d",
+      "message": "build(deps): bump the minor-updates group across 3 directories with 2 updates (#8523)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8523",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fcbdd0073d386a1501295793e57b67bed54da7fd"
+    },
+    {
+      "sha": "79035927d6",
+      "message": "build(deps): bump tracing-subscriber from 0.3.23 to 0.3.24 in /java in the patch-updates group across 1 directory (#8520)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8520",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/79035927d6dcdc1ff629196c0a959fbe25c01bf8"
+    },
+    {
+      "sha": "e3c0c517b5",
+      "message": "build(deps): bump Swatinem/rust-cache from e18b497796c12c097a38f9edb9d0641fb99eee32 to 770a4141d216c808f6a0edd5ce7e70f2a7731e2f (#8476)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8476",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e3c0c517b53a0d9cb44ee01638fc32932c90251c"
+    },
+    {
+      "sha": "b791148955",
+      "message": "feat(config): default `refreshTopologyFromInitialNodes` to `true` (#779)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/779",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/b79114895536a6f38f36117ba23929243b43516c"
+    },
+    {
+      "sha": "6f9ea4f305",
+      "message": "fix(packaging): report the release version in the Valkey.Glide assembly (#757)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/757",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6f9ea4f3052e85de9b8281b404a9184910b60623"
+    },
     {
       "sha": "0d7b073d4c",
       "message": "fix(go): return a nil row for each missing GeoPos member (#8508)",

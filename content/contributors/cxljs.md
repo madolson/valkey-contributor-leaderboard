@@ -2,8 +2,8 @@
   "title": "cxljs",
   "login": "cxljs",
   "avatar_url": "https://avatars.githubusercontent.com/u/24987055?v=4",
-  "score": 12,
-  "commit_count": 12,
+  "score": 13,
+  "commit_count": 13,
   "review_count": 0,
   "repos": [
     "libvalkey",
@@ -13,6 +13,14 @@
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "7bcd054bce",
+      "message": "Fix backend fd past max-connection and endless pool waits (#107)",
+      "date": "2026-12-30",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/107",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/7bcd054bceb7340c51f2e8269b5419a88b4fb714"
+    },
     {
       "sha": "bd96d32062",
       "message": "Try the last good topology source first in refresh cycles (#29)",

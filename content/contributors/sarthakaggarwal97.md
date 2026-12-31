@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 522,
-  "commit_count": 161,
-  "review_count": 361,
+  "score": 525,
+  "commit_count": 162,
+  "review_count": 363,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -19,6 +19,14 @@
     "valkey-release-automation"
   ],
   "commit_list": [
+    {
+      "sha": "17942366ee",
+      "message": "Let the bot run its fix, and stop it opening duplicate fixes (#205)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/205",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/17942366ee1c3be81ca9319e169a6b0fe26664ef"
+    },
     {
       "sha": "860c93cc7d",
       "message": "Fix three faults seen in the bot's live runs (#201)",
@@ -1309,6 +1317,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "624c392e9c",
+      "message": "Detect reply-schema failures re-raised by the pool, and runner shutdowns (#196)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/196",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/624c392e9c057438c93aecff74f9eb9966123a6d"
+    },
+    {
+      "sha": "3bba8279fc",
+      "message": "Stale PRs CI: Ask Claude about stale PRs, check its citations, and add a dry run (#191)",
+      "date": "2026-12-30",
+      "repo": "valkey-ci-agent",
+      "pr_url": "https://github.com/valkey-io/valkey-ci-agent/pull/191",
+      "commit_url": "https://github.com/valkey-io/valkey-ci-agent/commit/3bba8279fc2423ef7e10c58078836d3aba6f5bc3"
+    },
     {
       "sha": "46637576d9",
       "message": "valkey-benchmark: fix out-of-bounds pick for notify-keyspace-events (#5979)",

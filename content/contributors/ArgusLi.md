@@ -2,8 +2,8 @@
   "title": "ArgusLi",
   "login": "ArgusLi",
   "avatar_url": "https://avatars.githubusercontent.com/u/43020525?v=4",
-  "score": 173,
-  "commit_count": 88,
+  "score": 175,
+  "commit_count": 90,
   "review_count": 85,
   "repos": [
     "valkey-admin"
@@ -16,6 +16,22 @@
       "repo": "valkey-admin",
       "pr_url": "https://github.com/valkey-io/valkey-admin/pull/667",
       "commit_url": "https://github.com/valkey-io/valkey-admin/commit/ab5953bc5b7dc31c18b72b7b9f453272237b93e9"
+    },
+    {
+      "sha": "252f0ba3c7",
+      "message": "fix: refuse list saves when the list changed after load (#670)",
+      "date": "2026-12-30",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/670",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/252f0ba3c7306759b52e15fedc37bacc9e4f701a"
+    },
+    {
+      "sha": "144e2fc78b",
+      "message": "Add clamp to collector window dates (#669)",
+      "date": "2026-12-30",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/669",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/144e2fc78bad02ebfb7283e7a3c6b0418ece390d"
     },
     {
       "sha": "d1ee40f31f",

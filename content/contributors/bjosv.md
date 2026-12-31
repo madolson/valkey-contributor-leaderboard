@@ -2,8 +2,8 @@
   "title": "bjosv",
   "login": "bjosv",
   "avatar_url": "https://avatars.githubusercontent.com/u/60651423?v=4",
-  "score": 390,
-  "commit_count": 167,
+  "score": 394,
+  "commit_count": 171,
   "review_count": 223,
   "repos": [
     "libvalkey",
@@ -13,6 +13,38 @@
     "valkey-operator"
   ],
   "commit_list": [
+    {
+      "sha": "bb2e5ca621",
+      "message": "Fix errors in the documentation (#408)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/408",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/bb2e5ca6211ab4579892b2e552c105a0116884c8"
+    },
+    {
+      "sha": "16cc52fe25",
+      "message": "Fix use-after-free in cluster MOVED handling when a node resets (#405)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/405",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/16cc52fe2587af7799836093645ef339742486bf"
+    },
+    {
+      "sha": "cf1d80afee",
+      "message": "Fix the c-ares channel type for c-ares before 1.20 (#399)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/399",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/cf1d80afeeee91fbfd1bda84795256345e38eed4"
+    },
+    {
+      "sha": "93e8e570ec",
+      "message": "Fix the async command timer start and timeout changes (#397)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/397",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/93e8e570ec1dca98602b51c6efe7ed6df715c59b"
+    },
     {
       "sha": "87394a14af",
       "message": "Release 0.6.0",

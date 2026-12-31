@@ -2,14 +2,23 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 39,
-  "commit_count": 1,
-  "review_count": 38,
+  "score": 41,
+  "commit_count": 2,
+  "review_count": 39,
   "repos": [
     "valkey-glide",
+    "valkey-glide-csharp",
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "6f9ea4f305",
+      "message": "fix(packaging): report the release version in the Valkey.Glide assembly (#757)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/757",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6f9ea4f3052e85de9b8281b404a9184910b60623"
+    },
     {
       "sha": "9495ff9a84",
       "message": "fix(node): deliver non-UTF-8 pub/sub messages and add a pub/sub decoder (#8285)",
@@ -20,6 +29,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "fb49ef5123",
+      "message": "perf(core): return an HGETALL map as is when it needs no conversion (#8408)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8408",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb49ef5123d723794753c9c4849ca63067e73f78"
+    },
     {
       "sha": "0d7b073d4c",
       "message": "fix(go): return a nil row for each missing GeoPos member (#8508)",

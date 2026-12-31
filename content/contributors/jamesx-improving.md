@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 608,
+  "score": 612,
   "commit_count": 90,
-  "review_count": 518,
+  "review_count": 522,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "1921a1cb79",
+      "message": "fix(core): keep every root certificate when an entry lacks a trailing newline (#8566)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8566",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/1921a1cb79ea818a1e378012e785925226ed1ddd"
+    },
+    {
+      "sha": "fb49ef5123",
+      "message": "perf(core): return an HGETALL map as is when it needs no conversion (#8408)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8408",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fb49ef5123d723794753c9c4849ca63067e73f78"
+    },
+    {
+      "sha": "3b7f656c3f",
+      "message": "refactor(core): remove unnecessary `unsafe` code (#763)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/763",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/3b7f656c3f1f27c2a342c3a245ea265fc6c61051"
+    },
+    {
+      "sha": "dbb6048f94",
+      "message": "fix(ruby): raise Valkey errors for closing and unknown core error codes (#527)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide-ruby",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-ruby/pull/527",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-ruby/commit/dbb6048f94231a23e9b35927969a96ac387eff85"
+    },
     {
       "sha": "fe28e1c5f1",
       "message": "ci(java): install Corretto instead of Temurin in every setup-java step (#8463)",

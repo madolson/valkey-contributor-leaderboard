@@ -2,13 +2,21 @@
   "title": "wildchaser1703",
   "login": "wildchaser1703",
   "avatar_url": "https://avatars.githubusercontent.com/u/53348090?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "e9df19a86d",
+      "message": "fix(core): return a TypeError for invalid UTF-8 in LOLWUT bulk replies (#8509)",
+      "date": "2026-12-30",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8509",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e9df19a86d1f9d8de8958db998f197630a539a86"
+    },
     {
       "sha": "0d7b073d4c",
       "message": "fix(go): return a nil row for each missing GeoPos member (#8508)",

@@ -2,14 +2,23 @@
   "title": "gibkim",
   "login": "gibkim",
   "avatar_url": "https://avatars.githubusercontent.com/u/86421130?v=4",
-  "score": 9,
-  "commit_count": 9,
+  "score": 10,
+  "commit_count": 10,
   "review_count": 0,
   "repos": [
+    "valkey",
     "valkey-glide",
     "valkey-glide-docs"
   ],
   "commit_list": [
+    {
+      "sha": "3e72f5aef5",
+      "message": "Process pending command batches while scripts yield (#5271)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5271",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3e72f5aef5647a4828caeabe9dada4c57dee93ab"
+    },
     {
       "sha": "d3bff25861",
       "message": "ci(docs): detect MDX formatting drift (#412)",

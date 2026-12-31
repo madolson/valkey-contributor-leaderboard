@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1404,
+  "score": 1413,
   "commit_count": 165,
-  "review_count": 1239,
+  "review_count": 1248,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1343,6 +1343,86 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "bb2e5ca621",
+      "message": "Fix errors in the documentation (#408)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/408",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/bb2e5ca6211ab4579892b2e552c105a0116884c8"
+    },
+    {
+      "sha": "bb2e5ca621",
+      "message": "Fix errors in the documentation (#408)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/408",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/bb2e5ca6211ab4579892b2e552c105a0116884c8"
+    },
+    {
+      "sha": "16cc52fe25",
+      "message": "Fix use-after-free in cluster MOVED handling when a node resets (#405)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/405",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/16cc52fe2587af7799836093645ef339742486bf"
+    },
+    {
+      "sha": "cf1d80afee",
+      "message": "Fix the c-ares channel type for c-ares before 1.20 (#399)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/399",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/cf1d80afeeee91fbfd1bda84795256345e38eed4"
+    },
+    {
+      "sha": "93e8e570ec",
+      "message": "Fix the async command timer start and timeout changes (#397)",
+      "date": "2026-12-30",
+      "repo": "libvalkey",
+      "pr_url": "https://github.com/valkey-io/libvalkey/pull/397",
+      "commit_url": "https://github.com/valkey-io/libvalkey/commit/93e8e570ec1dca98602b51c6efe7ed6df715c59b"
+    },
+    {
+      "sha": "509293c5be",
+      "message": "Fix valkey-cli staying in transaction state after EXEC with conditions (#6219)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6219",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/509293c5be4e49fa1a626bb1d6e3584474da23f7"
+    },
+    {
+      "sha": "8cca7e2838",
+      "message": "Don't log async pushes as the next command's reply (#6296)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6296",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/8cca7e2838ce0d60c7584924cdb16528ce50ccbf"
+    },
+    {
+      "sha": "50bc688383",
+      "message": "Use the default cluster node timeout in the hashexpire cluster tests (#6071)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6071",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/50bc6883834e639c3f0ea8b94691b294e9b7878a"
+    },
+    {
+      "sha": "46ad2ca26f",
+      "message": "Add enable-script-debug config and disable SCRIPT DEBUG by default (#6207)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6207",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/46ad2ca26fea3ea78babd1f2254d6a4972f89a55"
+    },
+    {
+      "sha": "b422e072fe",
+      "message": "Deflake replica reply tests by waiting for warning logs (#6249)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6249",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b422e072fe5b79b50108d502434669af20908509"
+    },
     {
       "sha": "9cee125d69",
       "message": "Document server_mode INFO field and clarify redis_version (#6198)",

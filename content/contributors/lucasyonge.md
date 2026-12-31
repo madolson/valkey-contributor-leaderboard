@@ -2,9 +2,9 @@
   "title": "lucasyonge",
   "login": "lucasyonge",
   "avatar_url": "https://avatars.githubusercontent.com/u/198354786?v=4",
-  "score": 40,
+  "score": 43,
   "commit_count": 5,
-  "review_count": 35,
+  "review_count": 38,
   "repos": [
     "valkey",
     "valkey-container",
@@ -55,6 +55,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7bcd054bce",
+      "message": "Fix backend fd past max-connection and endless pool waits (#107)",
+      "date": "2026-12-30",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/107",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/7bcd054bceb7340c51f2e8269b5419a88b4fb714"
+    },
+    {
+      "sha": "a569955230",
+      "message": "Add pluggable allocator backend (valkey-style zmalloc) with libc / jemalloc / tcmalloc (#114)",
+      "date": "2026-12-30",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/114",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/a5699552302420951aadb74f48315ffa4e96bf79"
+    },
+    {
+      "sha": "a569955230",
+      "message": "Add pluggable allocator backend (valkey-style zmalloc) with libc / jemalloc / tcmalloc (#114)",
+      "date": "2026-12-30",
+      "repo": "valkey-proxy",
+      "pr_url": "https://github.com/valkey-io/valkey-proxy/pull/114",
+      "commit_url": "https://github.com/valkey-io/valkey-proxy/commit/a5699552302420951aadb74f48315ffa4e96bf79"
+    },
     {
       "sha": "a7c3c0d7c2",
       "message": "Fix bind listening on every interface for values that aren't IPv4 (#112)",

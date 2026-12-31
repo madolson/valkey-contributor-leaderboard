@@ -2,13 +2,21 @@
   "title": "Aditi566",
   "login": "Aditi566",
   "avatar_url": "https://avatars.githubusercontent.com/u/54439624?v=4",
-  "score": 2,
-  "commit_count": 2,
+  "score": 3,
+  "commit_count": 3,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "b422e072fe",
+      "message": "Deflake replica reply tests by waiting for warning logs (#6249)",
+      "date": "2026-12-30",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6249",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b422e072fe5b79b50108d502434669af20908509"
+    },
     {
       "sha": "054d28b859",
       "message": "Avoid overlapping memory peaks in large-memory unit tests (#6133)",
