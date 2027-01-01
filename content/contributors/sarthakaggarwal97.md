@@ -2,9 +2,9 @@
   "title": "sarthakaggarwal97",
   "login": "sarthakaggarwal97",
   "avatar_url": "https://avatars.githubusercontent.com/u/25262500?v=4",
-  "score": 525,
+  "score": 527,
   "commit_count": 162,
-  "review_count": 363,
+  "review_count": 365,
   "repos": [
     "valkey",
     "valkey-bundle",
@@ -1317,6 +1317,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "030c62c919",
+      "message": "Rename client flag replica to replica_or_monitor (#4399)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4399",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/030c62c9195164227543d99d7b6bc02311f184a6"
+    },
+    {
+      "sha": "9b8bfb3bd7",
+      "message": "Fix small defects in the gtest unit tests (#6261)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6261",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9b8bfb3bd791a7fdb1683d95741ff2aa534b6212"
+    },
     {
       "sha": "624c392e9c",
       "message": "Detect reply-schema failures re-raised by the pool, and runner shutdowns (#196)",

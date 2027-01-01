@@ -2,9 +2,9 @@
   "title": "CodingDutchman",
   "login": "CodingDutchman",
   "avatar_url": "https://avatars.githubusercontent.com/u/8643325?v=4",
-  "score": 7,
+  "score": 10,
   "commit_count": 3,
-  "review_count": 4,
+  "review_count": 7,
   "repos": [
     "valkey-admin"
   ],
@@ -35,6 +35,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "165a872a21",
+      "message": "Update to 1.5.1 (#675)",
+      "date": "2026-12-31",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/675",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/165a872a21a10b79ad78b0babd2fc1256bcb4b1d"
+    },
+    {
+      "sha": "5243ae66b8",
+      "message": "Fix shipped Docker examples to use loopback only (#674)",
+      "date": "2026-12-31",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/674",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/5243ae66b88e703b9cbef4e60c61e5c048ac1b51"
+    },
+    {
+      "sha": "65072faed9",
+      "message": "Fix peer address auth limit (#673)",
+      "date": "2026-12-31",
+      "repo": "valkey-admin",
+      "pr_url": "https://github.com/valkey-io/valkey-admin/pull/673",
+      "commit_url": "https://github.com/valkey-io/valkey-admin/commit/65072faed9a90b6b679bc374457bb81b696808e2"
+    },
     {
       "sha": "ab5953bc5b",
       "message": "Fix the desktop WebSocket so another local user cannot take it over (#667)",

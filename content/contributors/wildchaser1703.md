@@ -2,13 +2,29 @@
   "title": "wildchaser1703",
   "login": "wildchaser1703",
   "avatar_url": "https://avatars.githubusercontent.com/u/53348090?v=4",
-  "score": 3,
-  "commit_count": 3,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-glide"
   ],
   "commit_list": [
+    {
+      "sha": "371494ae68",
+      "message": "fix(python): reject custom address resolvers in client pools (#8510)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8510",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371494ae68fcc1359df00c0c75cc60a7e71856ff"
+    },
+    {
+      "sha": "4e86622531",
+      "message": "fix(go): prevent GeoSearch from panicking with empty info options (#8507)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4e86622531a64e87bf462d61d047d577ecd6f3d5"
+    },
     {
       "sha": "e9df19a86d",
       "message": "fix(core): return a TypeError for invalid UTF-8 in LOLWUT bulk replies (#8509)",

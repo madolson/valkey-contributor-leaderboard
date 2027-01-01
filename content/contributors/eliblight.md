@@ -2,13 +2,21 @@
   "title": "eliblight",
   "login": "eliblight",
   "avatar_url": "https://avatars.githubusercontent.com/u/7364086?v=4",
-  "score": 7,
-  "commit_count": 7,
+  "score": 8,
+  "commit_count": 8,
   "review_count": 0,
   "repos": [
     "valkey"
   ],
   "commit_list": [
+    {
+      "sha": "3ed3e21eb7",
+      "message": "Check the string of a call reply in VM_CreateStringFromCallReply (#6204)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6204",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3ed3e21eb7450ed826e886324ca8a0eff85e4aba"
+    },
     {
       "sha": "8ad19dca40",
       "message": "Simplify aclSelectorIterator and remove its maybe-uninitialized warning (#6187)",

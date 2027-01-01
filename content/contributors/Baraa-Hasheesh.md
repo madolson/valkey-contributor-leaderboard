@@ -2,15 +2,23 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 142,
-  "commit_count": 56,
-  "review_count": 86,
+  "score": 145,
+  "commit_count": 57,
+  "review_count": 88,
   "repos": [
     "valkey",
     "valkey-container",
     "valkey-perf-benchmark"
   ],
   "commit_list": [
+    {
+      "sha": "7d8e6832a8",
+      "message": "Don't exit a disk-loading replica when a dual-channel sync is cancelled during the RDB load (#5433)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5433",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7d8e6832a8d625bcd8f0a557e04212d4cf19b309"
+    },
     {
       "sha": "0da2be59b1",
       "message": "Update `CLUSTER HELP` command (#5347)",
@@ -461,6 +469,22 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e8741abf9d",
+      "message": "Restore script-mode error priority before cluster checks (#5731)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5731",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e8741abf9d0e225fd24a7c2a54980e70f608b82e"
+    },
+    {
+      "sha": "030c62c919",
+      "message": "Rename client flag replica to replica_or_monitor (#4399)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4399",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/030c62c9195164227543d99d7b6bc02311f184a6"
+    },
     {
       "sha": "a3b46ec5c3",
       "message": "Replace flaky replication flow-control test with unit test (#5323)",

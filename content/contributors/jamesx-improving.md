@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 612,
+  "score": 630,
   "commit_count": 90,
-  "review_count": 522,
+  "review_count": 540,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -735,6 +735,150 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "bc5c11bc13",
+      "message": "fix(go): add Unwrap to BatchError (#8575)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8575",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bc5c11bc13687310f6d9468d583c283598d8bd79"
+    },
+    {
+      "sha": "8456fa63e3",
+      "message": "fix(java): stop routed requests with an IPv6 address or an empty or null slot key from running on every node (#8568)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8568",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8456fa63e3372f1e8dea54543fd83a50eea35f86"
+    },
+    {
+      "sha": "7f1d013865",
+      "message": "fix(logger): return an error instead of aborting when the log file cannot be created (#7742)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7742",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7f1d013865a4f6891328128f1a7e4513861644a9"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "077a0cf62f",
+      "message": "fix(core): bound the reconnect PING probe by the connection timeout (#8500)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8500",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/077a0cf62f64cac61c794e927068a81689b9df97"
+    },
+    {
+      "sha": "48f03106a5",
+      "message": "fix(go): return RequestError for server errors (#8346)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8346",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/48f03106a54a1d8fcc85645e4df08233c322a527"
+    },
+    {
+      "sha": "371494ae68",
+      "message": "fix(python): reject custom address resolvers in client pools (#8510)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8510",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371494ae68fcc1359df00c0c75cc60a7e71856ff"
+    },
+    {
+      "sha": "a686e4ce04",
+      "message": "test(python): give each pwsh test its own cache directory (#8018)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8018",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a686e4ce04f72aa8c7986381897ca0d8834ca3b1"
+    },
+    {
+      "sha": "fecd5190d8",
+      "message": "fix(core): close a dropped connection without waiting for replies nobody awaits (#8360)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8360",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fecd5190d8e6a6812d39459a5c82a3a578643204"
+    },
+    {
+      "sha": "4e86622531",
+      "message": "fix(go): prevent GeoSearch from panicking with empty info options (#8507)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4e86622531a64e87bf462d61d047d577ecd6f3d5"
+    },
+    {
+      "sha": "88601007a7",
+      "message": "fix(python): stop leaking a pending future when a command's arguments fail to encode (#8553)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8553",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88601007a7965aeb376c9cbfe742e5879ec8ccc2"
+    },
+    {
+      "sha": "006ea58fe6",
+      "message": "ci(python): build the macOS x86_64 sync library once per release (#8356)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8356",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/006ea58fe62dcd993d5bc49e77362585c923a71d"
+    },
+    {
+      "sha": "07bbcef57e",
+      "message": "refactor(search): clean up the Valkey Search command implementation (#762)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/762",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/07bbcef57e09696cd9e6e89d0d973bdd8aba90d8"
+    },
+    {
+      "sha": "f734be7fa2",
+      "message": "fix(cluster): route by the slot of the whole key (#612)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/612",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/f734be7fa296dc6c8634f929797f8092684c3a25"
+    },
+    {
+      "sha": "e1634bfa0b",
+      "message": "test: run tests against the configured servers instead of hard-coded ports (#602)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/602",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e1634bfa0bc25797b6508f8330a200b2c94e2db2"
+    },
     {
       "sha": "1921a1cb79",
       "message": "fix(core): keep every root certificate when an entry lacks a trailing newline (#8566)",

@@ -2,9 +2,9 @@
   "title": "zuiderkwast",
   "login": "zuiderkwast",
   "avatar_url": "https://avatars.githubusercontent.com/u/273886?v=4",
-  "score": 1413,
+  "score": 1417,
   "commit_count": 165,
-  "review_count": 1248,
+  "review_count": 1252,
   "repos": [
     "libvalkey",
     "valkey",
@@ -1343,6 +1343,38 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3842bed91b",
+      "message": "Qualify ACL GENPASS strength by output length (#5911)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5911",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3842bed91ba5d4cfba847c476de5e0236634416b"
+    },
+    {
+      "sha": "4bedfb5ad9",
+      "message": "Keep raw 0xFF bytes in sdssplitargs arguments (#4970)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4970",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4bedfb5ad9eb37fa498284bef02d0419ce340da0"
+    },
+    {
+      "sha": "4bedfb5ad9",
+      "message": "Keep raw 0xFF bytes in sdssplitargs arguments (#4970)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4970",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4bedfb5ad9eb37fa498284bef02d0419ce340da0"
+    },
+    {
+      "sha": "b3ee39a73a",
+      "message": "Fix RDMA resource destruction order to prevent CQ and fd leaks (#6180)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6180",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b3ee39a73ae90932debdf7e9f09ef1e5e9132993"
+    },
     {
       "sha": "bb2e5ca621",
       "message": "Fix errors in the documentation (#408)",

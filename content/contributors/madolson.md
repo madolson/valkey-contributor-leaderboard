@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1250,
-  "commit_count": 341,
-  "review_count": 909,
+  "score": 1260,
+  "commit_count": 349,
+  "review_count": 911,
   "repos": [
     ".github",
     "assets",
@@ -20,10 +20,75 @@
     "valkey-large-object",
     "valkey-perf-benchmark",
     "valkey-release-automation",
+    "valkey-review-bot",
     "valkey-rfc",
     "valkey-search"
   ],
   "commit_list": [
+    {
+      "sha": "3842bed91b",
+      "message": "Qualify ACL GENPASS strength by output length (#5911)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5911",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3842bed91ba5d4cfba847c476de5e0236634416b"
+    },
+    {
+      "sha": "e27c1767f5",
+      "message": "Update installation and admin topics (#5990)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5990",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e27c1767f55f8b6afa306e59dc7ca712411b0a73"
+    },
+    {
+      "sha": "a9a3cd1155",
+      "message": "Clarify SAMPLES option in MEMORY USAGE docs (#5991)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5991",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a9a3cd11550e682a558f152207828fc5c4afbd26"
+    },
+    {
+      "sha": "030c62c919",
+      "message": "Rename client flag replica to replica_or_monitor (#4399)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4399",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/030c62c9195164227543d99d7b6bc02311f184a6"
+    },
+    {
+      "sha": "4bedfb5ad9",
+      "message": "Keep raw 0xFF bytes in sdssplitargs arguments (#4970)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4970",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4bedfb5ad9eb37fa498284bef02d0419ce340da0"
+    },
+    {
+      "sha": "9b8bfb3bd7",
+      "message": "Fix small defects in the gtest unit tests (#6261)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6261",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/9b8bfb3bd791a7fdb1683d95741ff2aa534b6212"
+    },
+    {
+      "sha": "b8eae0e40c",
+      "message": "Refuse queued commands in EXEC once the client is logged out (#5779)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5779",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b8eae0e40c5d9c77a030fd60e47a8e4293e7b2a3"
+    },
+    {
+      "sha": "776d3a48a2",
+      "message": "Drop the last first-person example and check the voice in one test",
+      "date": "2026-12-31",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/143",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/776d3a48a2f7689835d12c2049d15a4e141df472"
+    },
     {
       "sha": "8cca7e2838",
       "message": "Don't log async pushes as the next command's reply (#6296)",
@@ -2754,6 +2819,70 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "e8741abf9d",
+      "message": "Restore script-mode error priority before cluster checks (#5731)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5731",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e8741abf9d0e225fd24a7c2a54980e70f608b82e"
+    },
+    {
+      "sha": "a4a4e3f98e",
+      "message": "Use hashtableSize() for zset element counts (#6083)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6083",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a4a4e3f98ee761d5fcebcbf3238f2b69e649e962"
+    },
+    {
+      "sha": "432d7c23ab",
+      "message": "Give SETSLOT 30 seconds for the replica ack in migrateslots tests (#6064)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6064",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/432d7c23ab97d45729c6f633430b308ccb0e286a"
+    },
+    {
+      "sha": "cdb0e55111",
+      "message": "Deflake BLPOP successor eviction test with a large BLPOP argument (#6035)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6035",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cdb0e55111ca6c6f97f0f9fafa6e3e0415c02e5f"
+    },
+    {
+      "sha": "4987c3062c",
+      "message": "Wait for the failed server to exit before retrying on a new port (#6006)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6006",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4987c3062cb4c2704a2340d18103d3419ccb96f4"
+    },
+    {
+      "sha": "4987c3062c",
+      "message": "Wait for the failed server to exit before retrying on a new port (#6006)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6006",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/4987c3062cb4c2704a2340d18103d3419ccb96f4"
+    },
+    {
+      "sha": "da5ed58353",
+      "message": "Raise cluster-node-timeout in the same-epoch failover tests (#6043)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6043",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/da5ed58353be44ea3f5768f1f15ad37de6ccc95e"
+    },
+    {
+      "sha": "da5ed58353",
+      "message": "Raise cluster-node-timeout in the same-epoch failover tests (#6043)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6043",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/da5ed58353be44ea3f5768f1f15ad37de6ccc95e"
+    },
     {
       "sha": "9987e2bd6e",
       "message": "Generate release.h in the CMake build folder (#5860)",

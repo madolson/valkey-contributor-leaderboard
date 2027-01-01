@@ -2,9 +2,9 @@
   "title": "leslie-bq",
   "login": "leslie-bq",
   "avatar_url": "https://avatars.githubusercontent.com/u/70974092?v=4",
-  "score": 158,
-  "commit_count": 32,
-  "review_count": 126,
+  "score": 166,
+  "commit_count": 33,
+  "review_count": 133,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -13,6 +13,14 @@
     "valkey-glide-ruby"
   ],
   "commit_list": [
+    {
+      "sha": "e1634bfa0b",
+      "message": "test: run tests against the configured servers instead of hard-coded ports (#602)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-php",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-php/pull/602",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-php/commit/e1634bfa0bc25797b6508f8330a200b2c94e2db2"
+    },
     {
       "sha": "7e2b12a657",
       "message": "test: skip the WATCH-in-MULTI prefix check only on Valkey 8.0+ (#611)",
@@ -271,6 +279,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "7f1d013865",
+      "message": "fix(logger): return an error instead of aborting when the log file cannot be created (#7742)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7742",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/7f1d013865a4f6891328128f1a7e4513861644a9"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "bcb4fadfb9",
+      "message": "fix(core)!: keep a batch's commands for a slot with no connected owner on one node (#8259)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8259",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/bcb4fadfb9bc1fe3662345bcba29c6d8c9270aff"
+    },
+    {
+      "sha": "077a0cf62f",
+      "message": "fix(core): bound the reconnect PING probe by the connection timeout (#8500)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8500",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/077a0cf62f64cac61c794e927068a81689b9df97"
+    },
+    {
+      "sha": "fecd5190d8",
+      "message": "fix(core): close a dropped connection without waiting for replies nobody awaits (#8360)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8360",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/fecd5190d8e6a6812d39459a5c82a3a578643204"
+    },
+    {
+      "sha": "88601007a7",
+      "message": "fix(python): stop leaking a pending future when a command's arguments fail to encode (#8553)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8553",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/88601007a7965aeb376c9cbfe742e5879ec8ccc2"
+    },
+    {
+      "sha": "6ab81900b8",
+      "message": "fix(tls): trust certificates passed to TrustIssuer(X509Certificate2) (#758)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/758",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6ab81900b86af802da82d982855bb8b6becb382c"
+    },
     {
       "sha": "3b7f656c3f",
       "message": "refactor(core): remove unnecessary `unsafe` code (#763)",

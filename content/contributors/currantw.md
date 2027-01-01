@@ -2,9 +2,9 @@
   "title": "currantw",
   "login": "currantw",
   "avatar_url": "https://avatars.githubusercontent.com/u/181785993?v=4",
-  "score": 482,
-  "commit_count": 262,
-  "review_count": 220,
+  "score": 484,
+  "commit_count": 263,
+  "review_count": 221,
   "repos": [
     "valkey-doc",
     "valkey-glide",
@@ -15,6 +15,14 @@
     "valkey-io.github.io"
   ],
   "commit_list": [
+    {
+      "sha": "07bbcef57e",
+      "message": "refactor(search): clean up the Valkey Search command implementation (#762)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/762",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/07bbcef57e09696cd9e6e89d0d973bdd8aba90d8"
+    },
     {
       "sha": "3b7f656c3f",
       "message": "refactor(core): remove unnecessary `unsafe` code (#763)",
@@ -2113,6 +2121,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "6ab81900b8",
+      "message": "fix(tls): trust certificates passed to TrustIssuer(X509Certificate2) (#758)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide-csharp",
+      "pr_url": "https://github.com/valkey-io/valkey-glide-csharp/pull/758",
+      "commit_url": "https://github.com/valkey-io/valkey-glide-csharp/commit/6ab81900b86af802da82d982855bb8b6becb382c"
+    },
     {
       "sha": "7cce096db3",
       "message": "build(deps): bump the patch-updates group across 8 directories with 13 updates (#8601)",

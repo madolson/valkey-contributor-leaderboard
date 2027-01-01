@@ -2,9 +2,9 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 41,
+  "score": 48,
   "commit_count": 2,
-  "review_count": 39,
+  "review_count": 46,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -29,6 +29,62 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "8456fa63e3",
+      "message": "fix(java): stop routed requests with an IPv6 address or an empty or null slot key from running on every node (#8568)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8568",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8456fa63e3372f1e8dea54543fd83a50eea35f86"
+    },
+    {
+      "sha": "48f03106a5",
+      "message": "fix(go): return RequestError for server errors (#8346)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8346",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/48f03106a54a1d8fcc85645e4df08233c322a527"
+    },
+    {
+      "sha": "48f03106a5",
+      "message": "fix(go): return RequestError for server errors (#8346)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8346",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/48f03106a54a1d8fcc85645e4df08233c322a527"
+    },
+    {
+      "sha": "371494ae68",
+      "message": "fix(python): reject custom address resolvers in client pools (#8510)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8510",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/371494ae68fcc1359df00c0c75cc60a7e71856ff"
+    },
+    {
+      "sha": "a686e4ce04",
+      "message": "test(python): give each pwsh test its own cache directory (#8018)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8018",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/a686e4ce04f72aa8c7986381897ca0d8834ca3b1"
+    },
+    {
+      "sha": "4e86622531",
+      "message": "fix(go): prevent GeoSearch from panicking with empty info options (#8507)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8507",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/4e86622531a64e87bf462d61d047d577ecd6f3d5"
+    },
+    {
+      "sha": "006ea58fe6",
+      "message": "ci(python): build the macOS x86_64 sync library once per release (#8356)",
+      "date": "2026-12-31",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8356",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/006ea58fe62dcd993d5bc49e77362585c923a71d"
+    },
     {
       "sha": "fb49ef5123",
       "message": "perf(core): return an HGETALL map as is when it needs no conversion (#8408)",

@@ -2,9 +2,9 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1076,
-  "commit_count": 411,
-  "review_count": 665,
+  "score": 1087,
+  "commit_count": 413,
+  "review_count": 674,
   "repos": [
     "valkey",
     "valkey-bloom",
@@ -14,6 +14,22 @@
     "valkey-rfc"
   ],
   "commit_list": [
+    {
+      "sha": "e8741abf9d",
+      "message": "Restore script-mode error priority before cluster checks (#5731)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5731",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e8741abf9d0e225fd24a7c2a54980e70f608b82e"
+    },
+    {
+      "sha": "a4a4e3f98e",
+      "message": "Use hashtableSize() for zset element counts (#6083)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6083",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a4a4e3f98ee761d5fcebcbf3238f2b69e649e962"
+    },
     {
       "sha": "59192c44b5",
       "message": "Update valkey-json example (#378)",
@@ -3304,6 +3320,78 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3842bed91b",
+      "message": "Qualify ACL GENPASS strength by output length (#5911)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5911",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3842bed91ba5d4cfba847c476de5e0236634416b"
+    },
+    {
+      "sha": "e27c1767f5",
+      "message": "Update installation and admin topics (#5990)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5990",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e27c1767f55f8b6afa306e59dc7ca712411b0a73"
+    },
+    {
+      "sha": "e27c1767f5",
+      "message": "Update installation and admin topics (#5990)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5990",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/e27c1767f55f8b6afa306e59dc7ca712411b0a73"
+    },
+    {
+      "sha": "a9a3cd1155",
+      "message": "Clarify SAMPLES option in MEMORY USAGE docs (#5991)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5991",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a9a3cd11550e682a558f152207828fc5c4afbd26"
+    },
+    {
+      "sha": "a9a3cd1155",
+      "message": "Clarify SAMPLES option in MEMORY USAGE docs (#5991)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5991",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/a9a3cd11550e682a558f152207828fc5c4afbd26"
+    },
+    {
+      "sha": "030c62c919",
+      "message": "Rename client flag replica to replica_or_monitor (#4399)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/4399",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/030c62c9195164227543d99d7b6bc02311f184a6"
+    },
+    {
+      "sha": "b8eae0e40c",
+      "message": "Refuse queued commands in EXEC once the client is logged out (#5779)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5779",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b8eae0e40c5d9c77a030fd60e47a8e4293e7b2a3"
+    },
+    {
+      "sha": "7d8e6832a8",
+      "message": "Don't exit a disk-loading replica when a dual-channel sync is cancelled during the RDB load (#5433)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5433",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7d8e6832a8d625bcd8f0a557e04212d4cf19b309"
+    },
+    {
+      "sha": "b3ee39a73a",
+      "message": "Fix RDMA resource destruction order to prevent CQ and fd leaks (#6180)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6180",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b3ee39a73ae90932debdf7e9f09ef1e5e9132993"
+    },
     {
       "sha": "1008509b59",
       "message": "Fix hash field expiration docs typos (#5949)",

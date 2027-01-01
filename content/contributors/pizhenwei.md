@@ -2,9 +2,9 @@
   "title": "pizhenwei",
   "login": "pizhenwei",
   "avatar_url": "https://avatars.githubusercontent.com/u/5586500?v=4",
-  "score": 48,
+  "score": 49,
   "commit_count": 33,
-  "review_count": 15,
+  "review_count": 16,
   "repos": [
     "libvalkey",
     "valkey",
@@ -277,6 +277,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "b3ee39a73a",
+      "message": "Fix RDMA resource destruction order to prevent CQ and fd leaks (#6180)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6180",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/b3ee39a73ae90932debdf7e9f09ef1e5e9132993"
+    },
     {
       "sha": "7eba2388e2",
       "message": "RDMA: post small requests inline (#362)",

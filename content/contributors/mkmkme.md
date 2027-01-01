@@ -2,8 +2,8 @@
   "title": "mkmkme",
   "login": "mkmkme",
   "avatar_url": "https://avatars.githubusercontent.com/u/4062234?v=4",
-  "score": 143,
-  "commit_count": 42,
+  "score": 147,
+  "commit_count": 46,
   "review_count": 101,
   "repos": [
     "libvalkey",
@@ -12,6 +12,38 @@
     "valkey-py"
   ],
   "commit_list": [
+    {
+      "sha": "0de0e8458c",
+      "message": "Merge pull request #101 from valkey-io/worktree-free-threading-minimal",
+      "date": "2026-12-31",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/101",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/0de0e8458c612eb2a6f8a332c524cbecd5b5b43c"
+    },
+    {
+      "sha": "6dea5a3787",
+      "message": "tests: wait for the cache invalidation to arrive",
+      "date": "2026-12-31",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/420",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/6dea5a3787a7e681d3d7f90d5fd7ae5be55f0473"
+    },
+    {
+      "sha": "6a20a50a46",
+      "message": "cluster: make node lookups safe between threads",
+      "date": "2026-12-31",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/419",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/6a20a50a4620a3187826271ada5f60a5d24d5720"
+    },
+    {
+      "sha": "8d37a59e46",
+      "message": "connection: make set_retry() safe between threads",
+      "date": "2026-12-31",
+      "repo": "valkey-py",
+      "pr_url": "https://github.com/valkey-io/valkey-py/pull/418",
+      "commit_url": "https://github.com/valkey-io/valkey-py/commit/8d37a59e469c98dbc5c50b6c876e868187c55341"
+    },
     {
       "sha": "b8a7103bb7",
       "message": "Merge pull request #92 from trim21/bug-encoding-lifetime",

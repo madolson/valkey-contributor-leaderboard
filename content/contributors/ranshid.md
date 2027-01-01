@@ -2,9 +2,9 @@
   "title": "ranshid",
   "login": "ranshid",
   "avatar_url": "https://avatars.githubusercontent.com/u/88133677?v=4",
-  "score": 376,
+  "score": 379,
   "commit_count": 98,
-  "review_count": 278,
+  "review_count": 281,
   "repos": [
     "valkey",
     "valkey-container",
@@ -803,6 +803,30 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "3ed3e21eb7",
+      "message": "Check the string of a call reply in VM_CreateStringFromCallReply (#6204)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/6204",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/3ed3e21eb7450ed826e886324ca8a0eff85e4aba"
+    },
+    {
+      "sha": "7d8e6832a8",
+      "message": "Don't exit a disk-loading replica when a dual-channel sync is cancelled during the RDB load (#5433)",
+      "date": "2026-12-31",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5433",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/7d8e6832a8d625bcd8f0a557e04212d4cf19b309"
+    },
+    {
+      "sha": "776d3a48a2",
+      "message": "Drop the last first-person example and check the voice in one test",
+      "date": "2026-12-31",
+      "repo": "valkey-review-bot",
+      "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/143",
+      "commit_url": "https://github.com/valkey-io/valkey-review-bot/commit/776d3a48a2f7689835d12c2049d15a4e141df472"
+    },
     {
       "sha": "8ad19dca40",
       "message": "Simplify aclSelectorIterator and remove its maybe-uninitialized warning (#6187)",
