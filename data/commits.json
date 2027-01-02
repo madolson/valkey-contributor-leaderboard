@@ -243047,6 +243047,170 @@
         }
       ],
       "pr_url": "https://github.com/valkey-io/valkey-review-bot/pull/143"
+    },
+    {
+      "sha": "c37a03e6c202c001a1d5b60550ed3e1fc127318a",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#105)",
+      "date": "2027-01-01T14:11:40Z",
+      "repo": "libvalkey-py",
+      "reviewed": [
+        {
+          "login": "bogdanp05",
+          "date": "2027-01-01T14:11:30Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/105"
+    },
+    {
+      "sha": "b3e5f17d457b85530bf1f9cd7c434a4ffd111967",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "build(deps): bump release-drafter/release-drafter from 7 to 8 (#104)",
+      "date": "2027-01-01T14:11:19Z",
+      "repo": "libvalkey-py",
+      "reviewed": [
+        {
+          "login": "bogdanp05",
+          "date": "2027-01-01T14:11:12Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/104"
+    },
+    {
+      "sha": "6ae09487fbfea445e44d24dc00890f2c071ba1a7",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "build(deps): bump rojopolis/spellcheck-github-actions (#102)",
+      "date": "2027-01-01T14:10:58Z",
+      "repo": "libvalkey-py",
+      "reviewed": [
+        {
+          "login": "bogdanp05",
+          "date": "2027-01-01T14:10:57Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/102"
+    },
+    {
+      "sha": "57523853705188b67e2f1a55b7dec1d30ace49a5",
+      "author_login": "dependabot[bot]",
+      "author_id": 49699333,
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "message": "build(deps): bump pypa/cibuildwheel from 4.3.5 to 4.4.0 (#103)",
+      "date": "2027-01-01T14:10:37Z",
+      "repo": "libvalkey-py",
+      "reviewed": [
+        {
+          "login": "bogdanp05",
+          "date": "2027-01-01T14:10:30Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/103"
+    },
+    {
+      "sha": "cd9f4b3eaea82038df1914373461ef10e7d15afd",
+      "author_login": "enjoy-binbin",
+      "author_id": 22811481,
+      "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
+      "message": "Skip the redundant delete in GETDEL when the key does not exist (#5089)",
+      "date": "2027-01-01T07:40:26Z",
+      "repo": "valkey",
+      "reviewed": [
+        {
+          "login": "Baraa-Hasheesh",
+          "date": "2026-10-29T05:15:59Z"
+        },
+        {
+          "login": "madolson",
+          "date": "2026-12-31T18:16:59Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5089"
+    },
+    {
+      "sha": "45eeed54fbd07067637f9f63993ab7e3d6a098b6",
+      "author_login": "xShinnRyuu",
+      "author_id": 54688146,
+      "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
+      "message": "ci(codeql): skip unchanged languages on PRs and scan C/C++ without a build (#8546)",
+      "date": "2027-01-01T06:36:31Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "jamesx-improving",
+          "date": "2026-12-30T19:50:26Z"
+        },
+        {
+          "login": "leslie-bq",
+          "date": "2026-12-30T23:08:04Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8546"
+    },
+    {
+      "sha": "e666c6a4f90a81fa8e4e7c6389388ddb1689f87d",
+      "author_login": "xShinnRyuu",
+      "author_id": 54688146,
+      "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
+      "message": "test(python): fix flaky test_tcp_nodelay_configuration (#7395)",
+      "date": "2027-01-01T06:30:46Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "jamesx-improving",
+          "date": "2026-12-24T22:02:26Z"
+        },
+        {
+          "login": "leslie-bq",
+          "date": "2026-12-28T17:03:50Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7395"
+    },
+    {
+      "sha": "43a8dc905035ebf1cda96d8ba189955eca32a862",
+      "author_login": "xShinnRyuu",
+      "author_id": 54688146,
+      "avatar_url": "https://avatars.githubusercontent.com/u/54688146?v=4",
+      "message": "fix(ffi): read command arguments without undefined behaviour and cover commands in Miri (#8434)",
+      "date": "2027-01-01T06:30:22Z",
+      "repo": "valkey-glide",
+      "reviewed": [
+        {
+          "login": "ziqinshang",
+          "date": "2026-12-29T20:49:46Z"
+        },
+        {
+          "login": "jamesx-improving",
+          "date": "2026-12-30T19:51:15Z"
+        },
+        {
+          "login": "leslie-bq",
+          "date": "2026-12-31T18:26:40Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8434"
+    },
+    {
+      "sha": "35cd3e359d08da6a6abd1f10cdb0c21af3b1d1e1",
+      "author_login": "VardhamanViroje",
+      "author_id": 332303478,
+      "avatar_url": "https://avatars.githubusercontent.com/u/332303478?v=4",
+      "message": "feat(cmds): add CLUSTER FLUSHSLOT and Valkey 9.x cluster and sentinel options (#279)",
+      "date": "2027-01-01T14:39:31Z",
+      "repo": "valkey-go",
+      "reviewed": [
+        {
+          "login": "rueian",
+          "date": "2027-01-01T14:39:20Z"
+        }
+      ],
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/279"
     }
   ]
 }

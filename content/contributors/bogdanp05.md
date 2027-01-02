@@ -105,6 +105,38 @@
   ],
   "review_list": [
     {
+      "sha": "c37a03e6c2",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#105)",
+      "date": "2027-01-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/105",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/c37a03e6c202c001a1d5b60550ed3e1fc127318a"
+    },
+    {
+      "sha": "b3e5f17d45",
+      "message": "build(deps): bump release-drafter/release-drafter from 7 to 8 (#104)",
+      "date": "2027-01-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/104",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/b3e5f17d457b85530bf1f9cd7c434a4ffd111967"
+    },
+    {
+      "sha": "6ae09487fb",
+      "message": "build(deps): bump rojopolis/spellcheck-github-actions (#102)",
+      "date": "2027-01-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/102",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/6ae09487fbfea445e44d24dc00890f2c071ba1a7"
+    },
+    {
+      "sha": "5752385370",
+      "message": "build(deps): bump pypa/cibuildwheel from 4.3.5 to 4.4.0 (#103)",
+      "date": "2027-01-01",
+      "repo": "libvalkey-py",
+      "pr_url": "https://github.com/valkey-io/libvalkey-py/pull/103",
+      "commit_url": "https://github.com/valkey-io/libvalkey-py/commit/57523853705188b67e2f1a55b7dec1d30ace49a5"
+    },
+    {
       "sha": "0de0e8458c",
       "message": "Merge pull request #101 from valkey-io/worktree-free-threading-minimal",
       "date": "2026-12-31",

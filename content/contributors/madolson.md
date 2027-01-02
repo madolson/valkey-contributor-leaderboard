@@ -2,9 +2,9 @@
   "title": "madolson",
   "login": "madolson",
   "avatar_url": "https://avatars.githubusercontent.com/u/34459052?v=4",
-  "score": 1260,
+  "score": 1261,
   "commit_count": 349,
-  "review_count": 911,
+  "review_count": 912,
   "repos": [
     ".github",
     "assets",
@@ -2834,6 +2834,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/6083",
       "commit_url": "https://github.com/valkey-io/valkey/commit/a4a4e3f98ee761d5fcebcbf3238f2b69e649e962"
+    },
+    {
+      "sha": "cd9f4b3eae",
+      "message": "Skip the redundant delete in GETDEL when the key does not exist (#5089)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5089",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cd9f4b3eaea82038df1914373461ef10e7d15afd"
     },
     {
       "sha": "432d7c23ab",

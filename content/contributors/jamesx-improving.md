@@ -2,9 +2,9 @@
   "title": "jamesx-improving",
   "login": "jamesx-improving",
   "avatar_url": "https://avatars.githubusercontent.com/u/126831592?v=4",
-  "score": 630,
+  "score": 633,
   "commit_count": 90,
-  "review_count": 540,
+  "review_count": 543,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -798,6 +798,30 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8500",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/077a0cf62f64cac61c794e927068a81689b9df97"
+    },
+    {
+      "sha": "45eeed54fb",
+      "message": "ci(codeql): skip unchanged languages on PRs and scan C/C++ without a build (#8546)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8546",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/45eeed54fbd07067637f9f63993ab7e3d6a098b6"
+    },
+    {
+      "sha": "e666c6a4f9",
+      "message": "test(python): fix flaky test_tcp_nodelay_configuration (#7395)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/7395",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/e666c6a4f90a81fa8e4e7c6389388ddb1689f87d"
+    },
+    {
+      "sha": "43a8dc9050",
+      "message": "fix(ffi): read command arguments without undefined behaviour and cover commands in Miri (#8434)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8434",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/43a8dc905035ebf1cda96d8ba189955eca32a862"
     },
     {
       "sha": "48f03106a5",

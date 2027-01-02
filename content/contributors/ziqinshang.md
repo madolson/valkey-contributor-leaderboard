@@ -2,9 +2,9 @@
   "title": "ziqinshang",
   "login": "ziqinshang",
   "avatar_url": "https://avatars.githubusercontent.com/u/54240218?v=4",
-  "score": 48,
+  "score": 49,
   "commit_count": 2,
-  "review_count": 46,
+  "review_count": 47,
   "repos": [
     "valkey-glide",
     "valkey-glide-csharp",
@@ -36,6 +36,14 @@
       "repo": "valkey-glide",
       "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8568",
       "commit_url": "https://github.com/valkey-io/valkey-glide/commit/8456fa63e3372f1e8dea54543fd83a50eea35f86"
+    },
+    {
+      "sha": "43a8dc9050",
+      "message": "fix(ffi): read command arguments without undefined behaviour and cover commands in Miri (#8434)",
+      "date": "2027-01-01",
+      "repo": "valkey-glide",
+      "pr_url": "https://github.com/valkey-io/valkey-glide/pull/8434",
+      "commit_url": "https://github.com/valkey-io/valkey-glide/commit/43a8dc905035ebf1cda96d8ba189955eca32a862"
     },
     {
       "sha": "48f03106a5",

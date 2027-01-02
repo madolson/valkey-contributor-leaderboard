@@ -2,9 +2,9 @@
   "title": "Baraa-Hasheesh",
   "login": "Baraa-Hasheesh",
   "avatar_url": "https://avatars.githubusercontent.com/u/202973079?v=4",
-  "score": 145,
+  "score": 146,
   "commit_count": 57,
-  "review_count": 88,
+  "review_count": 89,
   "repos": [
     "valkey",
     "valkey-container",
@@ -476,6 +476,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/5731",
       "commit_url": "https://github.com/valkey-io/valkey/commit/e8741abf9d0e225fd24a7c2a54980e70f608b82e"
+    },
+    {
+      "sha": "cd9f4b3eae",
+      "message": "Skip the redundant delete in GETDEL when the key does not exist (#5089)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5089",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cd9f4b3eaea82038df1914373461ef10e7d15afd"
     },
     {
       "sha": "030c62c919",

@@ -2,8 +2,8 @@
   "title": "enjoy-binbin",
   "login": "enjoy-binbin",
   "avatar_url": "https://avatars.githubusercontent.com/u/22811481?v=4",
-  "score": 1087,
-  "commit_count": 413,
+  "score": 1088,
+  "commit_count": 414,
   "review_count": 674,
   "repos": [
     "valkey",
@@ -29,6 +29,14 @@
       "repo": "valkey",
       "pr_url": "https://github.com/valkey-io/valkey/pull/6083",
       "commit_url": "https://github.com/valkey-io/valkey/commit/a4a4e3f98ee761d5fcebcbf3238f2b69e649e962"
+    },
+    {
+      "sha": "cd9f4b3eae",
+      "message": "Skip the redundant delete in GETDEL when the key does not exist (#5089)",
+      "date": "2027-01-01",
+      "repo": "valkey",
+      "pr_url": "https://github.com/valkey-io/valkey/pull/5089",
+      "commit_url": "https://github.com/valkey-io/valkey/commit/cd9f4b3eaea82038df1914373461ef10e7d15afd"
     },
     {
       "sha": "59192c44b5",

@@ -2,13 +2,21 @@
   "title": "VardhamanViroje",
   "login": "VardhamanViroje",
   "avatar_url": "https://avatars.githubusercontent.com/u/332303478?v=4",
-  "score": 4,
-  "commit_count": 4,
+  "score": 5,
+  "commit_count": 5,
   "review_count": 0,
   "repos": [
     "valkey-go"
   ],
   "commit_list": [
+    {
+      "sha": "35cd3e359d",
+      "message": "feat(cmds): add CLUSTER FLUSHSLOT and Valkey 9.x cluster and sentinel options (#279)",
+      "date": "2027-01-01",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/279",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/35cd3e359d08da6a6abd1f10cdb0c21af3b1d1e1"
+    },
     {
       "sha": "684db6f4e8",
       "message": "Feature/memorystore command compatibility (#239)",

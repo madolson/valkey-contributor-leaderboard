@@ -2,9 +2,9 @@
   "title": "rueian",
   "login": "rueian",
   "avatar_url": "https://avatars.githubusercontent.com/u/2727535?v=4",
-  "score": 107,
+  "score": 108,
   "commit_count": 9,
-  "review_count": 98,
+  "review_count": 99,
   "repos": [
     "valkey",
     "valkey-doc",
@@ -87,6 +87,14 @@
     }
   ],
   "review_list": [
+    {
+      "sha": "35cd3e359d",
+      "message": "feat(cmds): add CLUSTER FLUSHSLOT and Valkey 9.x cluster and sentinel options (#279)",
+      "date": "2027-01-01",
+      "repo": "valkey-go",
+      "pr_url": "https://github.com/valkey-io/valkey-go/pull/279",
+      "commit_url": "https://github.com/valkey-io/valkey-go/commit/35cd3e359d08da6a6abd1f10cdb0c21af3b1d1e1"
+    },
     {
       "sha": "6563f5b634",
       "message": "test: add e2e tests for Valkey 8.0-9.2 commands and cluster-databases (#263)",
